@@ -1,13 +1,8 @@
 <div align="center">
 
-<a href="https://dranirbanchakraborty.com/learn/programming-in-python">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/repo-python-book-lab-banner-dark.svg">
-    <img alt="python-book-lab: the programs of the book Programming in Python" src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/repo-python-book-lab-banner-light.svg" width="100%">
-  </picture>
-</a>
+<a href="https://dranirbanchakraborty.com/learn/programming-in-python"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/repo-python-book-lab-banner-dark.svg"><img alt="python-book-lab, the programs of the book Programming in Python, with the saved output of every run. Beside the description, a table follows a four-step program on the paper computer: load 5 puts 7 in the working box, add 6 makes it 15, print prints 15, and stop ends the program." src="https://raw.githubusercontent.com/anirbanchakraborty-dev/anirbanchakraborty-dev/output/repo-python-book-lab-banner-light.svg" width="100%"></picture></a>
 
-[What is here](#what-is-here) · [Run a listing](#run-a-listing) · [The paper computer](#the-paper-computer) · [How the output is checked](#how-the-output-is-checked) · [Licence](#licence)
+[What is here](#what-is-here) · [Run a listing](#run-a-listing) · [The paper computer](#the-paper-computer) · [How the output is checked](#how-the-output-is-checked) · [License](#license)
 
 </div>
 
@@ -74,6 +69,6 @@ The runner copies a lab to a temporary folder, runs each program there, types th
 
 A workflow on GitHub runs the same comparison on Linux, macOS and Windows with Python 3.12, 3.13, 3.14 and 3.15.
 
-## Licence
+## License
 
-The programs are released under the [MIT licence](LICENSE).
+The programs are released under the [MIT license](LICENSE).
