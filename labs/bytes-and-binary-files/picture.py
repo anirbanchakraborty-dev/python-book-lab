@@ -16,10 +16,10 @@ with open("sunset.bmp", "wb") as file:
     file.write(number(40, 4) + number(WIDTH, 4) + number(HEIGHT, 4))
     file.write(number(1, 2) + number(24, 2) + number(0, 24))
     for row in range(HEIGHT):
+        red = 255 - row * 2
+        green = 60 + row * 3
+        blue = 30 + row * 4
         for column in range(WIDTH):
-            red = 255 - row * 2
-            green = 60 + row * 3
-            blue = 30 + row * 4
             file.write(bytes([blue, green, red]))
 
 print(f"sunset.bmp: {WIDTH} by {HEIGHT} dots, {total} bytes")
