@@ -326,7 +326,7 @@ def test_a_manual_run_is_left_as_it_was_written(lab, capsys):
 def test_a_run_for_a_newer_version_is_skipped(lab, monkeypatch, capsys):
     folder = lab(ONE + 'since = "3.15"\n', one="print(1)\n")
     main([str(folder), "--save"])
-    (folder / "out" / "one.txt").write_text("1\n")
+    (folder / "out" / "one.txt").write_text("1\n", newline="\n")
     monkeypatch.setattr(run, "VERSION", (3, 14))
     monkeypatch.setattr(run, "run_one", None)
     assert main([str(folder)]) == 0
