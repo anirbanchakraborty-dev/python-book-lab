@@ -1,0 +1,17 @@
+# Project: A Program for the Paper Computer
+
+[[run]]
+name = "multiply"
+file = "multiply.paper"
+
+[[run]]
+name = "shorter"
+file = "solutions/shorter.paper"
+
+[[run]]
+name = "divide"
+file = "solutions/divide.paper"
+
+[[run]]
+name = "sum"
+file = "solutions/sum.paper"

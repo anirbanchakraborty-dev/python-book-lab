@@ -1,0 +1,8 @@
+1   load 6
+2   add 7
+3   add 8
+4   print
+5   stop
+6   2        (the first number)
+7   3        (the second number)
+8   4        (the third number)

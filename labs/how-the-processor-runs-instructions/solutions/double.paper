@@ -1,0 +1,5 @@
+1   load 5
+2   add 5
+3   print
+4   stop
+5   6        (the number)

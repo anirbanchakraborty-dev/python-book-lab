@@ -1,0 +1,9 @@
+| Step | Marker | Instruction | Working box | What happens     |
+| ---- | ------ | ----------- | ----------- | ---------------- |
+| 1    | 1      | load 8      | 5           |                  |
+| 2    | 2      | store 10    | 5           | box 10 becomes 5 |
+| 3    | 3      | load 9      | 3           |                  |
+| 4    | 4      | store 8     | 3           | box 8 becomes 3  |
+| 5    | 5      | load 10     | 5           |                  |
+| 6    | 6      | store 9     | 5           | box 9 becomes 5  |
+| 7    | 7      | stop        | 5           | the program ends |

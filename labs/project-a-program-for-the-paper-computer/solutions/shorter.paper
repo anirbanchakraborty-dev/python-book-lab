@@ -1,0 +1,16 @@
+1   load 13
+2   jump if zero to 10
+3   subtract 16
+4   store 13
+5   load 15
+6   add 14
+7   store 15
+8   subtract 15
+9   jump if zero to 1
+10  load 15
+11  print
+12  stop
+13  2        (the count)
+14  4        (the number)
+15  0        (the result)
+16  1        (always one)

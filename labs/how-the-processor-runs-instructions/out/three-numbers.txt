@@ -1,0 +1,7 @@
+| Step | Marker | Instruction | Working box | What happens     |
+| ---- | ------ | ----------- | ----------- | ---------------- |
+| 1    | 1      | load 6      | 2           |                  |
+| 2    | 2      | add 7       | 5           |                  |
+| 3    | 3      | add 8       | 9           |                  |
+| 4    | 4      | print       | 9           | 9 is printed     |
+| 5    | 5      | stop        | 9           | the program ends |

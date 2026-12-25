@@ -1,0 +1,7 @@
+1   load 6
+2   subtract 7
+3   jump if zero to 5
+4   print
+5   stop
+6   9        (the first number)
+7   4        (the second number)

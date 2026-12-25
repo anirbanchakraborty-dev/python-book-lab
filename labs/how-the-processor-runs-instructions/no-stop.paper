@@ -1,0 +1,5 @@
+1   load 4
+2   add 5
+3   print
+4   7        (the first number)
+5   8        (the second number)

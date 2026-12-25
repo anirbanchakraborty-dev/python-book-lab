@@ -1,0 +1,13 @@
+{
+  "files": {
+    "labs/project-a-program-for-the-paper-computer/lab.toml": "7f494cda9f837c5fa83523b090ba74d693ff5cb647978b5a61d5bb04a405ea54",
+    "labs/project-a-program-for-the-paper-computer/multiply.paper": "87ae69da35942238cec8adb0036a997bfd734fbcdc1b3739babf1ef393d9942d",
+    "labs/project-a-program-for-the-paper-computer/out/divide.txt": "4b65934e1990af418f94d0ddc6dede4647d665d65028b16a05c9802fd3b8691c",
+    "labs/project-a-program-for-the-paper-computer/out/multiply.txt": "b61f573d3429d7e3b20098df6a131e1e0ad14efcfe8fac0fb9e5da638a0d037a",
+    "labs/project-a-program-for-the-paper-computer/out/shorter.txt": "7f3c3bddedf979e7de4e0e0beb5bd0159ad19ba894513361bc97697992292654",
+    "labs/project-a-program-for-the-paper-computer/out/sum.txt": "3894cc71faa0354b8482c324d7295c994ab379bb47da8b32d495a406cb994ecd",
+    "labs/project-a-program-for-the-paper-computer/solutions/divide.paper": "7302c711f57da69977605e6d6bfd2f5e2302a94f18273b6dc1766f2212341842",
+    "labs/project-a-program-for-the-paper-computer/solutions/shorter.paper": "31270eefef0ffea73e7ee94419299a66f4d4d6bd1077e1dc84be5419da48e856",
+    "labs/project-a-program-for-the-paper-computer/solutions/sum.paper": "2e0fd6786329f0323b2a0809f3b493b90f97e3c8641411c251dfd619643df477"
+  }
+}

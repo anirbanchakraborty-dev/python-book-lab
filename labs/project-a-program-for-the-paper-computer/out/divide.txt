@@ -1,0 +1,25 @@
+| Step | Marker | Instruction        | Working box | What happens           |
+| ---- | ------ | ------------------ | ----------- | ---------------------- |
+| 1    | 1      | load 13            | 8           |                        |
+| 2    | 2      | jump if zero to 10 | 8           | no jump                |
+| 3    | 3      | subtract 14        | 4           |                        |
+| 4    | 4      | store 13           | 4           | box 13 becomes 4       |
+| 5    | 5      | load 15            | 0           |                        |
+| 6    | 6      | add 16             | 1           |                        |
+| 7    | 7      | store 15           | 1           | box 15 becomes 1       |
+| 8    | 8      | load 17            | 0           |                        |
+| 9    | 9      | jump if zero to 1  | 0           | the marker moves to 1  |
+| 10   | 1      | load 13            | 4           |                        |
+| 11   | 2      | jump if zero to 10 | 4           | no jump                |
+| 12   | 3      | subtract 14        | 0           |                        |
+| 13   | 4      | store 13           | 0           | box 13 becomes 0       |
+| 14   | 5      | load 15            | 1           |                        |
+| 15   | 6      | add 16             | 2           |                        |
+| 16   | 7      | store 15           | 2           | box 15 becomes 2       |
+| 17   | 8      | load 17            | 0           |                        |
+| 18   | 9      | jump if zero to 1  | 0           | the marker moves to 1  |
+| 19   | 1      | load 13            | 0           |                        |
+| 20   | 2      | jump if zero to 10 | 0           | the marker moves to 10 |
+| 21   | 10     | load 15            | 2           |                        |
+| 22   | 11     | print              | 2           | 2 is printed           |
+| 23   | 12     | stop               | 2           | the program ends       |

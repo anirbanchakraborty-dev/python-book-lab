@@ -1,0 +1,7 @@
+| Step | Marker | Instruction       | Working box | What happens     |
+| ---- | ------ | ----------------- | ----------- | ---------------- |
+| 1    | 1      | load 6            | 9           |                  |
+| 2    | 2      | subtract 7        | 5           |                  |
+| 3    | 3      | jump if zero to 5 | 5           | no jump          |
+| 4    | 4      | print             | 5           | 5 is printed     |
+| 5    | 5      | stop              | 5           | the program ends |

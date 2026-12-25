@@ -1,0 +1,21 @@
+{
+  "files": {
+    "labs/how-the-processor-runs-instructions/add.paper": "ef01be2107840945f026c11c40ac784d35434032dc55bc9f122cede7970f2112",
+    "labs/how-the-processor-runs-instructions/countdown.paper": "c055c0749e77d5fd1dc7cb6eed724e754558ad62ab75c56a275f1dcd4ddba38c",
+    "labs/how-the-processor-runs-instructions/difference.paper": "936063179fa21c53fbec2feceea4d1ce98d39cfc02fb1affcfdba560e365be80",
+    "labs/how-the-processor-runs-instructions/lab.toml": "1609390a4f485b9f61f8e9a119888a541e210e12d5ab517fccb920a826359428",
+    "labs/how-the-processor-runs-instructions/no-difference.paper": "0c4b5c16e1a16daa23fb3fc423053d1a0b35fbaa054f2cb609cfec5a2d075536",
+    "labs/how-the-processor-runs-instructions/no-stop.paper": "4885badbd69173d55c651ce7a33eea525811d3299f0683147608cfaf130c7289",
+    "labs/how-the-processor-runs-instructions/out/add.txt": "68ad49cb3d39e295d33e19706992af9c34f731b7937bddddb211c5e546b3238b",
+    "labs/how-the-processor-runs-instructions/out/countdown.txt": "83d3b18f78bbede991ceb91abc850e6ee272de510207c32b410f1de6ed1307b4",
+    "labs/how-the-processor-runs-instructions/out/difference.txt": "c7fb0cb2e14d0268c8f36e15c5b5490ec25d4c500489d7d084b62410d5c2b37e",
+    "labs/how-the-processor-runs-instructions/out/double.txt": "3ddca4bf5df717ecfce82ea6ddbad8b6a54d852b6956a2ae95e16f7aa9abdacd",
+    "labs/how-the-processor-runs-instructions/out/no-difference.txt": "413e2c713d69e78438bb378b57754d95eb24292358c4e2258946a4b183e6f69d",
+    "labs/how-the-processor-runs-instructions/out/no-stop.txt": "1e313e10972ad123fa31d103630c62ac66d8dc4fa55000f0944051455d9162ce",
+    "labs/how-the-processor-runs-instructions/out/swap.txt": "950e1850114f6245621b529731c963a407413cbdffb06f3f2517a5d2ff632f68",
+    "labs/how-the-processor-runs-instructions/out/three-numbers.txt": "818da95292c13f6edc59ab4691031d8d31c4ab36541edbcdca8df8435b768787",
+    "labs/how-the-processor-runs-instructions/solutions/double.paper": "a4d25d8b06a88069b0ffd12f4a2bd69191f9ac7782bfe341c507787f4b237ea7",
+    "labs/how-the-processor-runs-instructions/solutions/swap.paper": "0756ed9d0a664f8abeadfb23adac0c570cb2caabf60dd156020c0ef844ed70e8",
+    "labs/how-the-processor-runs-instructions/solutions/three-numbers.paper": "184e60f7d291702121b80a8dba16b918dabc45e2f2cd08483bdbc245f8b743dc"
+  }
+}

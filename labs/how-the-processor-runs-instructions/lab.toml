@@ -1,0 +1,32 @@
+[[run]]
+name = "add"
+file = "add.paper"
+
+[[run]]
+name = "difference"
+file = "difference.paper"
+
+[[run]]
+name = "no-difference"
+file = "no-difference.paper"
+
+[[run]]
+name = "countdown"
+file = "countdown.paper"
+
+[[run]]
+name = "no-stop"
+file = "no-stop.paper"
+exit = 1
+
+[[run]]
+name = "double"
+file = "solutions/double.paper"
+
+[[run]]
+name = "three-numbers"
+file = "solutions/three-numbers.paper"
+
+[[run]]
+name = "swap"
+file = "solutions/swap.paper"
