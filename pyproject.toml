@@ -8,7 +8,9 @@ requires-python = ">=3.12"
 
 [dependency-groups]
 dev = [
+    "matplotlib==3.11.2",
     "mypy==2.5.0",
+    "numpy==2.5.5",
     "pytest>=8",
     "ruff==0.17.8",
     "tabulate==0.10.0",
