@@ -1,0 +1,19 @@
+[[run]]
+name = "guess"
+file = "guess.py"
+
+[[run]]
+name = "looks"
+file = "looks.py"
+
+[[run]]
+name = "pairs"
+file = "solutions/pairs.py"
+
+[[run]]
+name = "doubling"
+file = "solutions/doubling.py"
+
+[[run]]
+name = "worth-sorting"
+file = "solutions/worth_sorting.py"

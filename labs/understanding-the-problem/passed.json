@@ -1,0 +1,12 @@
+{
+  "files": {
+    "labs/understanding-the-problem/lab.toml": "74bb3d9564310bc4a6268f3f4636f29853a58b1fb74d9b0b8a5787f9821296ca",
+    "labs/understanding-the-problem/out/change.txt": "0b1c509e9beab926b8f024931c3a8df86f00f57fb470bf35d66b1c1da06cdd6d",
+    "labs/understanding-the-problem/out/sheets.txt": "c6c2a70cf56e34319ffd576f2018f5cf9d4de8face7c2eaca6b48bf55b443f64",
+    "labs/understanding-the-problem/out/split.txt": "21093ad679287590ee566455f8ca7833fa328d6fedac9a20aaa2f58d79114f78",
+    "labs/understanding-the-problem/solutions/change.py": "114cee74b4c5f49a2b08a92e03fedbf13b3ea42e54d9d4d4c924504fff376f2a",
+    "labs/understanding-the-problem/solutions/sheets.py": "2ae4fd2360bae58e9aeb7a3a7f2cc850ffa71cac860aff670bd15ff40bba32ed",
+    "labs/understanding-the-problem/split.py": "689d15daf1a1813fccab6cd357f62a96589b4dcf5d48d61cdd17849b6c305b67",
+    "labs/understanding-the-problem/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc"
+  }
+}

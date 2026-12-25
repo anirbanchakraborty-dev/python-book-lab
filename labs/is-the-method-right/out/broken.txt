@@ -1,0 +1,3 @@
+all the same? yes yes
+second largest: 5 8
+smallest: 7 100

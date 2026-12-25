@@ -1,0 +1,22 @@
+{
+  "files": {
+    "labs/following-a-method-by-hand/lab.toml": "4ee2de6c41c092bbf173fbe3c8af74e644bea3420bd819bfbcd8edf73a270ca8",
+    "labs/following-a-method-by-hand/largest.py": "4f0b73806e8787850b5d81e36af15590d7192fe9e4622af47ebca8203fe8af55",
+    "labs/following-a-method-by-hand/last_card.py": "25758fef230daf673a1af6db7d78651022f77993caad142d295e4f8e1afa07d6",
+    "labs/following-a-method-by-hand/out/astray.txt": "7c41ac8ca7417bdaa717a82e06fd3eea906f31cc4c2f80b304cf63e9511f540a",
+    "labs/following-a-method-by-hand/out/largest.txt": "f8d4dbfb33103b8957275c673b886467ca2e9c4c64d15563817775c5f4237752",
+    "labs/following-a-method-by-hand/out/last-card.txt": "7d96a9b8bbe3b1ea903834596596669e4a543fb3f3efaa198b343156ce6f90ff",
+    "labs/following-a-method-by-hand/out/swap-spare.txt": "a60ab98d96c383222e13cb7037c09786279d6ca9df713dff39451b313a5e1de0",
+    "labs/following-a-method-by-hand/out/swap.txt": "7279aff83b16b9760671e669ded58e826de6054b479ba3cdc558ae3e2488bcc4",
+    "labs/following-a-method-by-hand/out/two-numbers-18-12.txt": "9dfda718c34f334234aa657f0ddb896dbd0bd0466729b93e20a1d066ff2b48f4",
+    "labs/following-a-method-by-hand/out/two-numbers-20-8.txt": "9405071e4b75f14ee78a87a1830011d60aadb83077ada61aa25cc4c2ae4fc575",
+    "labs/following-a-method-by-hand/out/unnamed.txt": "55b6dbb4cfb357a97c0482b643788b6e3968786b675a054004299e0a494f8500",
+    "labs/following-a-method-by-hand/solutions/astray.py": "cf1109688065a048f44bea1fd6647a8415b3bc0bf00a1fe9e604376832953e33",
+    "labs/following-a-method-by-hand/solutions/swap.py": "3dc491f8cace95fb23e50384418f7b73c4620f09021cac12f60bd3382fc734b3",
+    "labs/following-a-method-by-hand/solutions/swap_spare.py": "6fb9c1d9c587fb346209fe01d3516eac88b030b7bbdc9a987bf4d8586e6119ee",
+    "labs/following-a-method-by-hand/solutions/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc",
+    "labs/following-a-method-by-hand/solutions/two_numbers.py": "f44cddcd6f56e10b16f76bd996049698cea25116cc552c8956aa21f5308a8031",
+    "labs/following-a-method-by-hand/solutions/unnamed.py": "25a811931d14060641c52516059839aeab292c126277e099a4bd2924a7c7073c",
+    "labs/following-a-method-by-hand/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc"
+  }
+}

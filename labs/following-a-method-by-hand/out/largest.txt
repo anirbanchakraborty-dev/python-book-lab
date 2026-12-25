@@ -1,0 +1,15 @@
+| Step                                  | Card | Largest |
+| ------------------------------------- | ---- | ------- |
+| Turn over the first card.             | 5    | –       |
+| Write down its number as the largest. | 5    | 5       |
+| Turn over the next card.              | 8    | 5       |
+| Is 8 more than 5? Yes.                | 8    | 5       |
+| Write down its number as the largest. | 8    | 8       |
+| Turn over the next card.              | 2    | 8       |
+| Is 2 more than 8? No.                 | 2    | 8       |
+| Turn over the next card.              | 9    | 8       |
+| Is 9 more than 8? Yes.                | 9    | 8       |
+| Write down its number as the largest. | 9    | 9       |
+| Turn over the next card.              | 4    | 9       |
+| Is 4 more than 9? No.                 | 4    | 9       |
+| Say the largest.                      | 4    | 9       |

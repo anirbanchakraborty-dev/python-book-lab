@@ -1,0 +1,13 @@
+{
+  "files": {
+    "labs/project-a-vending-machine-on-paper/examples.py": "042277f8c4b037aca7abb774a406f628a62fa8b03eb74ead4dcf63a111e40bba",
+    "labs/project-a-vending-machine-on-paper/lab.toml": "0e13b285ae6ecfffadf31e459253035f8a0286df9add543d90d984e320558fd2",
+    "labs/project-a-vending-machine-on-paper/machine.py": "2738de582c5a0f1a6408cdc44281326cb656ad0b6cadea95d8ed4378822dbeb8",
+    "labs/project-a-vending-machine-on-paper/out/examples.txt": "debe5c8f5e8fec0ffb6bc92f3d0f9dc91554c0c07a8efa268d51449b0951f5a0",
+    "labs/project-a-vending-machine-on-paper/out/sale.txt": "08fad84d736f2be45df23ec726fe6ae6cb0f76eb8a05276712c5f5563bcc3997",
+    "labs/project-a-vending-machine-on-paper/out/short-of-coins.txt": "bb6aeb9f932e2013ba807e37454952a07e7ca22736d66a32f0c5878c9de39577",
+    "labs/project-a-vending-machine-on-paper/sale.py": "292d39dac7838954947d48c495241b8b9bee7eee9f98532957a8ed32a485748f",
+    "labs/project-a-vending-machine-on-paper/solutions/short_of_coins.py": "6c03685e463b74aa8945948615b7f4ddbfa69ca06bad89b26395bbe19bbd2f63",
+    "labs/project-a-vending-machine-on-paper/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc"
+  }
+}

@@ -1,0 +1,4 @@
+2 roads: School, Park, Harbor
+3 roads: School, Market, Park, Harbor
+3 roads: School, Market, Station, Harbor
+4 roads: School, Park, Market, Station, Harbor

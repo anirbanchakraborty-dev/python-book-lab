@@ -1,0 +1,13 @@
+{
+  "files": {
+    "labs/picturing-data/contacts.py": "fc98a186a8dda89fb7d71c04d5cc953fe0107dea50ba4285c00b3d366bdbf084",
+    "labs/picturing-data/lab.toml": "e8c2bb995f593318c620658be41d5c5477680c96d3162644c7ec969d0744731a",
+    "labs/picturing-data/out/contacts.txt": "a614941e8d4e2cb2b2b96c3048fbef392847661fd87380bcfe05067881f11faa",
+    "labs/picturing-data/out/routes.txt": "17c0f0497ff5a488934cf16c34a1430585fac03a4afd045a2bd7a3d4d7e5e3ef",
+    "labs/picturing-data/out/stack-and-queue.txt": "763dfca057c5dabf68c0070e6461adcb0e9b05a2495f8b7e880abd48a8d187b9",
+    "labs/picturing-data/solutions/routes.py": "d7a3d4d7865e713cff4106fda5993415bf6184b8a617c06c7c5794c62501352d",
+    "labs/picturing-data/solutions/stack_and_queue.py": "526b009b93c50913643bf4fe36c1e3a856a80e73015a043fe59c5d1b44855dfb",
+    "labs/picturing-data/solutions/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc",
+    "labs/picturing-data/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc"
+  }
+}

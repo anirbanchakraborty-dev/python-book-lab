@@ -1,0 +1,6 @@
+| After     | A  | B |
+| --------- | -- | - |
+| the start | 17 | 0 |
+| round 1   | 12 | 1 |
+| round 2   | 7  | 2 |
+| round 3   | 2  | 3 |

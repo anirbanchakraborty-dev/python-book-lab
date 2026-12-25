@@ -1,0 +1,5 @@
+price 7 paid 10 change 3
+price 10 paid 10 change 0
+price 12 paid 10 refused, 2 is missing
+price 0 paid 10 change 10
+price 7 paid 1000000 change 999993

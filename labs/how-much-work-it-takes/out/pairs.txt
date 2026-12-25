@@ -1,0 +1,3 @@
+5 guests, 10 comparisons
+30 guests, 435 comparisons
+60 guests, 1770 comparisons

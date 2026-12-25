@@ -1,0 +1,9 @@
+| Step                                           | Coin | Paid | Change |
+| ---------------------------------------------- | ---- | ---- | ------ |
+| Write down 0 as paid.                          | –    | 0    | –      |
+| Take the coin and add it to paid.              | 100  | 100  | –      |
+| Take the coin and add it to paid.              | 100  | 200  | –      |
+| Drop the drink.                                | –    | 200  | –      |
+| Write down paid minus the price as the change. | –    | 200  | 70     |
+| Hand it out and subtract it from the change.   | 50   | 200  | 20     |
+| Hand it out and subtract it from the change.   | 20   | 200  | 0      |

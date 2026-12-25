@@ -1,0 +1,16 @@
+{
+  "files": {
+    "labs/how-much-work-it-takes/guess.py": "be1cecb25ec865e09d4f932b0a2337f43ea73f1b3b920f0b2162919328e0bc3e",
+    "labs/how-much-work-it-takes/lab.toml": "a6e5d87045236ed1d521137bc848b406a2ffbd0c622a7170e42f20b17c38b1f2",
+    "labs/how-much-work-it-takes/looks.py": "8f3635928a1b5d49e4e309a15ee02dd5e823c062725cfc836f09b73fc621f871",
+    "labs/how-much-work-it-takes/out/doubling.txt": "d849b46cf19982a424d343a867e13b82bc3e615851e04e79c8f126483734389b",
+    "labs/how-much-work-it-takes/out/guess.txt": "93091375975e3615ad62f3bfd565833261232a19e1e9e35a1292273468874d28",
+    "labs/how-much-work-it-takes/out/looks.txt": "2a567edb0206b46f7f1d60d860efe6bf551d4383d00303b846fbfc04486ee3d0",
+    "labs/how-much-work-it-takes/out/pairs.txt": "f782be436d05774cc40a4db6ad65ef64f171635fc0b1217f3d3dc4b0145348b3",
+    "labs/how-much-work-it-takes/out/worth-sorting.txt": "b3d55241584d39e375d82f531b53399f334709127468c75d8e67e5155826e8f8",
+    "labs/how-much-work-it-takes/solutions/doubling.py": "7ac51e5e60440d9657fc8eb9583bd4e712da0985b9250146ad7b39a16434ba0b",
+    "labs/how-much-work-it-takes/solutions/pairs.py": "86680ee6ff7f9268b34d68dd2109f8eb0f8986ad525653ed29561bf5a8163f19",
+    "labs/how-much-work-it-takes/solutions/worth_sorting.py": "889c1ff102c16c2733a4f2c088d2ba081e37ca8708bcdbea6be17b9e80c679ce",
+    "labs/how-much-work-it-takes/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc"
+  }
+}

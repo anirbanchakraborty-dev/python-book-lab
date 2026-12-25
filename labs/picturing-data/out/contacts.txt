@@ -1,0 +1,6 @@
+| Looking for                   | Row as written | Alphabetical row | Letter boxes |
+| ----------------------------- | -------------- | ---------------- | ------------ |
+| Hana                          | 12             | 4                | 1            |
+| Mira                          | 7              | 4                | 2            |
+| Zoe                           | 12             | 4                | 0            |
+| all twelve, one after another | 78             | 37               | 13           |

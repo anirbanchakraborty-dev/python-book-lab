@@ -1,0 +1,19 @@
+| Customer does | Drink | Coins handed back |
+| ------------- | ----- | ----------------- |
+| 100, 20, 10   | yes   | nothing           |
+| 100, 100      | yes   | 50, 20            |
+| 50, 50, 50    | yes   | 20                |
+| 100, 5, 50    | yes   | 20                |
+| 100, cancel   | no    | 100               |
+| cancel        | no    | nothing           |
+
+change 0 takes 0 coins: []
+change 10 takes 1 coins: [10]
+change 20 takes 1 coins: [20]
+change 30 takes 2 coins: [20, 10]
+change 40 takes 2 coins: [20, 20]
+change 50 takes 1 coins: [50]
+change 60 takes 2 coins: [50, 10]
+change 70 takes 2 coins: [50, 20]
+change 80 takes 3 coins: [50, 20, 10]
+change 90 takes 3 coins: [50, 20, 20]

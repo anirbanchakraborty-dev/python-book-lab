@@ -1,0 +1,15 @@
+{
+  "files": {
+    "labs/is-the-method-right/edges.py": "9229710fd8df77e00bd8500f371c3b26c0ef24a8dc4784b181ab3b66286e07f1",
+    "labs/is-the-method-right/lab.toml": "e1b326e847fe0be5de51c12cb587bcd23117f187796d1418d59f8ddb3a0ef13f",
+    "labs/is-the-method-right/out/broken.txt": "5ba0d8ae49af2257bd2adb3e5f90678247716120619bd813806cda6367fa69d6",
+    "labs/is-the-method-right/out/division.txt": "2446f8d64fd9990fa6fec18b8a6b62c28c6748df1741734485d073908153ca5b",
+    "labs/is-the-method-right/out/edges.txt": "9de1a9350a5f3ecbbcd6d9f285deefb2986947ead5e6b10baba28480b118890e",
+    "labs/is-the-method-right/out/true-each-round.txt": "11bac42923dc274b08c04a447e7e4ea5bbc36257116501320a6dad703bbd658f",
+    "labs/is-the-method-right/solutions/broken.py": "66687abd9afb6c8322d8a65140e8de2b5eda5cd44d532f6640af5efccdef2d42",
+    "labs/is-the-method-right/solutions/division.py": "fe6b3df2c20f5566fc21722b57321a47a3bda7f4a626a986d31ff67e48d42aea",
+    "labs/is-the-method-right/solutions/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc",
+    "labs/is-the-method-right/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc",
+    "labs/is-the-method-right/true_each_round.py": "b46a8167084beb7f28882d0c54b44ec94dc280951f60145c3a9e53f6cc0be0f7"
+  }
+}

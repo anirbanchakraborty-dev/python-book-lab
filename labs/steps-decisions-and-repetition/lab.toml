@@ -1,0 +1,19 @@
+[[run]]
+name = "largest"
+file = "largest.py"
+
+[[run]]
+name = "overshoot"
+file = "overshoot.py"
+
+[[run]]
+name = "find-name"
+file = "solutions/find_name.py"
+
+[[run]]
+name = "count-change"
+file = "solutions/count_change.py"
+
+[[run]]
+name = "stops"
+file = "solutions/stops.py"

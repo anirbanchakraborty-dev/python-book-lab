@@ -1,0 +1,6 @@
+0 photos need 0 sheets
+1 photos need 1 sheets
+8 photos need 1 sheets
+9 photos need 2 sheets
+100 photos need 13 sheets
+1000000 photos need 125000 sheets

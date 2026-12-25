@@ -1,0 +1,11 @@
+[[run]]
+name = "sale"
+file = "sale.py"
+
+[[run]]
+name = "examples"
+file = "examples.py"
+
+[[run]]
+name = "short-of-coins"
+file = "solutions/short_of_coins.py"

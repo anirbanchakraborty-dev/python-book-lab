@@ -1,0 +1,9 @@
+| Guess | Possible numbers | How many | Number said | Answer   |
+| ----- | ---------------- | -------- | ----------- | -------- |
+| 1     | 1 to 100         | 100      | 50          | too low  |
+| 2     | 51 to 100        | 50       | 75          | too high |
+| 3     | 51 to 74         | 24       | 62          | too low  |
+| 4     | 63 to 74         | 12       | 68          | too low  |
+| 5     | 69 to 74         | 6        | 71          | right    |
+
+the most guesses needed for any number from 1 to 100: 7

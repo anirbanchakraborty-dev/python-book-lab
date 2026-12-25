@@ -1,0 +1,11 @@
+| Step                                     | Card | Count |
+| ---------------------------------------- | ---- | ----- |
+| Write down 0 as the count.               | 7    | 0     |
+| 7 is more than 5, so add 1 to the count. | 7    | 1     |
+| Write down 0 as the count.               | 3    | 0     |
+| 3 is not more than 5.                    | 3    | 0     |
+| Write down 0 as the count.               | 9    | 0     |
+| 9 is more than 5, so add 1 to the count. | 9    | 1     |
+| Write down 0 as the count.               | 6    | 0     |
+| 6 is more than 5, so add 1 to the count. | 6    | 1     |
+| Say the count.                           | 6    | 1     |

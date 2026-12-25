@@ -1,0 +1,33 @@
+[[run]]
+name = "largest"
+file = "largest.py"
+
+[[run]]
+name = "last-card"
+file = "last_card.py"
+
+[[run]]
+name = "swap"
+file = "solutions/swap.py"
+
+[[run]]
+name = "astray"
+file = "solutions/astray.py"
+
+[[run]]
+name = "unnamed"
+file = "solutions/unnamed.py"
+
+[[run]]
+name = "swap-spare"
+file = "solutions/swap_spare.py"
+
+[[run]]
+name = "two-numbers-18-12"
+file = "solutions/two_numbers.py"
+args = ["18", "12"]
+
+[[run]]
+name = "two-numbers-20-8"
+file = "solutions/two_numbers.py"
+args = ["20", "8"]

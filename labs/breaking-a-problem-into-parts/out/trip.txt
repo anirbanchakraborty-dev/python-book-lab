@@ -1,0 +1,6 @@
+| Part                   | What goes in                   | What comes out |
+| ---------------------- | ------------------------------ | -------------- |
+| Groups needed          | 30 things, 25 in a group       | 2 groups       |
+| Bus cost               | 30 people, 25 seats, 120 a bus | 240            |
+| Ticket cost            | 30 people, 5 a ticket          | 150            |
+| Price for each student | 390 in all, 26 students        | 15             |

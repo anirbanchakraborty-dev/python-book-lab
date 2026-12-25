@@ -1,0 +1,3 @@
+change 70 from 1 of 50, 1 of 20: set aside 50, 20, missing 0, hand them out
+change 70 from 3 of 20, 1 of 10: set aside 20, 20, 20, 10, missing 0, hand them out
+change 60 from 1 of 50, 3 of 20: set aside 50, missing 10, hand none out

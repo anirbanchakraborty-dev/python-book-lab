@@ -1,0 +1,6 @@
+round 1 total 3 is it 10? no
+round 2 total 6 is it 10? no
+round 3 total 9 is it 10? no
+round 4 total 12 is it 10? no
+round 5 total 15 is it 10? no
+round 6 total 18 is it 10? no

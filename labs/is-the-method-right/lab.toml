@@ -1,0 +1,15 @@
+[[run]]
+name = "edges"
+file = "edges.py"
+
+[[run]]
+name = "true-each-round"
+file = "true_each_round.py"
+
+[[run]]
+name = "broken"
+file = "solutions/broken.py"
+
+[[run]]
+name = "division"
+file = "solutions/division.py"

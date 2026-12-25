@@ -1,0 +1,15 @@
+{
+  "files": {
+    "labs/steps-decisions-and-repetition/lab.toml": "90270ed120aea031b9cbd845b93a3b707f8006b2b81d409837f010643be9783a",
+    "labs/steps-decisions-and-repetition/largest.py": "0e58816c27e035427ec47655371104e51aa566e2e386089b6a13cbf4537943e6",
+    "labs/steps-decisions-and-repetition/out/count-change.txt": "6659d74a9a094afaff63c4720cf2a25bc26eecbfeeff1d01b70fccc7ae3ba8dd",
+    "labs/steps-decisions-and-repetition/out/find-name.txt": "42b108e122bf93bf8b01c52bdc238e148eae3d1b42549ff72706ec2edfb4ed17",
+    "labs/steps-decisions-and-repetition/out/largest.txt": "a43620414e2263f8b9b9bd718cf672af07f98b5338a97161c6deb9a6c037fcc6",
+    "labs/steps-decisions-and-repetition/out/overshoot.txt": "70bec668cb3006973e3319c6b52b7a4a701509fb65aaeaad326f5ab0ce9c612b",
+    "labs/steps-decisions-and-repetition/out/stops.txt": "674b63dd11c1374311a9fc68843f161958a2913a3bcaa62d95df1974212abb9c",
+    "labs/steps-decisions-and-repetition/overshoot.py": "fc800e3f3a09d6b8845b7d9c667849478be87d5f86247aecc1f9f5ebfbfb1982",
+    "labs/steps-decisions-and-repetition/solutions/count_change.py": "1921c103c8f58955d2637d38d2847d3c522ab8eae1e5041385a09c407c2c82c4",
+    "labs/steps-decisions-and-repetition/solutions/find_name.py": "34d638d289d699d01030f9a1c3c99472a16c69bb08f9e01d71977710baf5f1ce",
+    "labs/steps-decisions-and-repetition/solutions/stops.py": "0e15e54c8d13fbb1511bbfd4919450acc26fc9d74a46ddf175381acf6043344e"
+  }
+}

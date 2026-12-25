@@ -1,0 +1,5 @@
+| Step                                 | Left | Right |
+| ------------------------------------ | ---- | ----- |
+| Start.                               | 3    | 7     |
+| Write the number in right into left. | 7    | 7     |
+| Write the number in left into right. | 7    | 7     |

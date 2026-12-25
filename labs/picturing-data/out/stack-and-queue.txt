@@ -1,0 +1,9 @@
+| Action | Stack | Taken | Queue | Taken |
+| ------ | ----- | ----- | ----- | ----- |
+| put A  | A     | –     | A     | –     |
+| put B  | A B   | –     | A B   | –     |
+| put C  | A B C | –     | A B C | –     |
+| take   | A B   | C     | B C   | A     |
+| put D  | A B D | –     | B C D | –     |
+| take   | A B   | D     | C D   | B     |
+| take   | A     | B     | D     | C     |

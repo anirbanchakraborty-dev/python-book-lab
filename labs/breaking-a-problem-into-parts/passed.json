@@ -1,0 +1,10 @@
+{
+  "files": {
+    "labs/breaking-a-problem-into-parts/lab.toml": "ec79887fd719e08353b58b1547968196440a21b408ea582a20c7f2b2dbe3642e",
+    "labs/breaking-a-problem-into-parts/out/smaller-bus.txt": "7d21ab4fe525e136fb1903733a47287f8f3555e36be0b87d800f41d842406f3d",
+    "labs/breaking-a-problem-into-parts/out/trip.txt": "ed34eb2eb28f217e23de6dd1aa1dd7e7e0233ff1e5ca346334315f473f214d04",
+    "labs/breaking-a-problem-into-parts/solutions/smaller_bus.py": "8466ec34df6cdbc947bfb6c226c4982463e4dd44b83196a417805ce2d01178a0",
+    "labs/breaking-a-problem-into-parts/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc",
+    "labs/breaking-a-problem-into-parts/trip.py": "8d299ed5dff60f2db40085c876375cb0b4ace80b5fb61fd454d81a321fb14c16"
+  }
+}

@@ -1,0 +1,8 @@
+| Row               | Cards         | Right answer | First | Second | Third |
+| ----------------- | ------------- | ------------ | ----- | ------ | ----- |
+| the first example | 5, 8, 2, 9, 4 | 9            | 9     | 9      | 9     |
+| one card          | 7             | 7            | 7     | 7      | 7     |
+| equal cards       | 6, 6, 6       | 6            | 6     | 6      | 6     |
+| largest first     | 9, 4, 1       | 9            | 9     | 9      | 9     |
+| largest last      | 1, 4, 9       | 9            | 9     | 9      | 4     |
+| all below zero    | -5, -2, -8    | -2           | -2    | 0      | -2    |

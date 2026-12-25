@@ -1,0 +1,7 @@
+[[run]]
+name = "trip"
+file = "trip.py"
+
+[[run]]
+name = "smaller-bus"
+file = "solutions/smaller_bus.py"

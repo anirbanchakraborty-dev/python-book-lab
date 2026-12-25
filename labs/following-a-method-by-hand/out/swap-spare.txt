@@ -1,0 +1,6 @@
+| Step                                  | Left | Right | Spare |
+| ------------------------------------- | ---- | ----- | ----- |
+| Start.                                | 3    | 7     | –     |
+| Write the number in left into spare.  | 3    | 7     | 3     |
+| Write the number in right into left.  | 7    | 7     | 3     |
+| Write the number in spare into right. | 7    | 3     | 3     |

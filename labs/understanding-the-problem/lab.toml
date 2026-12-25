@@ -1,0 +1,11 @@
+[[run]]
+name = "split"
+file = "split.py"
+
+[[run]]
+name = "sheets"
+file = "solutions/sheets.py"
+
+[[run]]
+name = "change"
+file = "solutions/change.py"

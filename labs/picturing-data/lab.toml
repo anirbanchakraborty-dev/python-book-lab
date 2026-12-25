@@ -1,0 +1,11 @@
+[[run]]
+name = "contacts"
+file = "contacts.py"
+
+[[run]]
+name = "stack-and-queue"
+file = "solutions/stack_and_queue.py"
+
+[[run]]
+name = "routes"
+file = "solutions/routes.py"
