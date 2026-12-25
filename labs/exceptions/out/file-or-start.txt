@@ -1,0 +1,3 @@
+No file yet, so the count starts at 0.
+Visits: 1
+Visits: 2

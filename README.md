@@ -26,7 +26,7 @@ labs/<chapter>/
 
 A listing needs only Python 3.12 or later, and it is run from its own folder with `python name.py`, or `python3 name.py` on macOS and Linux. The output in the book comes from Python 3.15, so the wording of an error message may differ slightly on an earlier version.
 
-The checks use [uv](https://docs.astral.sh/uv/), which installs the one test tool they need.
+The checks use [uv](https://docs.astral.sh/uv/), which installs the test tool and the package that one chapter uses.
 
 ```bash
 uv run pytest

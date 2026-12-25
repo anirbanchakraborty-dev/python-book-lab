@@ -1,0 +1,3 @@
+3 0
+[('tea', 3), ('juice', 2)]
+{'A': ['Ana', 'Aiko'], 'B': ['Bilal', 'Bea']}

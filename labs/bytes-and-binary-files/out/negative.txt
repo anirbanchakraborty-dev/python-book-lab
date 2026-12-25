@@ -1,0 +1,3 @@
+sunset.bmp: 64 by 48 dots, 9270 bytes
+First dot before: [30, 60, 255]
+First dot after:  [225, 195, 0]

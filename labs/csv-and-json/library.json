@@ -1,0 +1,8 @@
+{
+  "town": "Harbor End",
+  "open": true,
+  "books": [
+    {"title": "Tides", "copies": 3, "borrowed": ["Ana", "Omar"]},
+    {"title": "Knots", "copies": 1, "borrowed": []}
+  ]
+}

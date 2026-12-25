@@ -1,0 +1,4 @@
+boat         seats
+-----------  -----
+Heron        6
+Little Tern  12

@@ -1,0 +1,2 @@
+mean   39.0
+median 15.0

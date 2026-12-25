@@ -1,0 +1,79 @@
+[[run]]
+name = "simple-total"
+file = "simple_total.py"
+
+[[run]]
+name = "bad-amount"
+file = "bad_amount.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "checked-rows"
+file = "checked_rows.py"
+
+[[run]]
+name = "grouped"
+file = "grouped.py"
+
+[[run]]
+name = "expense-report"
+file = "expense_report.py"
+args = ["expenses.csv"]
+
+[[run]]
+name = "report-saved"
+steps = ["expense_report.py expenses.csv", "show_report.py"]
+
+[[run]]
+name = "no-argument"
+file = "expense_report.py"
+exit = 1
+
+[[run]]
+name = "no-such-file"
+file = "expense_report.py"
+args = ["expences.csv"]
+exit = 1
+
+[[run]]
+name = "empty-file"
+file = "expense_report.py"
+args = ["empty.csv"]
+exit = 1
+
+[[run]]
+name = "other-columns"
+file = "expense_report.py"
+args = ["other_columns.csv"]
+exit = 1
+
+[[run]]
+name = "no-good-rows"
+file = "expense_report.py"
+args = ["all_bad.csv"]
+
+[[run]]
+name = "budgets"
+file = "solutions/budgets.py"
+args = ["expenses.csv"]
+
+[[run]]
+name = "json-report"
+file = "solutions/json_report.py"
+args = ["expenses.csv"]
+
+[[run]]
+name = "compare-months"
+file = "solutions/compare_months.py"
+args = ["expenses.csv", "2027-02", "2027-03"]
+
+[[run]]
+name = "compare-with-an-empty-month"
+file = "solutions/compare_months.py"
+args = ["expenses.csv", "2027-03", "2027-07"]
+
+[[run]]
+name = "largest"
+file = "solutions/largest.py"
+args = ["expenses.csv"]

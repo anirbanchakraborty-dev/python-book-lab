@@ -1,0 +1,4 @@
+books       0.00  25.00 left
+food       99.95  9.95 too much
+home       84.44  5.56 left
+travel     60.40  no budget

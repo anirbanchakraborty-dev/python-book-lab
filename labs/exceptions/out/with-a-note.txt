@@ -1,0 +1,10 @@
+19
+Traceback (most recent call last):
+  File "/Users/reader/programming/with_a_note.py", line 14, in <module>
+    print(total(["12", "7o", "5"]))
+          ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/reader/programming/with_a_note.py", line 6, in total
+    result += int(line)
+              ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: '7o'
+This was line 2 of 3.

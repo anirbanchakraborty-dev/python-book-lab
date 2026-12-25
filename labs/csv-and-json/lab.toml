@@ -1,0 +1,101 @@
+[[run]]
+name = "total"
+file = "total.py"
+
+[[run]]
+name = "rows-shown"
+file = "rows_shown.py"
+
+[[run]]
+name = "split-or-csv"
+file = "split_or_csv.py"
+
+[[run]]
+name = "converted"
+file = "converted.py"
+
+[[run]]
+name = "write-rows"
+file = "write_rows.py"
+
+[[run]]
+name = "no-such-column"
+file = "no_such_column.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "text-added"
+file = "text_added.py"
+
+[[run]]
+name = "text-summed"
+file = "text_summed.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "write-json"
+file = "write_json.py"
+
+[[run]]
+name = "read-json"
+file = "read_json.py"
+
+[[run]]
+name = "text-and-back"
+file = "text_and_back.py"
+
+[[run]]
+name = "what-changes"
+file = "what_changes.py"
+
+[[run]]
+name = "no-place-for-a-date"
+file = "no_place_for_a_date.py"
+
+[[run]]
+name = "single-quotes"
+file = "single_quotes.py"
+
+[[run]]
+name = "double-quotes"
+file = "double_quotes.py"
+
+[[run]]
+name = "bad-row"
+file = "bad_row.py"
+
+[[run]]
+name = "settings"
+file = "settings.py"
+
+[[run]]
+name = "settings-wrong"
+file = "settings_wrong.py"
+
+[[run]]
+name = "csv-to-json"
+file = "solutions/csv_to_json.py"
+
+[[run]]
+name = "json-to-csv"
+file = "solutions/json_to_csv.py"
+
+[[run]]
+name = "cheap-rows"
+file = "solutions/cheap_rows.py"
+
+[[run]]
+name = "game-settings"
+file = "solutions/game_settings.py"
+talk = [["Player: ", "Mira"], ["Highest number: ", "50"]]
+
+[[run]]
+name = "game-settings-kept"
+steps = ["solutions/game_settings.py", "solutions/game_settings.py"]
+talk = [["Player: ", "Mira"], ["Highest number: ", "50"]]
+
+[[run]]
+name = "check-settings"
+file = "solutions/check_settings.py"

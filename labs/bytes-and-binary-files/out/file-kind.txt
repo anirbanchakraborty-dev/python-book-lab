@@ -1,0 +1,6 @@
+sunset.bmp: 64 by 48 dots, 9270 bytes
+sunset.bmp  BMP picture
+plain.txt   unknown
+b'%PDF-1.7\n' PDF document
+b'\x89PNG\r\n\x1a\n\x00\x00' PNG picture
+b'PK\x03' unknown

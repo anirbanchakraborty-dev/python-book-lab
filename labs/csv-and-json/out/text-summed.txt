@@ -1,0 +1,6 @@
+['4', '10', '1', '2']
+Traceback (most recent call last):
+  File "/Users/reader/programming/text_summed.py", line 7, in <module>
+    print("Things bought:", sum(quantities))
+                            ~~~^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'

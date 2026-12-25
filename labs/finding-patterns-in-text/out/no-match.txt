@@ -1,0 +1,6 @@
+2027-04-02
+Traceback (most recent call last):
+  File "/Users/reader/programming/no_match.py", line 5, in <module>
+    print(found.group())
+          ^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'

@@ -1,0 +1,6 @@
+2028-02-29
+Traceback (most recent call last):
+  File "/Users/reader/programming/no_such_day.py", line 4, in <module>
+    print(date(2027, 2, 29))
+          ~~~~^^^^^^^^^^^^^
+ValueError: day 29 must be in range 1..28 for month 2 in year 2027

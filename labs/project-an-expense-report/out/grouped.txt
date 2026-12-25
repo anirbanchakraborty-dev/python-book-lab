@@ -1,0 +1,2 @@
+{'food': Decimal('49.40'), 'travel': Decimal('42.00')}
+{'2027-01': Decimal('60.35'), '2027-02': Decimal('31.05')}

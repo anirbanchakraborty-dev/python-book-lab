@@ -1,0 +1,8 @@
+$ python -m pip list
+Package  Version
+-------- -------
+pip      26.3
+tabulate 0.10.0
+$ python -m pip freeze
+tabulate==0.10.0
+$ python -m pip freeze > requirements.txt

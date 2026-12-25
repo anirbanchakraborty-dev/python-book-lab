@@ -1,0 +1,5 @@
+Search for: door
+line 1: 07:02 door opened
+line 3: 08:15 door closed
+line 5: 17:40 door opened
+Lines found: 3

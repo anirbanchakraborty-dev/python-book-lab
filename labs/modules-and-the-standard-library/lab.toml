@@ -1,0 +1,168 @@
+[[run]]
+name = "weather"
+file = "weather.py"
+
+[[run]]
+name = "import-forms"
+file = "import_forms.py"
+
+[[run]]
+name = "who-am-i"
+file = "who_am_i.py"
+
+[[run]]
+name = "uses-who-am-i"
+file = "uses_who_am_i.py"
+
+[[run]]
+name = "greeting"
+file = "greeting.py"
+
+[[run]]
+name = "uses-greeting"
+file = "uses_greeting.py"
+
+[[run]]
+name = "uses-greeting-guarded"
+file = "uses_greeting_guarded.py"
+
+[[run]]
+name = "greeting-guarded"
+file = "greeting_guarded.py"
+
+[[run]]
+name = "arguments"
+file = "arguments.py"
+args = ["blue", "42", "two words"]
+
+[[run]]
+name = "convert"
+file = "convert.py"
+args = ["20"]
+
+[[run]]
+name = "convert-no-number"
+file = "convert.py"
+exit = 1
+
+[[run]]
+name = "convert-bad"
+file = "convert.py"
+args = ["warm"]
+exit = 1
+
+[[run]]
+name = "convert-redirected"
+file = "convert.py"
+match = "manual"
+
+[[run]]
+name = "where-found"
+file = "where_found.py"
+
+[[run]]
+name = "not-found"
+file = "not_found.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "wrong-name"
+file = "wrong_name.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "inside"
+file = "inside.py"
+
+[[run]]
+name = "tour-pathlib"
+file = "tour_pathlib.py"
+
+[[run]]
+name = "tour-collections"
+file = "tour_collections.py"
+
+[[run]]
+name = "tour-pprint"
+file = "tour_pprint.py"
+
+[[run]]
+name = "tour-textwrap"
+file = "tour_textwrap.py"
+
+[[run]]
+name = "tour-statistics"
+file = "tour_statistics.py"
+
+[[run]]
+name = "tour-random"
+file = "tour_random.py"
+
+[[run]]
+name = "tour-shutil"
+file = "tour_shutil.py"
+
+[[run]]
+name = "lazy-greeting"
+file = "lazy_greeting.py"
+since = "3.15"
+
+[[run]]
+name = "lazy-missing"
+file = "lazy_missing.py"
+since = "3.15"
+exit = 1
+
+[[run]]
+name = "shadow"
+file = "shadow/dice.py"
+shadows = true
+exit = 1
+match = "latest"
+
+[[run]]
+name = "shadow-repaired"
+file = "repaired/dice.py"
+
+[[run]]
+name = "my-rolls"
+file = "repaired/my_rolls.py"
+
+[[run]]
+name = "list-folder"
+file = "solutions/list_folder.py"
+
+[[run]]
+name = "count-words"
+file = "solutions/count_words.py"
+args = ["harbor.txt", "3"]
+
+[[run]]
+name = "count-words-no-file"
+file = "solutions/count_words.py"
+args = ["harbour.txt", "3"]
+exit = 1
+
+[[run]]
+name = "middle-value"
+file = "solutions/middle_value.py"
+args = ["12", "15", "90"]
+
+[[run]]
+name = "middle-value-none"
+file = "solutions/middle_value.py"
+exit = 1
+
+[[run]]
+name = "teams"
+file = "solutions/teams.py"
+
+[[run]]
+name = "split-project"
+file = "solutions/counter/main.py"
+
+[[run]]
+name = "split-project-words"
+file = "solutions/counter/words.py"

@@ -7,7 +7,11 @@ license = "MIT"
 requires-python = ">=3.12"
 
 [dependency-groups]
-dev = ["pytest>=8"]
+dev = [
+    "pytest>=8",
+    "tabulate==0.10.0",
+    "tzdata; sys_platform == 'win32'",
+]
 
 [tool.uv]
 package = false

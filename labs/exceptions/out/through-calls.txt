@@ -1,0 +1,2 @@
+In ten years: 41
+No answer: invalid literal for int() with base 10: 'thirty'

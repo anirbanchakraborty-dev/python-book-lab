@@ -1,0 +1,6 @@
+4821 KM   True
+4821KM    True
+0821 KM   False
+4821 km   False
+4821 KMX  False
+482 KM    False

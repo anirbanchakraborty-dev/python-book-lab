@@ -1,0 +1,5 @@
+['date', 'item', 'price', 'quantity']
+{'date': '2027-03-02', 'item': 'notebook', 'price': '3.20', 'quantity': '4'}
+{'date': '2027-03-02', 'item': 'pens, blue', 'price': '1.15', 'quantity': '10'}
+{'date': '2027-03-09', 'item': 'lamp', 'price': '24.90', 'quantity': '1'}
+{'date': '2027-04-01', 'item': 'notebook', 'price': '3.20', 'quantity': '2'}

@@ -1,0 +1,5 @@
+101
+may write: False
+111 after adding write
+011 after taking share away
+010 after switching read over

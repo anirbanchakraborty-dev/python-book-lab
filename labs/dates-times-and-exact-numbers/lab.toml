@@ -1,0 +1,103 @@
+[[run]]
+name = "days-to"
+file = "days_to.py"
+
+[[run]]
+name = "today"
+file = "today.py"
+match = "pattern"
+pattern = '\d{4}-\d{2}-\d{2} is day \d+ of the year\.'
+
+[[run]]
+name = "parts"
+file = "parts.py"
+
+[[run]]
+name = "differences"
+file = "differences.py"
+
+[[run]]
+name = "no-such-day"
+file = "no_such_day.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "clock"
+file = "clock.py"
+
+[[run]]
+name = "offsets"
+file = "offsets.py"
+
+[[run]]
+name = "zones"
+file = "zones.py"
+
+[[run]]
+name = "clocks-change"
+file = "clocks_change.py"
+
+[[run]]
+name = "read-and-print"
+file = "read_and_print.py"
+
+[[run]]
+name = "wrong-format"
+file = "wrong_format.py"
+
+[[run]]
+name = "mixed"
+file = "mixed.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "mixed-repaired"
+file = "mixed_repaired.py"
+
+[[run]]
+name = "cents"
+file = "cents.py"
+
+[[run]]
+name = "from-float"
+file = "from_float.py"
+
+[[run]]
+name = "to-the-cent"
+file = "to_the_cent.py"
+
+[[run]]
+name = "long-division"
+file = "long_division.py"
+
+[[run]]
+name = "decimal-and-float"
+file = "decimal_and_float.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "exact-parts"
+file = "exact_parts.py"
+
+[[run]]
+name = "age"
+file = "solutions/age.py"
+
+[[run]]
+name = "flight"
+file = "solutions/flight.py"
+
+[[run]]
+name = "bill"
+file = "solutions/bill.py"
+
+[[run]]
+name = "first-monday"
+file = "solutions/first_monday.py"
+
+[[run]]
+name = "paint"
+file = "solutions/paint.py"

@@ -1,0 +1,4 @@
+volume  int
+speed   float
+name    str
+sizes   list

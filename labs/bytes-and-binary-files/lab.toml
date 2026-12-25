@@ -1,0 +1,93 @@
+[[run]]
+name = "picture"
+file = "picture.py"
+
+[[run]]
+name = "values"
+file = "values.py"
+
+[[run]]
+name = "cannot-change"
+file = "cannot_change.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "bytearrays"
+file = "bytearrays.py"
+
+[[run]]
+name = "text-to-bytes"
+file = "text_to_bytes.py"
+
+[[run]]
+name = "binary-file"
+file = "binary_file.py"
+
+[[run]]
+name = "line-ends"
+file = "line_ends.py"
+
+[[run]]
+name = "both-kinds"
+file = "both_kinds.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "operators"
+file = "operators.py"
+
+[[run]]
+name = "shifts"
+file = "shifts.py"
+
+[[run]]
+name = "masks"
+file = "masks.py"
+
+[[run]]
+name = "number-to-bytes"
+file = "number_to_bytes.py"
+
+[[run]]
+name = "packed"
+file = "packed.py"
+
+[[run]]
+name = "header"
+steps = ["picture.py", "header.py"]
+
+[[run]]
+name = "as-text"
+steps = ["picture.py", "as_text.py"]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "as-bytes"
+steps = ["picture.py", "as_bytes.py"]
+
+[[run]]
+name = "not-utf8"
+file = "not_utf8.py"
+
+[[run]]
+name = "picture-size"
+steps = ["picture.py", "solutions/picture_size.py"]
+
+[[run]]
+name = "four-settings"
+file = "solutions/four_settings.py"
+
+[[run]]
+name = "file-kind"
+steps = ["picture.py", "solutions/file_kind.py"]
+
+[[run]]
+name = "negative"
+steps = ["picture.py", "solutions/negative.py"]
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"

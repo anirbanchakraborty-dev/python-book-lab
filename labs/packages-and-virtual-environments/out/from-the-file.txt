@@ -1,0 +1,16 @@
+$ deactivate
+$ rm -r .venv
+$ python3 -m venv .venv
+$ source .venv/bin/activate
+$ python -m pip install -r requirements.txt
+Collecting tabulate==0.10.0 (from -r requirements.txt (line 1))
+  Downloading tabulate-0.10.0-py3-none-any.whl.metadata (40 kB)
+Downloading tabulate-0.10.0-py3-none-any.whl (39 kB)
+Installing collected packages: tabulate
+Successfully installed tabulate-0.10.0
+$ python price_table.py
+fruit      price    left
+-------  -------  ------
+apples      2.40      12
+pears       3.15       7
+plums      10.00     140

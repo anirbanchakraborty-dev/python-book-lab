@@ -1,0 +1,108 @@
+[[run]]
+name = "ask-again"
+file = "ask_again.py"
+talk = [["Guests: ", "six"], ["Guests: ", ""], ["Guests: ", "6"]]
+
+[[run]]
+name = "lines-that-run"
+file = "lines_that_run.py"
+
+[[run]]
+name = "two-errors"
+file = "two_errors.py"
+
+[[run]]
+name = "one-answer"
+file = "one_answer.py"
+
+[[run]]
+name = "the-message"
+file = "the_message.py"
+
+[[run]]
+name = "else-and-finally"
+file = "else_and_finally.py"
+
+[[run]]
+name = "finally-first"
+file = "finally_first.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "through-calls"
+file = "through_calls.py"
+
+[[run]]
+name = "set-price"
+file = "set_price.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "caller-answers"
+file = "caller_answers.py"
+
+[[run]]
+name = "from-an-error"
+file = "from_an_error.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "with-a-note"
+file = "with_a_note.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "file-or-start"
+steps = ["file_or_start.py", "file_or_start.py"]
+
+[[run]]
+name = "look-or-try"
+file = "look_or_try.py"
+
+[[run]]
+name = "hidden-mistake"
+file = "hidden_mistake.py"
+talk = [["Guests: ", "6"]]
+
+[[run]]
+name = "mistake-shown"
+file = "mistake_shown.py"
+exit = 1
+match = "latest"
+talk = [["Guests: ", "6"]]
+
+[[run]]
+name = "hidden-repaired"
+file = "hidden_repaired.py"
+talk = [["Guests: ", "6"]]
+
+[[run]]
+name = "hidden-repaired-bad"
+file = "hidden_repaired.py"
+talk = [["Guests: ", "six"]]
+
+[[run]]
+name = "safe-average"
+file = "solutions/safe_average.py"
+
+[[run]]
+name = "guard-reading"
+file = "solutions/guard_reading.py"
+
+[[run]]
+name = "new-price"
+file = "solutions/new_price.py"
+talk = [["Price: ", "cheap"], ["Price: ", "-3"], ["Price: ", "4.50"]]
+
+[[run]]
+name = "guessing-game"
+file = "solutions/guessing_game.py"
+talk = [["Your guess: ", "fifty"], ["Your guess: ", "150"], ["Your guess: ", "50"], ["Your guess: ", "90"], ["Your guess: ", "80"]]
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"

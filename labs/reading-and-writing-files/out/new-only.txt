@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/new_only.py", line 1, in <module>
+    with open("scores.txt", "x", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: 'scores.txt'

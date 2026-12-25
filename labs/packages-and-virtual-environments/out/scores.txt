@@ -1,0 +1,5 @@
+    player      points
+--  --------  --------
+ 1  Omar            57
+ 2  Ana             49
+ 3  Mira            41

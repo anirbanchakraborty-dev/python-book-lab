@@ -1,0 +1,4 @@
+Copied: True
+Backup: ['boat.csv', 'invitation.txt', 'reply.txt']
+Moved:  False
+Left:   False

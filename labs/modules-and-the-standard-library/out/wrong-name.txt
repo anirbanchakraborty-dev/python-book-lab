@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/wrong_name.py", line 1, in <module>
+    from temperatures import farenheit
+ImportError: cannot import name 'farenheit' from 'temperatures' (/Users/reader/programming/temperatures.py). Did you mean: 'fahrenheit'?

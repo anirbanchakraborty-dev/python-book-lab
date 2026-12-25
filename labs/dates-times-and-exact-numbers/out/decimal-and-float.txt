@@ -1,0 +1,6 @@
+39.80
+Traceback (most recent call last):
+  File "/Users/reader/programming/decimal_and_float.py", line 5, in <module>
+    print(price * 1.2)
+          ~~~~~~^~~~~
+TypeError: unsupported operand type(s) for *: 'decimal.Decimal' and 'float'

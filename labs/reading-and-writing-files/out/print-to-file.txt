@@ -1,0 +1,3 @@
+The file holds:
+tea: 2.5
+cake: 3.75

@@ -1,0 +1,5 @@
+print(len("naïve"), len("naïve".encode("utf-8")))
+print(b"ABC"[1])
+print(b"ABC"[1:2])
+print(6 & 3, 6 | 3, 6 ^ 3)
+print(1 << 5, 255 >> 4)

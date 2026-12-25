@@ -1,0 +1,1 @@
+sunset.bmp: 64 by 48 dots, 9270 bytes

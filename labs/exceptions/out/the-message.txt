@@ -1,0 +1,4 @@
+<class 'ValueError'>
+invalid literal for int() with base 10: 'six'
+<class 'KeyError'>
+'cake'

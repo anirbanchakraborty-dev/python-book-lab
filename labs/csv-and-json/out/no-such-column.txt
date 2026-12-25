@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/no_such_column.py", line 5, in <module>
+    print(row["Price"])
+          ~~~^^^^^^^^^
+KeyError: 'Price'

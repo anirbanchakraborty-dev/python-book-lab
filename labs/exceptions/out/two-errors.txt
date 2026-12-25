@@ -1,0 +1,3 @@
+60 and 4: 15.00 each
+60 and four: one of them is not a number
+60 and 0: nobody is there to pay

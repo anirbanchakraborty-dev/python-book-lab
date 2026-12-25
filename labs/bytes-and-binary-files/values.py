@@ -1,0 +1,8 @@
+data = bytes([72, 105, 33])
+print(data)
+print(data[0], len(data))
+print(data[0:2])
+print(list(data))
+print(data.hex(" "))
+print(bytes([0, 7, 65, 200, 255]))
+print(b"Hi!" == data)

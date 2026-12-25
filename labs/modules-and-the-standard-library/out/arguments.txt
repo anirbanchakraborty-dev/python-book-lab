@@ -1,0 +1,5 @@
+['arguments.py', 'blue', '42', 'two words']
+The program is arguments.py
+Argument 1 is blue
+Argument 2 is 42
+Argument 3 is two words

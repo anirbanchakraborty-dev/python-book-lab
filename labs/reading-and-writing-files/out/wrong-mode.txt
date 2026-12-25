@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/wrong_mode.py", line 2, in <module>
+    print(file.read())
+          ~~~~~~~~~^^
+io.UnsupportedOperation: not readable

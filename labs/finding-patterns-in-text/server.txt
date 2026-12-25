@@ -1,0 +1,4 @@
+2027-06-19 08:15:02 INFO started in 3 s
+2027-06-19 08:17:40 ERROR no answer from printer
+printer switched on by hand
+2027-06-19 08:21:09 INFO page printed

@@ -1,0 +1,4 @@
+Guess the number 7 True
+100
+2027
+Mira

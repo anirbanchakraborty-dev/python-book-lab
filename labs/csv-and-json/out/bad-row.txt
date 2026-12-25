@@ -1,0 +1,2 @@
+line 3: two is not a price
+Total: 5.50

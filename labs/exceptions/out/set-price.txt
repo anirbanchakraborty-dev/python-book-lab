@@ -1,0 +1,8 @@
+60.0
+Traceback (most recent call last):
+  File "/Users/reader/programming/set_price.py", line 9, in <module>
+    print(with_tax(-50, 20))
+          ~~~~~~~~^^^^^^^^^
+  File "/Users/reader/programming/set_price.py", line 4, in with_tax
+    raise ValueError(f"a price cannot be {price}")
+ValueError: a price cannot be -50

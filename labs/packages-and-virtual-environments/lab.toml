@@ -1,0 +1,59 @@
+[[run]]
+name = "price-table"
+file = "price_table.py"
+
+[[run]]
+name = "other-styles"
+file = "other_styles.py"
+
+[[run]]
+name = "in-environment"
+file = "in_environment.py"
+
+[[run]]
+name = "without-a-package"
+file = "without_a_package.py"
+
+[[run]]
+name = "no-package"
+command = ["price_table.py"]
+match = "manual"
+exit = 1
+
+[[run]]
+name = "make-environment"
+command = ["-m", "venv", ".venv"]
+match = "manual"
+
+[[run]]
+name = "listing"
+command = ["-m", "pip", "list"]
+match = "manual"
+
+[[run]]
+name = "from-the-file"
+command = ["-m", "pip", "install", "-r", "requirements.txt"]
+match = "manual"
+
+[[run]]
+name = "externally-managed"
+command = ["-m", "pip", "install", "tabulate"]
+match = "manual"
+exit = 1
+
+[[run]]
+name = "no-such-version"
+command = ["-m", "pip", "install", "tabulate==99"]
+match = "manual"
+
+[[run]]
+name = "scores"
+file = "solutions/scores.py"
+
+[[run]]
+name = "check-packages"
+file = "solutions/check_packages.py"
+
+[[run]]
+name = "same-table"
+file = "solutions/same_table.py"

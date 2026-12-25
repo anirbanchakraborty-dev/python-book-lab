@@ -1,0 +1,6 @@
+b'price: 3'
+Traceback (most recent call last):
+  File "/Users/reader/programming/both_kinds.py", line 3, in <module>
+    print(data + "3")
+          ~~~~~^~~~~
+TypeError: can't concat str to bytes

@@ -1,0 +1,3 @@
+TypeError: Object of type date is not JSON serializable
+{"day": "2027-03-02", "price": "3.20"}
+2027-03-02 3.20

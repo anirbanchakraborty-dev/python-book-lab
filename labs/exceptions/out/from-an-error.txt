@@ -1,0 +1,16 @@
+('volume', 7)
+Traceback (most recent call last):
+  File "/Users/reader/programming/from_an_error.py", line 5, in read_setting
+    return name, int(value)
+                 ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: 'loud'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/reader/programming/from_an_error.py", line 11, in <module>
+    print(read_setting("volume=loud"))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/reader/programming/from_an_error.py", line 7, in read_setting
+    raise ValueError(f"the setting {name} needs a whole number") from error
+ValueError: the setting volume needs a whole number

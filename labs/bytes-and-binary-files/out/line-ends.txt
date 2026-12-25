@@ -1,0 +1,2 @@
+As bytes: b'one\r\ntwo\r\n'
+As text:  'one\ntwo\n'

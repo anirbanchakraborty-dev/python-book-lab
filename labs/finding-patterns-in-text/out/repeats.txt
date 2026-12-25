@@ -1,0 +1,5 @@
+go?al       ['goal', 'gal']
+go*al       ['goal', 'gooal', 'goooal', 'gal']
+go+al       ['goal', 'gooal', 'goooal']
+go{2}al     ['gooal']
+go{2,3}al   ['gooal', 'goooal']

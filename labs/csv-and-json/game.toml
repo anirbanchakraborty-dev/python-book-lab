@@ -1,0 +1,10 @@
+# Settings for the guessing game.
+title = "Guess the number"
+tries = 7
+hints = true
+levels = [10, 50, 100]
+released = 2027-06-19
+
+[player]
+name = "Mira"
+best = 4

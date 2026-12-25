@@ -1,0 +1,116 @@
+[[run]]
+name = "shopping"
+file = "shopping.py"
+
+[[run]]
+name = "whole-file"
+file = "whole_file.py"
+
+[[run]]
+name = "line-by-line"
+file = "line_by_line.py"
+
+[[run]]
+name = "into-a-list"
+file = "into_a_list.py"
+
+[[run]]
+name = "read-twice"
+file = "read_twice.py"
+
+[[run]]
+name = "diary"
+steps = ["diary.py", "diary.py"]
+talk = [["Today: ", "Planted beans."], ["Today: ", "Rain all day."]]
+
+[[run]]
+name = "write-numbers"
+file = "write_numbers.py"
+
+[[run]]
+name = "print-to-file"
+file = "print_to_file.py"
+
+[[run]]
+name = "two-encodings"
+file = "two_encodings.py"
+
+[[run]]
+name = "both-open"
+file = "both_open.py"
+
+[[run]]
+name = "where"
+file = "where.py"
+
+[[run]]
+name = "wrong-folder"
+file = "kitchen/read_menu.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "right-folder"
+file = "kitchen/read_menu_from_above.py"
+
+[[run]]
+name = "emptied"
+steps = ["show_scores.py", "add_score_wrong.py", "show_scores.py"]
+
+[[run]]
+name = "kept"
+steps = ["show_scores.py", "add_score.py", "show_scores.py"]
+
+[[run]]
+name = "wrong-mode"
+file = "wrong_mode.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "number-written"
+file = "number_written.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "closed-file"
+file = "closed_file.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "new-only"
+file = "new_only.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "word-counter"
+file = "word_counter.py"
+
+[[run]]
+name = "number-lines"
+file = "solutions/number_lines.py"
+
+[[run]]
+name = "merge-guests"
+file = "solutions/merge_guests.py"
+
+[[run]]
+name = "search-log"
+file = "solutions/search_log.py"
+talk = [["Search for: ", "door"]]
+
+[[run]]
+name = "search-log-nothing"
+file = "solutions/search_log.py"
+talk = [["Search for: ", "window"]]
+
+[[run]]
+name = "no-empty-lines"
+file = "solutions/no_empty_lines.py"
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"

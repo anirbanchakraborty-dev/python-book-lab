@@ -1,0 +1,5 @@
+07:02 door opened
+07:03 lights on
+08:15 door closed
+08:15 lights off
+17:40 door opened

@@ -1,0 +1,4 @@
+Read: 2027-06-19
+Not a date: 2027-13-19
+Not a date: 19 June
+time data '06/19/2027' does not match format '%d/%m/%Y'

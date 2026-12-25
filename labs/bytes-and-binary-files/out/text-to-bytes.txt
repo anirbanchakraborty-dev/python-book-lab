@@ -1,0 +1,5 @@
+b'caf\xc3\xa9'
+4 characters, 5 bytes
+café
+b'caf\xe9'
+7

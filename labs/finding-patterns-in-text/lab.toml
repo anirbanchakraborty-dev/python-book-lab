@@ -1,0 +1,97 @@
+[[run]]
+name = "find-dates"
+file = "find_dates.py"
+
+[[run]]
+name = "one-piece-at-a-time"
+file = "one_piece_at_a_time.py"
+
+[[run]]
+name = "match-or-none"
+file = "match_or_none.py"
+
+[[run]]
+name = "no-match"
+file = "no_match.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "sets-of-characters"
+file = "sets_of_characters.py"
+
+[[run]]
+name = "repeats"
+file = "repeats.py"
+
+[[run]]
+name = "edges"
+file = "edges.py"
+
+[[run]]
+name = "either"
+file = "either.py"
+
+[[run]]
+name = "groups"
+file = "groups.py"
+
+[[run]]
+name = "named-groups"
+file = "named_groups.py"
+
+[[run]]
+name = "every-match"
+file = "every_match.py"
+
+[[run]]
+name = "replace"
+file = "replace.py"
+
+[[run]]
+name = "raw-strings"
+file = "raw_strings.py"
+
+[[run]]
+name = "any-character"
+file = "any_character.py"
+
+[[run]]
+name = "small-letters"
+file = "small_letters.py"
+
+[[run]]
+name = "too-much"
+file = "too_much.py"
+
+[[run]]
+name = "too-much-repaired"
+file = "too_much_repaired.py"
+
+[[run]]
+name = "not-needed"
+file = "not_needed.py"
+
+[[run]]
+name = "not-needed-repaired"
+file = "not_needed_repaired.py"
+
+[[run]]
+name = "postal-code"
+file = "solutions/postal_code.py"
+
+[[run]]
+name = "hide-numbers"
+file = "solutions/hide_numbers.py"
+
+[[run]]
+name = "read-log"
+file = "solutions/read_log.py"
+
+[[run]]
+name = "times"
+file = "solutions/times.py"
+
+[[run]]
+name = "double-words"
+file = "solutions/double_words.py"

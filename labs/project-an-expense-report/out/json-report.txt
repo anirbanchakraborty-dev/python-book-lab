@@ -1,0 +1,19 @@
+{
+  "categories": {
+    "food": "99.95",
+    "home": "84.44",
+    "travel": "60.40"
+  },
+  "months": {
+    "2027-01": "91.40",
+    "2027-02": "95.55",
+    "2027-03": "57.84"
+  },
+  "left_out": [
+    "line 6: twelve is not an amount",
+    "line 8: there is no category",
+    "line 10: 2027-02-30 is not a date",
+    "line 12: -6.20 is not above zero",
+    "line 14: there is no amount"
+  ]
+}

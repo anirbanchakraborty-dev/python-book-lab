@@ -1,0 +1,6 @@
+Guests: 6
+Traceback (most recent call last):
+  File "/Users/reader/programming/mistake_shown.py", line 4, in <module>
+    print(f"Flour: {250 * gusts / 4:.0f} g")
+                          ^^^^^
+NameError: name 'gusts' is not defined. Did you mean: 'guests'?

@@ -1,0 +1,6 @@
+Guests: six
+Please type a whole number, such as 4.
+Guests: 
+Please type a whole number, such as 4.
+Guests: 6
+Flour: 375 g

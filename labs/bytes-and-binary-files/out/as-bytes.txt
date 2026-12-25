@@ -1,0 +1,4 @@
+sunset.bmp: 64 by 48 dots, 9270 bytes
+9270 bytes
+b'BM6$\x00\x00\x00\x00\x00\x006\x00\x00\x00'
+First dot: [30, 60, 255]

@@ -1,0 +1,5 @@
+{'kitchen': ['table', 'four chairs', 'kettle'], 'hall': ['umbrella stand', 'mirror'], 'bedroom': ['bed', 'lamp', 'wardrobe']}
+
+{'bedroom': ['bed', 'lamp', 'wardrobe'],
+ 'hall': ['umbrella stand', 'mirror'],
+ 'kitchen': ['table', 'four chairs', 'kettle']}

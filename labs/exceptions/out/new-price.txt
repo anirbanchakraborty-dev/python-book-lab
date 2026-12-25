@@ -1,0 +1,6 @@
+Price: cheap
+Try again: could not convert string to float: 'cheap'
+Price: -3
+Try again: a price cannot be below zero
+Price: 4.50
+The new price is 4.50.

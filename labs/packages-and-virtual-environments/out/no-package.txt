@@ -1,0 +1,5 @@
+$ python3 price_table.py
+Traceback (most recent call last):
+  File "/Users/reader/programming/price_table.py", line 1, in <module>
+    from tabulate import tabulate
+ModuleNotFoundError: No module named 'tabulate'

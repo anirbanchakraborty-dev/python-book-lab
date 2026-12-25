@@ -1,0 +1,4 @@
+fruit     price  left
+apples     2.40    12
+pears      3.15     7
+plums     10.00   140

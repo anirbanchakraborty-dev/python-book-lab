@@ -1,0 +1,4 @@
+Searched first: /Users/reader/programming
+My own module:  /Users/reader/programming/temperatures.py
+Python's module is another random.py
+Already loaded: True

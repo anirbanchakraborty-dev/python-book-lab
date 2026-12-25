@@ -1,0 +1,4 @@
+<re.Match object; span=(19, 29), match='2027-04-02'>
+2027-04-02
+19 29
+None

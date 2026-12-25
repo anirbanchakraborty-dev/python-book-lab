@@ -1,0 +1,2 @@
+Guests: six
+Please type a whole number.

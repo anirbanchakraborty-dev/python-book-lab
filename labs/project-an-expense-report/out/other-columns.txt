@@ -1,0 +1,1 @@
+other_columns.csv has no column called date

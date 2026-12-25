@@ -1,0 +1,4 @@
+die:    [2, 5, 5, 2, 3, 5, 4, 6]
+choice: blue
+sample: [5, 39, 1, 31, 17]
+shuffle: ['queen', 'jack', 'ace', 'king']

@@ -1,0 +1,19 @@
+import json
+
+NAME = "game_settings.json"
+
+
+def load_settings():
+    """Return the saved settings, or ask for them when nothing usable is saved."""
+    try:
+        with open(NAME, encoding="utf-8") as file:
+            return json.load(file)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {"player": input("Player: "), "highest": int(input("Highest number: "))}
+
+
+settings = load_settings()
+with open(NAME, "w", encoding="utf-8") as file:
+    json.dump(settings, file, indent=2)
+
+print(f"{settings['player']} plays from 1 to {settings['highest']}.")

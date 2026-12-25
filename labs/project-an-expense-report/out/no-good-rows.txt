@@ -1,0 +1,7 @@
+By category
+By month
+In all
+  total             0.00
+Rows added: 0. Rows left out: 2.
+  line 2: 4 January is not a date
+  line 3: free is not an amount

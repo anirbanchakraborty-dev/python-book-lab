@@ -1,0 +1,6 @@
+With 21:
+  else: twice the number is 42
+  finally: always runs
+With x:
+  except: x is not a number
+  finally: always runs

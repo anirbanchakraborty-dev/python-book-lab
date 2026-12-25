@@ -1,0 +1,7 @@
+sunset.bmp: 64 by 48 dots, 9270 bytes
+Traceback (most recent call last):
+  File "/Users/reader/programming/as_text.py", line 2, in <module>
+    print(file.read())
+          ~~~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 56: invalid start byte

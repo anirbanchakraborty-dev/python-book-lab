@@ -1,0 +1,10 @@
+The harbor office is closed on Friday.
+Boats that need water or fuel are asked
+to come on Thursday before noon.
+
+  > The harbor office is closed on
+  > Friday. Boats that need water or
+  > fuel are asked to come on Thursday
+  > before noon.
+
+The harbor office is closed on...

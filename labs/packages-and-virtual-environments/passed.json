@@ -1,0 +1,26 @@
+{
+  "files": {
+    "labs/packages-and-virtual-environments/in_environment.py": "77cec9e0e9160b92c7d9f35ee8beafc0f4b487fc34ce7922194a7b8823d389a7",
+    "labs/packages-and-virtual-environments/lab.toml": "26b9fccb8a35fe3eed6cd4a50700edc737cc9c5798760ab8b65abf10a77e40e1",
+    "labs/packages-and-virtual-environments/other_styles.py": "172000146a6b66f3b7044fed477670d3f72b6a8227258355ebf91c61c6478c3a",
+    "labs/packages-and-virtual-environments/out/check-packages.txt": "8c8db8c311ff888f141ca45d97bb2f9ff3a1560f3470bbcdee29d8b0e2e74132",
+    "labs/packages-and-virtual-environments/out/externally-managed.txt": "f487c95d91a8a6c632adfea339a9e33941a6c0c067e745105e9aa2b476bd61ca",
+    "labs/packages-and-virtual-environments/out/from-the-file.txt": "3cd62951232a3edf8e2e123c161f8947d267cebfadfb5b94e741544e0b7c7875",
+    "labs/packages-and-virtual-environments/out/in-environment.txt": "bba488d40e9328bd36dcffd8839b546c80f5f7439b6b995c2f27fc3728ebe798",
+    "labs/packages-and-virtual-environments/out/listing.txt": "0152262d22c0c5cf329d9b2a98ec0ece9ff0380dcfc9b22d4960635ed60972ea",
+    "labs/packages-and-virtual-environments/out/make-environment.txt": "b7a71d856134ab3c2dc35c77aebef5e7eabc026ffffa08eb63e6641d3f667ed9",
+    "labs/packages-and-virtual-environments/out/no-package.txt": "7ec5f1c3340df4fd60b2515ba5d2534345bf23dc87504983a02ff2cee6a2c186",
+    "labs/packages-and-virtual-environments/out/no-such-version.txt": "b9d8682ffd89fc198c6f172f389fdde81544cadeab26f11b44836b4eada20123",
+    "labs/packages-and-virtual-environments/out/other-styles.txt": "d3cce3ff411bd7d94f5bac0dec5ddae0176833209c1eba2e116bc56154e12a0f",
+    "labs/packages-and-virtual-environments/out/price-table.txt": "887bcd59ff683ddd6c119c06fd1341e1dab6df8ace4d28f25eefedc5b07be76a",
+    "labs/packages-and-virtual-environments/out/same-table.txt": "a857128ea2d659b330124fd7580c272ca119edb38f744a8391de3e22cece8cd7",
+    "labs/packages-and-virtual-environments/out/scores.txt": "29434c72a19414a9015bc4157e708289d37f2dba4fcfd64b7233aac761cb04de",
+    "labs/packages-and-virtual-environments/out/without-a-package.txt": "c640b16984a4c795c2c97cb1137ab1b36e6ba6c4a1300c7deb126e0f935cc9c4",
+    "labs/packages-and-virtual-environments/price_table.py": "2111574eacef040bbdf77b3decc46e02a69776815081680c99aade53ce1f8032",
+    "labs/packages-and-virtual-environments/requirements.txt": "1f0685e8eaede958df10404c33315abd55c7bd5b6f936edb2a3805b80ade26ab",
+    "labs/packages-and-virtual-environments/solutions/check_packages.py": "3242eb9576800e39b0e02552acb929ebd4df710567deebce92a9635ce54e093c",
+    "labs/packages-and-virtual-environments/solutions/same_table.py": "1d5cb8d461e0cd4ce66ff58f05d0a9980cd686a369cfd08caaebdbc6e2983344",
+    "labs/packages-and-virtual-environments/solutions/scores.py": "dfc5ec31009f50a159184747176b4e979cfbd88ac67a4d6954f8ca9d81a9c5aa",
+    "labs/packages-and-virtual-environments/without_a_package.py": "56778cc7049961d7c658331b990ea0d72a617e4115de0e260e92b4ad591f10a5"
+  }
+}

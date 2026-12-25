@@ -1,0 +1,6 @@
+['cat', 'cat', 'cat']
+['cat', 'cat']
+None
+1234 True True
+12345 True False
+a1234 True False

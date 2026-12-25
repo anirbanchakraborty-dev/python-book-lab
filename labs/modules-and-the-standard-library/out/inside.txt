@@ -1,0 +1,7 @@
+['FREEZING', 'celsius', 'fahrenheit']
+Turn temperatures from one scale into another.
+Help on function fahrenheit in module temperatures:
+
+fahrenheit(celsius)
+    Return a Celsius temperature in degrees Fahrenheit.
+

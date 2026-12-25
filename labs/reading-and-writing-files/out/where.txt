@@ -1,0 +1,4 @@
+Python is working in /Users/reader/programming
+recipe.txt is here: True
+menu.txt is here: False
+kitchen/menu.txt is here: True

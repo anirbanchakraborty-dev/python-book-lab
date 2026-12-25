@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/mixed.py", line 5, in <module>
+    print("In time:", posted < closing)
+                      ^^^^^^^^^^^^^^^^
+TypeError: can't compare offset-naive and offset-aware datetimes

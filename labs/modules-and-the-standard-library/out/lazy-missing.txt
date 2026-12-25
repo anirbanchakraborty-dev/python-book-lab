@@ -1,0 +1,13 @@
+The import line has run.
+Traceback (most recent call last):
+  File "/Users/reader/programming/lazy_missing.py", line 1, in <module>
+    lazy import temperature
+ImportError: lazy import of 'temperature' raised an exception during resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/reader/programming/lazy_missing.py", line 4, in <module>
+    print(temperature.fahrenheit(20))
+          ^^^^^^^^^^^
+ModuleNotFoundError: No module named 'temperature'. Did you mean: 'temperatures'?

@@ -1,0 +1,1 @@
+empty.csv has no column called date

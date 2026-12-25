@@ -1,0 +1,2 @@
+My name is who_am_i
+I am __main__ and I imported who_am_i

@@ -1,0 +1,6 @@
+$ python3 convert.py 20 > result.txt
+$ cat result.txt
+20.0 C is 68.0 F
+$ python3 convert.py warm > result.txt
+warm is not a number
+$ cat result.txt

@@ -1,0 +1,10 @@
+Your guess: fifty
+Please type a whole number.
+Your guess: 150
+Please stay between 1 and 100.
+Your guess: 50
+Too low.
+Your guess: 90
+Too high.
+Your guess: 80
+Right.

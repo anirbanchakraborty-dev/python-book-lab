@@ -1,0 +1,4 @@
+<class 'dict'> True
+Tides
+Tides: 1 of 3 on the shelf
+Knots: 1 of 1 on the shelf

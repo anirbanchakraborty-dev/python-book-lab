@@ -1,0 +1,4 @@
+Player: Mira
+Highest number: 50
+Mira plays from 1 to 50.
+Mira plays from 1 to 50.
