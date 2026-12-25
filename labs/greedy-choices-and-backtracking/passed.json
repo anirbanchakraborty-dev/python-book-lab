@@ -1,0 +1,32 @@
+{
+  "files": {
+    "labs/greedy-choices-and-backtracking/change.py": "9f12fc728bc56a3beb3a3ac15d680f5455b74bda43215ac3a974f3987b88c24d",
+    "labs/greedy-choices-and-backtracking/counterexample.py": "7f15e02c450faf9dbb97e2ea311b9ccfd88a7f3212187a95f9a919212759b6a6",
+    "labs/greedy-choices-and-backtracking/every_change.py": "e558a7efe7934a2343aba55b9115fb56cd1c9de683f5d36e042d6934c67d933c",
+    "labs/greedy-choices-and-backtracking/every_row.py": "efd0e54682ae09569cdd895dededee38c992470f0a9ce3a5c8ab61daa524a49a",
+    "labs/greedy-choices-and-backtracking/four_queens.py": "c38e6c3ccf8a3ffdb7b39d59905f83f70ff5f6448cc815c1d62dd03a6c96e5af",
+    "labs/greedy-choices-and-backtracking/lab.toml": "a8eec597536faa7386ed923892a5f98e75182340bfea9eeebea075630a35ba6f",
+    "labs/greedy-choices-and-backtracking/not_copied.py": "8e28b111ed5b7f380f7b01883edd85a68425e693f96f9eeab8aa5f647a32cdb4",
+    "labs/greedy-choices-and-backtracking/not_undone.py": "e4c9727098bcd277ec8585ec6e683a70da16db6524377c0792840a75eb4759a0",
+    "labs/greedy-choices-and-backtracking/out/change.txt": "b94706994f94dd176621bbf99f23cf1ececc08253aa9db659c41c2c1dab63452",
+    "labs/greedy-choices-and-backtracking/out/counterexample.txt": "56f125f9eb9aa495d9cb9ce1cb8404c61f804ad090b1b8d6daabbeb887a027f5",
+    "labs/greedy-choices-and-backtracking/out/every-change.txt": "8f3a0beb3eb6e1455f970eed28ba3d3e430d8c79849503ab72849c2cf266c9cc",
+    "labs/greedy-choices-and-backtracking/out/every-order.txt": "dd57d1034d3b4bfd4c4ff968b00d07910840861c5556975ddbfb73ac750b16d5",
+    "labs/greedy-choices-and-backtracking/out/every-row.txt": "e7b268a90af1c13007285b083cad104046a40c3df036ecae86303055380dfa6d",
+    "labs/greedy-choices-and-backtracking/out/four-queens.txt": "738055847d126bdcd6643ac3a1a3af72509c089e05ba1df58e4824d2d7e1a207",
+    "labs/greedy-choices-and-backtracking/out/meetings.txt": "241d7d1e94ebd5d9243daa6602d40f0ac9b83a6915ddd49bafa8510dc6693c8a",
+    "labs/greedy-choices-and-backtracking/out/not-copied.txt": "0c3cff1a2c846c35d8b9f66f7eaa2202c95623e891a9d5fb0d865716f9b0cf80",
+    "labs/greedy-choices-and-backtracking/out/not-undone.txt": "a45a1e2a3594e211e1a2b176d60e966dfe114c1d347a9958b54825066fa0a48b",
+    "labs/greedy-choices-and-backtracking/out/own-coins.txt": "fba98c7841b3d2af856c3da95cc9ce81b2c3e9b1c8300307f5e026fc1043ce0d",
+    "labs/greedy-choices-and-backtracking/out/pack-a-bag.txt": "71d952811d2b4662536478fee461878b15555d2ec35634f9bd6be65fb02cc4a8",
+    "labs/greedy-choices-and-backtracking/out/queens.txt": "c5b5fe8fcbc18abcd0941d26e31c8bb4f03495965566f804a60cef4a64f66746",
+    "labs/greedy-choices-and-backtracking/out/small-sudoku.txt": "57476bf41d4ab229b7ba7f8598f185d3822393031bbc7b17643bc1ad6f989187",
+    "labs/greedy-choices-and-backtracking/queens.py": "dc70cc91f0ac6fe1b5bc100934912e70b11268272160d381a727f66c914f21c6",
+    "labs/greedy-choices-and-backtracking/solutions/every_order.py": "6ff42ed2af1cc300c945b36b969c16c9a06004a7e9aba423e0149888c5e7e989",
+    "labs/greedy-choices-and-backtracking/solutions/meetings.py": "a7c1548c1343ed7fcb39d4db1c5ad97bea1d199e5afd576738ac09bf6c205890",
+    "labs/greedy-choices-and-backtracking/solutions/own_coins.py": "ef89238675aa3d877137bcf8f64c13afa9a46125964a291092dda89952c34330",
+    "labs/greedy-choices-and-backtracking/solutions/pack_a_bag.py": "e2e997ef458ef58fd62ebb7364f0ae9d7372cc42cacc0cb6c1232811b87e419d",
+    "labs/greedy-choices-and-backtracking/solutions/small_sudoku.py": "e2913908fe340b73bdca0187c3c891ae5751111b2ce7471496da0496ed90d09d",
+    "labs/greedy-choices-and-backtracking/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc"
+  }
+}

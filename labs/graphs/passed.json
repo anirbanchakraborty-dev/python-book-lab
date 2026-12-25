@@ -1,0 +1,31 @@
+{
+  "files": {
+    "labs/graphs/deepest_first.py": "42831c71037a5a28a19e71032d05c072d9488d310f96dafdd0b0416eafe8c5a6",
+    "labs/graphs/fewest_stops.py": "ab470c940336611b8a312832db253bbbce6ac667f0857ef2e71632e2f5b3a6df",
+    "labs/graphs/lab.toml": "0ad27d1ba02a5f2c0a00f09340a382ffd9f1faaf449579c026d20f2eaf4012e9",
+    "labs/graphs/nearest_first.py": "4bbef4082a0d0aa0abd45339cc1e4eadfd20d35d0da7e6d550b70dc5ca3a9af0",
+    "labs/graphs/never_visited.py": "cd7cada6be854d0b32d21defc965643e472538e42f34e97f8cfa1138056e85e0",
+    "labs/graphs/out/deepest-first.txt": "64257e3d3472555a861eed7eda493db3d23dd0f2d411df446437ee65505255a4",
+    "labs/graphs/out/fewest-stops.txt": "0e00bc56109354fcb4f27bc59ab0e4ccc55db39afbfcc7428f06af0b6c0111d8",
+    "labs/graphs/out/groups-of-friends.txt": "5ebce497f708f9a9a5beed5f00216f7fc99650321a267576905168614e599c75",
+    "labs/graphs/out/maze.txt": "c7064f49ea502129498f753182239fb3b73c57e56aaa41af0a1e473084019646",
+    "labs/graphs/out/nearest-first.txt": "244f4f203852a1a99fe3046d8b5bc032a0c6004861ae19c3662792420140ab03",
+    "labs/graphs/out/never-visited.txt": "20d7970f55a7a64b9c6866de17ea2f79b93461fcc084aecdececb8844f899003",
+    "labs/graphs/out/ready-order.txt": "47ae18c721bb64f5ed1e46ea2ddf078aa174085efd20ae9fad224f681633b7f3",
+    "labs/graphs/out/stored.txt": "a870eb0fd847bfd21eb02813bc14815fc9331b6b018ff33e80d71e12846d020c",
+    "labs/graphs/out/task-order.txt": "960b1cb150fe8bdb493f06782d3dd347d9f3b04ced4171805f6432d1b1049024",
+    "labs/graphs/out/visited-repaired.txt": "921cd37219e287eca62458bdfb7d0c9d03685f914cf96b60681c5730a0f53681",
+    "labs/graphs/out/within-two-stops.txt": "8df2caa37d4f969de5ff4af895b25e52c87ea3039afebd71aa13116f7103ddd4",
+    "labs/graphs/out/work.txt": "dd9fb199e44a8d4125ef7af6ef328cf20697878108b866c46326f1ad98a42dcb",
+    "labs/graphs/ready_order.py": "c903dcb94bc4d1145f97eb822cebf7fa5c56075de26f0109dae2f388ef04a642",
+    "labs/graphs/solutions/groups_of_friends.py": "19d0ca06213ab3b87c8c8d11cff6674a215abf0b2384e5831e9f4e13aeb31cc8",
+    "labs/graphs/solutions/maze.py": "f673c7375bcb17b5e0be4439ba807a194ce0b8adb225eb2b543b8d82f20790f2",
+    "labs/graphs/solutions/task_order.py": "df12fa49d35e5974f36a112c486230db840e9c4dc21e98bbe7c449b34fe6d33e",
+    "labs/graphs/solutions/visited_repaired.py": "f2f7184dcfad0c306bd702116739dc06eba7b4e18f9678fc9356a493a26f6a72",
+    "labs/graphs/solutions/within_two_stops.py": "a5fcb68e2ece4b412a1ddbd243e19f7d01be30bd6d1b9545910be5862a7aeda3",
+    "labs/graphs/stations.py": "04e7460bdf813f37ada27f522c9182ef46756bb99a042f325404bdff5e51660c",
+    "labs/graphs/stored.py": "d01e12784437e02c45c9b20fe0ebc5b4b6c0471428972e61cd452e7959f405a9",
+    "labs/graphs/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc",
+    "labs/graphs/work.py": "d88aaebde3afa2900bde69b6648074e2d08d099a65d0c358c8e6e8bf8adbbd12"
+  }
+}

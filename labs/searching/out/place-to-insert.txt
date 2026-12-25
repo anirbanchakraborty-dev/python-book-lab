@@ -1,0 +1,6 @@
+23 goes to position 0: [23]
+8 goes to position 0: [8, 23]
+42 goes to position 2: [8, 23, 42]
+8 goes to position 1: [8, 8, 23, 42]
+99 goes to position 4: [8, 8, 23, 42, 99]
+1 goes to position 0: [1, 8, 8, 23, 42, 99]

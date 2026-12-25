@@ -1,0 +1,23 @@
+the row of eight cards
+| Method    | Comparisons |
+| --------- | ----------- |
+| selection | 28          |
+| insertion | 22          |
+| merge     | 17          |
+| quicksort | 15          |
+| sorted()  | 18          |
+
+shuffled cards
+| Cards | selection | insertion | merge | quicksort | sorted() |
+| ----- | --------- | --------- | ----- | --------- | -------- |
+| 250   | 31,125    | 15,187    | 1,667 | 2,077     | 1,661    |
+| 500   | 124,750   | 62,819    | 3,866 | 4,758     | 3,820    |
+| 1000  | 499,500   | 258,427   | 8,712 | 11,795    | 8,655    |
+
+1,000 cards
+| Order         | selection | insertion | merge | quicksort | sorted() |
+| ------------- | --------- | --------- | ----- | --------- | -------- |
+| shuffled      | 499,500   | 258,427   | 8,712 | 11,795    | 8,655    |
+| sorted        | 499,500   | 999       | 4,932 | 7,987     | 999      |
+| nearly sorted | 499,500   | 1,008     | 4,936 | 7,997     | 1,255    |
+| largest first | 499,500   | 499,500   | 5,044 | 8,406     | 999      |

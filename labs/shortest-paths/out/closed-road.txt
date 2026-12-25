@@ -1,0 +1,3 @@
+every road open: 14 km, Alder > Cedar > Birch > Dell > Fern
+Birch to Cedar closed: 16 km, Alder > Cedar > Dell > Fern
+Dell to Fern closed: 16 km, Alder > Cedar > Birch > Dell > Elm > Fern

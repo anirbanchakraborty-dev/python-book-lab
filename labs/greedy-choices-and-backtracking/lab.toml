@@ -1,0 +1,51 @@
+[[run]]
+name = "change"
+file = "change.py"
+
+[[run]]
+name = "every-change"
+file = "every_change.py"
+
+[[run]]
+name = "counterexample"
+file = "counterexample.py"
+
+[[run]]
+name = "four-queens"
+file = "four_queens.py"
+
+[[run]]
+name = "queens"
+file = "queens.py"
+
+[[run]]
+name = "every-row"
+file = "every_row.py"
+
+[[run]]
+name = "not-undone"
+file = "not_undone.py"
+
+[[run]]
+name = "not-copied"
+file = "not_copied.py"
+
+[[run]]
+name = "meetings"
+file = "solutions/meetings.py"
+
+[[run]]
+name = "small-sudoku"
+file = "solutions/small_sudoku.py"
+
+[[run]]
+name = "pack-a-bag"
+file = "solutions/pack_a_bag.py"
+
+[[run]]
+name = "every-order"
+file = "solutions/every_order.py"
+
+[[run]]
+name = "own-coins"
+file = "solutions/own_coins.py"

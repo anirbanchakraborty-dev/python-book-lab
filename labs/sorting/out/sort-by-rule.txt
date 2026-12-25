@@ -1,0 +1,6 @@
+Leo 49
+Omar 51
+Mei 54
+Anna 54
+True
+['apple', 'Fig', 'pear']

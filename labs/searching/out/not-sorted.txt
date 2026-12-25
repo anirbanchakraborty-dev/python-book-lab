@@ -1,0 +1,7 @@
+23 in the list: True
+found by halving at: 4
+12 in the list: True
+found by halving at: None
+bisect would put 12 at: 6
+missed: 7 of 10: [38, 91, 12, 2, 72, 16, 8]
+missed after sorting: 0

@@ -1,0 +1,5 @@
+6 from coins of 1, 3 and 4: 2
+6 from coins of 1 and 5: 2
+6 from coins of 1 and 6: 2
+6 from coins of 1: 2
+6 from coins of 1, asked first: 6

@@ -1,0 +1,4 @@
+fewest roads: Alder > Birch > Dell > Fern
+  3 roads, 16 km
+shortest: Alder > Cedar > Birch > Dell > Fern
+  4 roads, 14 km

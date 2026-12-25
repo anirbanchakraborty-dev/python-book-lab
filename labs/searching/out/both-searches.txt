@@ -1,0 +1,11 @@
+1000 numbers, from 3 to 3000
+| Wanted | In the list | From the start | By halving |
+| ------ | ----------- | -------------- | ---------- |
+| 3      | yes         | 1              | 9          |
+| 1500   | yes         | 500            | 1          |
+| 2190   | yes         | 730            | 8          |
+| 3000   | yes         | 1000           | 10         |
+| 2000   | no          | 1000           | 10         |
+
+from the start: at most 1000, on average 500.5
+by halving: at most 10, on average 8.987

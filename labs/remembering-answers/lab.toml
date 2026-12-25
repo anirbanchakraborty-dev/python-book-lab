@@ -1,0 +1,63 @@
+[[run]]
+name = "repeated-calls"
+file = "repeated_calls.py"
+
+[[run]]
+name = "call-tree"
+file = "call_tree.py"
+
+[[run]]
+name = "years"
+file = "years.py"
+
+[[run]]
+name = "kept-answers"
+file = "kept_answers.py"
+
+[[run]]
+name = "with-cache"
+file = "with_cache.py"
+
+[[run]]
+name = "from-below"
+file = "from_below.py"
+
+[[run]]
+name = "coins"
+file = "coins.py"
+
+[[run]]
+name = "coins-shown"
+file = "coins_shown.py"
+
+[[run]]
+name = "coin-work"
+file = "coin_work.py"
+
+[[run]]
+name = "key-left-out"
+file = "key_left_out.py"
+
+[[run]]
+name = "whole-key"
+file = "whole_key.py"
+
+[[run]]
+name = "grid-paths"
+file = "solutions/grid_paths.py"
+
+[[run]]
+name = "best-bag"
+file = "solutions/best_bag.py"
+
+[[run]]
+name = "compare-words"
+file = "solutions/compare_words.py"
+
+[[run]]
+name = "stairs"
+file = "solutions/stairs.py"
+
+[[run]]
+name = "ways-to-pay"
+file = "solutions/ways_to_pay.py"

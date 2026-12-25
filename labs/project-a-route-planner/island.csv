@@ -1,0 +1,15 @@
+road,from,to,km,minutes
+Coast Highway,Harbor,Seaview,14,10
+Coast Highway,Seaview,Rockport,18,13
+Coast Highway,Rockport,Lighthouse,21,15
+Coast Highway,Lighthouse,Eastbay,16,12
+Market Street,Harbor,Oldtown,3.5,8
+Valley Road,Oldtown,Greenfield,6,9
+Valley Road,Greenfield,Millbrook,5.5,8
+Valley Road,Millbrook,Eastbay,12,17
+Orchard Lane,Greenfield,Seaview,7,12
+Mountain Pass,Millbrook,Summit,6,14
+Mountain Pass,Summit,Rockport,9,18
+Quarry Road,Summit,Stonegate,4,9
+Quarry Road,Stonegate,Lighthouse,8,12
+Causeway,Northport,Bird Island,2,4

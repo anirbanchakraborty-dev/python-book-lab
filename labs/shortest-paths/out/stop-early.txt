@@ -1,0 +1,3 @@
+Birch: 5 km after finishing Alder, Cedar, Birch
+Dell: 9 km after finishing Alder, Cedar, Birch, Dell
+Fern: 14 km after finishing Alder, Cedar, Birch, Dell, Elm, Fern

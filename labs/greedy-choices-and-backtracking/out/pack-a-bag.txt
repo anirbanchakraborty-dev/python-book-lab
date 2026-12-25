@@ -1,0 +1,19 @@
+nothing: 0 kg, value 0
+map: 1 kg, value 1
+food: 3 kg, value 6
+food, map: 4 kg, value 7
+book: 3 kg, value 6
+book, map: 4 kg, value 7
+book, food: 6 kg, value 12
+book, food, map: 7 kg, too heavy
+lamp: 5 kg, value 10
+lamp, map: 6 kg, value 11
+lamp, food: 8 kg, too heavy
+lamp, food, map: 9 kg, too heavy
+lamp, book: 8 kg, too heavy
+lamp, book, map: 9 kg, too heavy
+lamp, book, food: 11 kg, too heavy
+lamp, book, food, map: 12 kg, too heavy
+16 ways
+best: book, food, value 12
+most valuable first: lamp, map, value 11

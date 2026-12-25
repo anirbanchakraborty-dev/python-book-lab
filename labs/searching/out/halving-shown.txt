@@ -1,0 +1,16 @@
+wanted: 23
+| Round | Low | High | Middle | Number there | What happens   | Possible before            |
+| ----- | --- | ---- | ------ | ------------ | -------------- | -------------------------- |
+| 1     | 0   | 9    | 4      | 16           | low becomes 5  | 2 5 8 12 16 23 38 56 72 91 |
+| 2     | 5   | 9    | 7      | 56           | high becomes 6 | 23 38 56 72 91             |
+| 3     | 5   | 6    | 5      | 23           | found          | 23 38                      |
+
+wanted: 24
+| Round | Low | High | Middle | Number there | What happens        | Possible before            |
+| ----- | --- | ---- | ------ | ------------ | ------------------- | -------------------------- |
+| 1     | 0   | 9    | 4      | 16           | low becomes 5       | 2 5 8 12 16 23 38 56 72 91 |
+| 2     | 5   | 9    | 7      | 56           | high becomes 6      | 23 38 56 72 91             |
+| 3     | 5   | 6    | 5      | 23           | low becomes 6       | 23 38                      |
+| 4     | 6   | 6    | 6      | 38           | high becomes 5      | 38                         |
+| 5     | 6   | 5    |        |              | low has passed high |                            |
+

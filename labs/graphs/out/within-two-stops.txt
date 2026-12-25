@@ -1,0 +1,7 @@
+Harbor to Harbor: 0
+Harbor to Museum: 1
+Harbor to Market: 1
+Harbor to Park: 2
+Harbor to Theater: 2
+Island to Island: 0
+Island to Lighthouse: 1

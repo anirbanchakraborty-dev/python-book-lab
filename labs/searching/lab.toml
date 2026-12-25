@@ -1,0 +1,51 @@
+[[run]]
+name = "both-searches"
+file = "both_searches.py"
+
+[[run]]
+name = "halving"
+file = "halving.py"
+
+[[run]]
+name = "halving-shown"
+file = "halving_shown.py"
+
+[[run]]
+name = "edges"
+file = "edges.py"
+
+[[run]]
+name = "longer-lists"
+file = "longer_lists.py"
+
+[[run]]
+name = "with-bisect"
+file = "with_bisect.py"
+
+[[run]]
+name = "not-sorted"
+file = "not_sorted.py"
+
+[[run]]
+name = "end-never-moves"
+file = "end_never_moves.py"
+
+[[run]]
+name = "first-of-equal"
+file = "solutions/first_of_equal.py"
+
+[[run]]
+name = "place-to-insert"
+file = "solutions/place_to_insert.py"
+
+[[run]]
+name = "square-root"
+file = "solutions/square_root.py"
+
+[[run]]
+name = "how-many-between"
+file = "solutions/how_many_between.py"
+
+[[run]]
+name = "end-repaired"
+file = "solutions/end_repaired.py"

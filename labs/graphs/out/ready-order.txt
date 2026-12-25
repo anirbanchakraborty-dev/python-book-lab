@@ -1,0 +1,2 @@
+set the table, heat the pan, write a list, shop, chop, cook, eat
+Refused: ('nodes are in a cycle', ['find the key', 'open the door', 'find the key'])

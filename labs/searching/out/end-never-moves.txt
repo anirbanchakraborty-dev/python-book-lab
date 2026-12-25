@@ -1,0 +1,7 @@
+round 1: low 0, high 3, middle 1
+round 2: low 1, high 3, middle 2
+round 3: low 2, high 3, middle 2
+round 4: low 2, high 3, middle 2
+round 5: low 2, high 3, middle 2
+round 6: low 2, high 3, middle 2
+stopped by hand

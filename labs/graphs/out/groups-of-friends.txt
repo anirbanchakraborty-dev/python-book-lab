@@ -1,0 +1,3 @@
+3 in a group: Anna, Omar, Sofia
+3 in a group: Leo, Mei, Ravi
+1 in a group: Nora

@@ -1,0 +1,32 @@
+{
+  "files": {
+    "labs/searching/both_searches.py": "c63bc9038c1d368a6c9df9c6c395069651ab096a0bdf0c1f7f64875875b85939",
+    "labs/searching/edges.py": "d234010ce4cdbac1b474d14063ab6c159bc069385e97613aab522bc5a4ee0fdd",
+    "labs/searching/end_never_moves.py": "07daf128fdf3d3f0d036d70e353ed01312790ffeb894c9909f1c90277cf08890",
+    "labs/searching/halving.py": "3314ead705ac6801652c1049220e201b5e2de91aa002bd0b0eb23287c8d70408",
+    "labs/searching/halving_shown.py": "314af497b284916e7f8c810c066ad481b5ef5b3f7df86e80de4f3ec1e1d87a0a",
+    "labs/searching/lab.toml": "3b197196df155029e86c0eec4c76b4af2d36d0225763fc3d2b48cdefa2c3226b",
+    "labs/searching/longer_lists.py": "6dc70be15ba338dbbbe2bdc9cb602f49a1eb843ad4c8c1511a7e8aead06019b1",
+    "labs/searching/not_sorted.py": "4aa7fa820cd18f4e2bb6375b7b7423dc5ff76f42e5f55c856704f7599234ee82",
+    "labs/searching/out/both-searches.txt": "09bf962f6068cae7360b53e8120a7632fcf14958435d2112812d2ca976790604",
+    "labs/searching/out/edges.txt": "6c34532ebdff7342a4c335355b46b5222e7ca65c8887cdd12912b20b6c31216e",
+    "labs/searching/out/end-never-moves.txt": "5101497de69ebd29fe961f85fdcc4d2ab312bda83515a7279c118fe1284b91ca",
+    "labs/searching/out/end-repaired.txt": "70db16a9a19fa3fc61db31c70e1accc62ea5daf203f70bc73c7703bd7601e6e1",
+    "labs/searching/out/first-of-equal.txt": "4807a037bd82a26504bb57b903026b9de306855da6d9ca9ef9e7b35c059682a2",
+    "labs/searching/out/halving-shown.txt": "e044fa989dc7a2e59441cdc5b4a56470bc52f3b5d8c4cbc2430241d8e379bc83",
+    "labs/searching/out/halving.txt": "e77d52590980e2528bea784b0c1e865abf333c7a02803b1e85339f7704393c9f",
+    "labs/searching/out/how-many-between.txt": "a15302dddb43cf5619566e4460631c6134bae02762e7a721503c7544ef3438a7",
+    "labs/searching/out/longer-lists.txt": "9c916e35be7cfd3a4aedb13ec949b300ad2f72af48e31348b09b38d0edf162be",
+    "labs/searching/out/not-sorted.txt": "e678dec58a8d8c439009b35d5311801e517f52a1731ccc3dd721a1410516261d",
+    "labs/searching/out/place-to-insert.txt": "adea279434a67799c7acb93cc12ade723278740c165018efaf8e06be89a90305",
+    "labs/searching/out/square-root.txt": "72294c7f4c33f09d69f9860f4db8cd3f46cf8fafc3b1258bab63f07035f7f29e",
+    "labs/searching/out/with-bisect.txt": "1da0a0ac6b614599b6fb38c66ae9cdcb43121bc61dcffe83c1beaa8e2b196e9d",
+    "labs/searching/solutions/end_repaired.py": "b7a36103219e81c6e790a0ed14f71d276b22ffb9c97ea15a3c1a562fb3db57da",
+    "labs/searching/solutions/first_of_equal.py": "1df63bc863788e98920a7a9d3c348a3b74d0b59a67ad57a4bc2a7ceb6be84798",
+    "labs/searching/solutions/how_many_between.py": "112e1bd744850eaf04d2925d81dcf76fa47d300ebf78be19804610b8a15f243c",
+    "labs/searching/solutions/place_to_insert.py": "f3a03ae6b775e04c5925333d2da885d3b3adafcf04e999c2ab6d6d4064d26774",
+    "labs/searching/solutions/square_root.py": "970497244e2bf81f78a8278186830307706a9fc96a44a5e9bbe570198c559fb5",
+    "labs/searching/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc",
+    "labs/searching/with_bisect.py": "4e636534e49819721ccad3ddee15227142dfae6175e1e297430654365b96ce0c"
+  }
+}

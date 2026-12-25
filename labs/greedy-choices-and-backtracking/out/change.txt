@@ -1,0 +1,14 @@
+68 from coins of [1, 2, 5, 10, 20, 50]
+  take 50, 18 left
+  take 10, 8 left
+  take 5, 3 left
+  take 2, 1 left
+  take 1, 0 left
+  5 coins
+6 from coins of [1, 3, 4]
+  take 4, 2 left
+  take 1, 1 left
+  take 1, 0 left
+  3 coins
+6 from coins of [4, 5]
+  no change found

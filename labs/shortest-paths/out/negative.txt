@@ -1,0 +1,4 @@
+the method says: 5, Start > Bridge > Tower
+every way tried:
+  4, Start > Cave > Bridge > Tower
+  5, Start > Bridge > Tower

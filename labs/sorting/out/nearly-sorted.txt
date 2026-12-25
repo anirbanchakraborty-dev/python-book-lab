@@ -1,0 +1,12 @@
+10 is added at the end of 1,000 even numbers
+  selection_sort: 500,500
+  insertion_sort: 1,994
+  merge_sort: 4,947
+  quicksort: 8,158
+  sorted: 1,008
+1,990 is added at the end
+  selection_sort: 500,500
+  insertion_sort: 1,004
+  merge_sort: 4,940
+  quicksort: 7,997
+  sorted: 1,021

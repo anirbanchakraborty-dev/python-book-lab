@@ -1,0 +1,14 @@
+| Step | Taken    | What happens          | Stack afterwards, top last |
+| ---- | -------- | --------------------- | -------------------------- |
+| 1    | Harbor   | visited               | Museum, Market             |
+| 2    | Market   | visited from Harbor   | Museum, Park               |
+| 3    | Park     | visited from Market   | Museum, Museum, Hospital   |
+| 4    | Hospital | visited from Park     | Museum, Museum, Airport    |
+| 5    | Airport  | visited from Hospital | Museum, Museum, Theater    |
+| 6    | Theater  | visited from Airport  | Museum, Museum, Museum     |
+| 7    | Museum   | visited from Theater  | Museum, Museum             |
+| 8    | Museum   | visited already       | Museum                     |
+| 9    | Museum   | visited already       | empty                      |
+
+order: Harbor, Market, Park, Hospital, Airport, Theater, Museum
+way found: Harbor > Market > Park > Hospital > Airport: 4 stops

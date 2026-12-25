@@ -1,0 +1,6 @@
+Alder: 0 km, Alder
+Birch: 5 km, Alder > Cedar > Birch
+Cedar: 3 km, Alder > Cedar
+Dell: 9 km, Alder > Cedar > Birch > Dell
+Elm: 12 km, Alder > Cedar > Birch > Dell > Elm
+Fern: 14 km, Alder > Cedar > Birch > Dell > Fern

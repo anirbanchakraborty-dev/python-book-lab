@@ -1,0 +1,8 @@
+start:  | 7 2 9 4 8 1 6 3
+pass 1: 1 | 2 9 4 8 7 6 3   comparisons 7
+pass 2: 1 2 | 9 4 8 7 6 3   comparisons 13
+pass 3: 1 2 3 | 4 8 7 6 9   comparisons 18
+pass 4: 1 2 3 4 | 8 7 6 9   comparisons 22
+pass 5: 1 2 3 4 6 | 7 8 9   comparisons 25
+pass 6: 1 2 3 4 6 7 | 8 9   comparisons 27
+pass 7: 1 2 3 4 6 7 8 | 9   comparisons 28

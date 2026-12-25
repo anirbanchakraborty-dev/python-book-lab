@@ -1,0 +1,7 @@
+Anna, Mei, Omar
+Anna, Omar, Mei
+Mei, Anna, Omar
+Mei, Omar, Anna
+Omar, Anna, Mei
+Omar, Mei, Anna
+same as itertools: True

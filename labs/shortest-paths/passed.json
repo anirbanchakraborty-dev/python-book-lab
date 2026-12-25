@@ -1,0 +1,29 @@
+{
+  "files": {
+    "labs/shortest-paths/by_hand.py": "5327eefeeb38f6ee2bc55b7990e71809946d6d020aa9aa4820dee35717431e14",
+    "labs/shortest-paths/distances.py": "b4779c120729fda49103b8476246602ff6a0c6405f0154695206f5e541d71b2a",
+    "labs/shortest-paths/fewest_or_shortest.py": "a4f926fced68d91cc1ece9315c7c94bc80a49bd03b7d96e0e73a3d00f4e58412",
+    "labs/shortest-paths/lab.toml": "1516dbff60f594046ec7ca47ef0cda52f8a992f597b020725798d00d255dbcef",
+    "labs/shortest-paths/negative.py": "b665b2eeff17e3397f396306be56116586fc9c59a363b29958492ffbd76c4699",
+    "labs/shortest-paths/out/by-hand.txt": "5e1b5916892537e38ff50a62f2a7096ce7fd047cd5265c8baf5d9cb70eaf33e6",
+    "labs/shortest-paths/out/cheapest-flight.txt": "b4bb4304fd66e8045871a456a2af81977233997573d7e4be42b9b937dcb34a79",
+    "labs/shortest-paths/out/closed-road.txt": "49a8436828709d20aaece9766460fa35936cf7785396b4c16874d3741db57ac4",
+    "labs/shortest-paths/out/distances.txt": "e40f37ff24098caea58bf7350d4839d08525de5a906e8ce85e88b0a46bf400c2",
+    "labs/shortest-paths/out/fewest-or-shortest.txt": "8a2b264291950cbb93e2d9da5dd214b376357991784dc565897dc6158916b21f",
+    "labs/shortest-paths/out/nearest-hospital.txt": "bdaf7a890f2b46de73cd646e35f90a61c82ec3661c6771ad3ee3e6b357addf26",
+    "labs/shortest-paths/out/negative-refused.txt": "4756abec8b331ec444cc8fef9f18a226a585c90f0285a164b90dab4c6c6e76a9",
+    "labs/shortest-paths/out/negative.txt": "3011824c4fe9ba4747e92f1c61b6c22d2910d8ef392bbdb2e9c6580016ded01a",
+    "labs/shortest-paths/out/queue-shown.txt": "9ce48c58245e3b280723302261412dba7516a97bff0454816a1a5a397859cb92",
+    "labs/shortest-paths/out/stop-early.txt": "5434729a2f849a076a582cdd970dab38d110f28c526ba951356c756f90833868",
+    "labs/shortest-paths/out/work.txt": "5b3f0b51275780e785205dc6da128da5ed67a88c53f12ec720e9209afec08b2e",
+    "labs/shortest-paths/queue_shown.py": "904db314dc3247607a0457c8c55c54cc71b43dad80fba3e8d6b40598eaa3da4e",
+    "labs/shortest-paths/solutions/cheapest_flight.py": "fdd2ab1893e7dc83b53acfc26e0e011bf1e4ed158267274c64908fd693d4fa77",
+    "labs/shortest-paths/solutions/closed_road.py": "076593df1ff885408d7c51b174f4d8104b6d82f0f3da82971061891792f02870",
+    "labs/shortest-paths/solutions/nearest_hospital.py": "723cc3088624c4d346c6f6eeeb5d059760a6333e02dfa38f98cd4e7ad2177cd9",
+    "labs/shortest-paths/solutions/negative_refused.py": "4dfa78e51a526a84ed401884aca6adc16f676e3e1599000a38b0f3c2b6422bd8",
+    "labs/shortest-paths/solutions/stop_early.py": "b08bace976a4382d0af8137d3081cdf325aec400b1e250d3feaaf24c73648bc8",
+    "labs/shortest-paths/tables.py": "09315c0b713e1a6307ad41085d0fc57f122f1c347b9451a27d199243e15b73dc",
+    "labs/shortest-paths/towns.py": "c0719d4a84e2c1b5752696853dedda4e10d9d5892f6f772d65f1eb8dcd0a7373",
+    "labs/shortest-paths/work.py": "68b6fc101d55edb5f2185e87cc224ad9521a3d00d6fa6194907fc3490dc6b301"
+  }
+}

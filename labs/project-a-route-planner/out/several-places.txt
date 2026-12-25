@@ -1,0 +1,21 @@
+Start in Harbor.
+Take Market Street to Oldtown, 3.5 km.
+Take Valley Road to Millbrook, 11.5 km.
+Take Mountain Pass to Summit, 6 km.
+In all 21 km, 39 minutes.
+
+Start in Summit.
+Take Mountain Pass to Millbrook, 6 km.
+Take Valley Road to Eastbay, 12 km.
+In all 18 km, 31 minutes.
+
+Start in Eastbay.
+Take Valley Road to Greenfield, 17.5 km.
+Take Orchard Lane to Seaview, 7 km.
+In all 24.5 km, 37 minutes.
+
+Start in Seaview.
+Take Coast Highway to Harbor, 14 km.
+In all 14 km, 10 minutes.
+
+The whole trip: 77.5 km. Orders tried: 6

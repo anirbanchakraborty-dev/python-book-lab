@@ -1,0 +1,4 @@
+Usage: python3 main.py MAP.csv COMMAND
+  towns
+  shortest START GOAL
+  quickest START GOAL

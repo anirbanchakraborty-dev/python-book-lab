@@ -1,0 +1,4 @@
+earliest start: 1, budget
+shortest: 2, garden, travel
+earliest end: 3, news, music, travel
+every group tried: 3

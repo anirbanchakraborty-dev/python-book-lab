@@ -1,0 +1,27 @@
+after linking Harbor and Museum
+  Harbor: Museum
+  Museum: Harbor
+after linking Harbor and Market
+  Harbor: Museum, Market
+  Museum: Harbor
+  Market: Harbor
+after linking Museum and Park
+  Harbor: Museum, Market
+  Museum: Harbor, Park
+  Market: Harbor
+  Park: Museum
+the whole city
+  Harbor: Museum, Market
+  Museum: Harbor, Park, Theater
+  Market: Harbor, Park
+  Park: Museum, Market, Hospital
+  Theater: Museum, Airport
+  Hospital: Park, Airport
+  Airport: Theater, Hospital
+  Island: Lighthouse
+  Lighthouse: Island
+stations: 9
+links: 9
+names in the lists: 18
+Is Park linked to Museum? True
+And after the link is removed? False

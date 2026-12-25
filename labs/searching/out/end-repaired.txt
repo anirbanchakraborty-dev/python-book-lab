@@ -1,0 +1,8 @@
+wanted 12: 4 possible before, 2 after
+wanted 12: 2 possible before, 1 after
+wanted 12: 1 possible before, 0 after
+position: 3
+wanted 13: 4 possible before, 2 after
+wanted 13: 2 possible before, 1 after
+wanted 13: 1 possible before, 0 after
+position: None

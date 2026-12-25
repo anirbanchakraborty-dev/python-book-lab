@@ -1,0 +1,10 @@
+road,from,to,km,minutes
+Highway 1,Alder,Birch,7,6
+Mill Road,Alder,Cedar,3,5
+Bridge Street,Cedar,Birch,2,4
+Highway 1,Birch,Dell,4,3
+Forest Road,Cedar,Dell,8,9
+River Road,Cedar,Elm,10,8
+Hill Road,Dell,Elm,3,5
+Coast Road,Dell,Fern,5,6
+Lake Road,Elm,Fern,4,5

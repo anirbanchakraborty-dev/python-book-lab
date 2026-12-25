@@ -1,0 +1,9 @@
+6: left 1, right 4, so it is there 3 times
+7: left 4, right 4, so it is there 0 times
+3: left 0, right 0, so it is there 0 times
+10: left 5, right 5, so it is there 0 times
+find 6: 1
+find 7: None
+find 10: None
+7 put in its place: [4, 6, 6, 6, 7, 9]
+a time of 55 seconds would be at position 2

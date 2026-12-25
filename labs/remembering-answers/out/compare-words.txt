@@ -1,0 +1,12 @@
+      s  t  o  n  e
+   0  1  2  3  4  5
+s  1  0  1  2  3  4
+t  2  1  0  1  2  3
+o  3  2  1  0  1  2
+r  4  3  2  1  1  2
+e  5  4  3  2  2  1
+'store' to 'stone': 1
+'kitten' to 'sitting': 3
+'bread' to 'beard': 2
+'' to 'tea': 3
+'same' to 'same': 0

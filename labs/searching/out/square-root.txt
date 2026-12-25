@@ -1,0 +1,10 @@
+whole root of 0: 0, math: 0
+whole root of 1: 1, math: 1
+whole root of 24: 4, math: 4
+whole root of 25: 5, math: 5
+whole root of 1000000: 1000, math: 1000
+5 rounds: from 1.375000000 to 1.437500000
+10 rounds: from 1.414062500 to 1.416015625
+20 rounds: from 1.414213181 to 1.414215088
+30 rounds: from 1.414213561 to 1.414213562
+math.sqrt(2): 1.414213562

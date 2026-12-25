@@ -1,0 +1,11 @@
+| Step | Taken   | What happens                  | Waiting, nearest first            |
+| ---- | ------- | ----------------------------- | --------------------------------- |
+| 1    | Alder 0 | adds Birch 7, Cedar 3         | Cedar 3, Birch 7                  |
+| 2    | Cedar 3 | adds Birch 5, Dell 11, Elm 13 | Birch 5, Birch 7, Dell 11, Elm 13 |
+| 3    | Birch 5 | adds Dell 9                   | Birch 7, Dell 9, Dell 11, Elm 13  |
+| 4    | Birch 7 | finished before, left out     | Dell 9, Dell 11, Elm 13           |
+| 5    | Dell 9  | adds Elm 12, Fern 14          | Dell 11, Elm 12, Elm 13, Fern 14  |
+| 6    | Dell 11 | finished before, left out     | Elm 12, Elm 13, Fern 14           |
+| 7    | Elm 12  | nothing shorter               | Elm 13, Fern 14                   |
+| 8    | Elm 13  | finished before, left out     | Fern 14                           |
+| 9    | Fern 14 | nothing shorter               | empty                             |

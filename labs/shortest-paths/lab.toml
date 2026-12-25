@@ -1,0 +1,43 @@
+[[run]]
+name = "distances"
+file = "distances.py"
+
+[[run]]
+name = "by-hand"
+file = "by_hand.py"
+
+[[run]]
+name = "queue-shown"
+file = "queue_shown.py"
+
+[[run]]
+name = "fewest-or-shortest"
+file = "fewest_or_shortest.py"
+
+[[run]]
+name = "work"
+file = "work.py"
+
+[[run]]
+name = "negative"
+file = "negative.py"
+
+[[run]]
+name = "closed-road"
+file = "solutions/closed_road.py"
+
+[[run]]
+name = "stop-early"
+file = "solutions/stop_early.py"
+
+[[run]]
+name = "cheapest-flight"
+file = "solutions/cheapest_flight.py"
+
+[[run]]
+name = "nearest-hospital"
+file = "solutions/nearest_hospital.py"
+
+[[run]]
+name = "negative-refused"
+file = "solutions/negative_refused.py"

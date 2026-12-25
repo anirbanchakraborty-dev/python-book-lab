@@ -1,0 +1,9 @@
+#########
+#S..#...#
+#o#.#.#.#
+#o#...#.#
+#o#####.#
+#ooooooE#
+#########
+10 steps
+14 steps with one more wall

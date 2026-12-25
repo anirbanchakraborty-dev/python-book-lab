@@ -1,0 +1,53 @@
+[[run]]
+name = "selection-sort"
+file = "selection_sort.py"
+
+[[run]]
+name = "insertion-sort"
+file = "insertion_sort.py"
+
+[[run]]
+name = "merge-two"
+file = "merge_two.py"
+
+[[run]]
+name = "merge-sort"
+file = "merge_sort.py"
+
+[[run]]
+name = "quicksort"
+file = "quicksort.py"
+
+[[run]]
+name = "compared"
+file = "compared.py"
+match = "latest"
+
+[[run]]
+name = "runs"
+file = "runs.py"
+
+[[run]]
+name = "bad-dividing"
+file = "bad_dividing.py"
+
+[[run]]
+name = "sort-by-counting"
+file = "solutions/sort_by_counting.py"
+
+[[run]]
+name = "keeps-order"
+file = "solutions/keeps_order.py"
+
+[[run]]
+name = "nearly-sorted"
+file = "solutions/nearly_sorted.py"
+match = "latest"
+
+[[run]]
+name = "sort-by-rule"
+file = "solutions/sort_by_rule.py"
+
+[[run]]
+name = "equal-cards"
+file = "solutions/equal_cards.py"

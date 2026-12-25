@@ -1,0 +1,8 @@
+start:  7 | 2 9 4 8 1 6 3
+pass 1: 2 7 | 9 4 8 1 6 3   2 goes to position 0, comparisons 1, moves 1
+pass 2: 2 7 9 | 4 8 1 6 3   9 goes to position 2, comparisons 2, moves 1
+pass 3: 2 4 7 9 | 8 1 6 3   4 goes to position 1, comparisons 5, moves 3
+pass 4: 2 4 7 8 9 | 1 6 3   8 goes to position 3, comparisons 7, moves 4
+pass 5: 1 2 4 7 8 9 | 6 3   1 goes to position 0, comparisons 12, moves 9
+pass 6: 1 2 4 6 7 8 9 | 3   6 goes to position 3, comparisons 16, moves 12
+pass 7: 1 2 3 4 6 7 8 9 |   3 goes to position 2, comparisons 22, moves 17

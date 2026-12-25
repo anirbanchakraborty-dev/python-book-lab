@@ -1,0 +1,12 @@
+| Case                   | List      | Wanted | Answer |       |
+| ---------------------- | --------- | ------ | ------ | ----- |
+| an empty list          | []        | 5      | None   | right |
+| one number, wanted     | [5]       | 5      | 0      | right |
+| one number, smaller    | [5]       | 7      | None   | right |
+| one number, larger     | [5]       | 3      | None   | right |
+| two numbers, the first | [5, 9]    | 5      | 0      | right |
+| two numbers, the last  | [5, 9]    | 9      | 1      | right |
+| before the first       | [2, 5, 8] | 1      | None   | right |
+| after the last         | [2, 5, 8] | 9      | None   | right |
+| between two            | [2, 5, 8] | 6      | None   | right |
+1122 more searches, in lists of up to 32 numbers, are right

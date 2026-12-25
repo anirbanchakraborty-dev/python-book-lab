@@ -1,0 +1,17 @@
+| Step | Taken    | New stations   | Queue afterwards      |
+| ---- | -------- | -------------- | --------------------- |
+| 1    | Harbor   | Museum, Market | Museum, Market        |
+| 2    | Museum   | Park, Theater  | Market, Park, Theater |
+| 3    | Market   | none           | Park, Theater         |
+| 4    | Park     | Hospital       | Theater, Hospital     |
+| 5    | Theater  | Airport        | Hospital, Airport     |
+| 6    | Hospital | none           | Airport               |
+| 7    | Airport  | none           | empty                 |
+
+Harbor: 0
+Museum: 1
+Market: 1
+Park: 2
+Theater: 2
+Hospital: 3
+Airport: 3

@@ -1,0 +1,9 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+collected 21 items
+
+test_six_towns.py .......                                                [ 33%]
+test_planner.py ..............                                           [100%]
+
+============================== 21 passed in 0.11s ==============================

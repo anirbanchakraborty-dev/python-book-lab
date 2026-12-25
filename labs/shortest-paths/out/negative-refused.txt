@@ -1,0 +1,7 @@
+Refused: Cave to Bridge has the negative length -4
+round 1: {'Start': 0, 'Bridge': 1, 'Cave': 5, 'Tower': 4}
+round 2: {'Start': 0, 'Bridge': 1, 'Cave': 5, 'Tower': 4}
+Tower: 4
+round 1: {'Start': -1, 'Cave': 1}
+round 2: {'Start': -2, 'Cave': 0}
+Refused: a circle of links gets shorter each time round

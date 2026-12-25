@@ -1,0 +1,9 @@
+| Round | Finished | Alder  | Birch  | Cedar  | Dell   | Elm     | Fern    |
+| ----- | -------- | ------ | ------ | ------ | ------ | ------- | ------- |
+| 1     | Alder    | 0 done | 7*     | 3*     |        |         |         |
+| 2     | Cedar    | 0 done | 5*     | 3 done | 11*    | 13*     |         |
+| 3     | Birch    | 0 done | 5 done | 3 done | 9*     | 13      |         |
+| 4     | Dell     | 0 done | 5 done | 3 done | 9 done | 12*     | 14*     |
+| 5     | Elm      | 0 done | 5 done | 3 done | 9 done | 12 done | 14      |
+| 6     | Fern     | 0 done | 5 done | 3 done | 9 done | 12 done | 14 done |
+* a shorter way was found in this round

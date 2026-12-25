@@ -1,0 +1,47 @@
+[[run]]
+name = "stored"
+file = "stored.py"
+
+[[run]]
+name = "fewest-stops"
+file = "fewest_stops.py"
+
+[[run]]
+name = "nearest-first"
+file = "nearest_first.py"
+
+[[run]]
+name = "deepest-first"
+file = "deepest_first.py"
+
+[[run]]
+name = "never-visited"
+file = "never_visited.py"
+
+[[run]]
+name = "work"
+file = "work.py"
+
+[[run]]
+name = "ready-order"
+file = "ready_order.py"
+
+[[run]]
+name = "groups-of-friends"
+file = "solutions/groups_of_friends.py"
+
+[[run]]
+name = "maze"
+file = "solutions/maze.py"
+
+[[run]]
+name = "task-order"
+file = "solutions/task_order.py"
+
+[[run]]
+name = "within-two-stops"
+file = "solutions/within_two_stops.py"
+
+[[run]]
+name = "visited-repaired"
+file = "solutions/visited_repaired.py"

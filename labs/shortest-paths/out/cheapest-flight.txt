@@ -1,0 +1,2 @@
+Northport to Lakeside: 185, Northport > Hillview > Southbay > Lakeside
+Lakeside to Southbay: 200, Lakeside > Northport > Hillview > Southbay

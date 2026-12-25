@@ -1,0 +1,15 @@
+fibonacci(6) is 8
+  calls of fibonacci(6): 1
+  calls of fibonacci(5): 1
+  calls of fibonacci(4): 2
+  calls of fibonacci(3): 3
+  calls of fibonacci(2): 5
+  calls of fibonacci(1): 8
+  calls of fibonacci(0): 5
+| n  | Fibonacci number | Calls   |
+| -- | ---------------- | ------- |
+| 5  | 5                | 15      |
+| 10 | 55               | 177     |
+| 15 | 610              | 1,973   |
+| 20 | 6,765            | 21,891  |
+| 25 | 75,025           | 242,785 |

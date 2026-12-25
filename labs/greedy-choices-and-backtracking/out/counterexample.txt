@@ -1,0 +1,16 @@
+| Amount | Greedy        | Fewest    |                       |
+| ------ | ------------- | --------- | --------------------- |
+| 1      | 1             | 1         | same                  |
+| 2      | 1 + 1         | 1 + 1     | same                  |
+| 3      | 3             | 3         | same                  |
+| 4      | 4             | 4         | same                  |
+| 5      | 4 + 1         | 1 + 4     | same                  |
+| 6      | 4 + 1 + 1     | 3 + 3     | greedy gives too many |
+| 7      | 4 + 3         | 3 + 4     | same                  |
+| 8      | 4 + 4         | 4 + 4     | same                  |
+| 9      | 4 + 4 + 1     | 3 + 3 + 3 | same                  |
+| 10     | 4 + 4 + 1 + 1 | 3 + 3 + 4 | greedy gives too many |
+
+[1, 3, 4]: wrong for 24 of 100 amounts, first at 6
+[1, 2, 5, 10, 20, 50]: wrong for 0 of 100 amounts
+[1, 5, 10, 25]: wrong for 0 of 100 amounts

@@ -1,0 +1,11 @@
+Harbor taken, waiting: Museum, Market
+Museum taken, waiting: Market, Harbor, Park, Theater
+Market taken, waiting: Harbor, Park, Theater, Harbor, Park
+Harbor taken, waiting: Park, Theater, Harbor, Park, Museum, Market
+Park taken, waiting: Theater, Harbor, Park, Museum, Market, Museum, Market, Hospital
+Theater taken, waiting: Harbor, Park, Museum, Market, Museum, Market, Hospital, Museum, Airport
+10 taken, 15 waiting
+100 taken, 141 waiting
+1000 taken, 1381 waiting
+10000 taken, 13779 waiting
+stopped by hand

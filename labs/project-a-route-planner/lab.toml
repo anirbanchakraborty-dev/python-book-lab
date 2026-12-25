@@ -1,0 +1,117 @@
+[[run]]
+name = "one-route"
+file = "one_route.py"
+
+[[run]]
+name = "shortest"
+file = "main.py"
+args = ["six_towns.csv", "shortest", "Alder", "Fern"]
+
+[[run]]
+name = "quickest"
+file = "main.py"
+args = ["six_towns.csv", "quickest", "Alder", "Fern"]
+
+[[run]]
+name = "first-test"
+command = ["-m", "pytest", "test_six_towns.py"]
+match = "pattern"
+pattern = '(?s).*collected 7 items.*test_six_towns\.py \.{7}.*7 passed in [\d.]+s =+'
+
+[[run]]
+name = "all-tests"
+command = ["-m", "pytest", "test_six_towns.py", "test_planner.py"]
+match = "pattern"
+pattern = '(?s).*collected 21 items.*21 passed in [\d.]+s =+'
+
+[[run]]
+name = "types-checked"
+command = ["-m", "mypy", "--strict", "main.py", "one_route.py"]
+
+[[run]]
+name = "towns"
+file = "main.py"
+args = ["island.csv", "towns"]
+
+[[run]]
+name = "island-shortest"
+file = "main.py"
+args = ["island.csv", "shortest", "Harbor", "Lighthouse"]
+
+[[run]]
+name = "island-quickest"
+file = "main.py"
+args = ["island.csv", "quickest", "Harbor", "Lighthouse"]
+
+[[run]]
+name = "no-way"
+file = "main.py"
+args = ["island.csv", "shortest", "Harbor", "Bird Island"]
+exit = 1
+
+[[run]]
+name = "unknown-town"
+file = "main.py"
+args = ["six_towns.csv", "shortest", "Alder", "Ferm"]
+exit = 1
+
+[[run]]
+name = "same-place"
+file = "main.py"
+args = ["six_towns.csv", "shortest", "Alder", "Alder"]
+exit = 1
+
+[[run]]
+name = "no-arguments"
+file = "main.py"
+exit = 1
+
+[[run]]
+name = "no-such-file"
+file = "main.py"
+args = ["seven_towns.csv", "towns"]
+exit = 1
+
+[[run]]
+name = "other-columns"
+file = "main.py"
+args = ["other_columns.csv", "towns"]
+exit = 1
+
+[[run]]
+name = "short-row"
+file = "main.py"
+args = ["short_row.csv", "towns"]
+exit = 1
+
+[[run]]
+name = "negative-length"
+file = "main.py"
+args = ["negative_length.csv", "towns"]
+exit = 1
+
+[[run]]
+name = "not-a-number"
+file = "main.py"
+args = ["not_a_number.csv", "towns"]
+exit = 1
+
+[[run]]
+name = "avoid-road"
+file = "solutions/avoid_road.py"
+args = ["six_towns.csv", "Alder", "Fern", "Bridge Street"]
+
+[[run]]
+name = "several-places"
+file = "solutions/several_places.py"
+args = ["island.csv", "Harbor", "Summit", "Seaview", "Eastbay"]
+
+[[run]]
+name = "suggest-name"
+file = "solutions/suggest_name.py"
+
+[[run]]
+name = "extension-tests"
+command = ["-m", "pytest", "solutions/test_extensions.py"]
+match = "pattern"
+pattern = '(?s).*collected 8 items.*8 passed in [\d.]+s =+'
