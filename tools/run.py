@@ -225,7 +225,8 @@ def hide_folder(text: str, folder: PurePath) -> str:
     def reader_path(found: re.Match) -> str:
         return READER_FOLDER + re.sub(f"{separator}+", "/", found[1])
 
-    return re.sub(pattern, reader_path, text)
+    # The debugger prints a Windows path in small letters.
+    return re.sub(pattern, reader_path, text, flags=re.IGNORECASE if windows else 0)
 
 
 # Running

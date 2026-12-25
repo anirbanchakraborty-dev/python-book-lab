@@ -71,6 +71,12 @@ def test_a_folder_inside_the_lab_is_written_one_way():
     assert hide_folder(line, PureWindowsPath("C:\\lab")) == f"{path} and {path}\n"
 
 
+def test_the_debugger_may_print_a_windows_folder_in_small_letters():
+    line = "> c:\\lab\\ask.py(4)average()\n"
+    path = "/Users/reader/programming/ask.py"
+    assert hide_folder(line, PureWindowsPath("C:\\Lab")) == f"> {path}(4)average()\n"
+
+
 def test_a_longer_folder_name_is_left_alone():
     line = "/tmp/labour/ask.py\n"
     assert hide_folder(line, PurePosixPath("/tmp/lab")) == line
