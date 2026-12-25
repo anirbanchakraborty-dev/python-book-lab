@@ -9,7 +9,7 @@ from pathlib import PurePosixPath, PureWindowsPath
 import pytest
 
 import run
-from run import LabError, hide_folder, load_lab, main, run_one, transcript
+from run import LabError, hide_folder, hide_interpreter, load_lab, main, run_one, transcript
 
 
 @pytest.fixture(autouse=True)
@@ -74,6 +74,12 @@ def test_a_folder_inside_the_lab_is_written_one_way():
 def test_a_longer_folder_name_is_left_alone():
     line = "/tmp/labour/ask.py\n"
     assert hide_folder(line, PurePosixPath("/tmp/lab")) == line
+
+
+@pytest.mark.parametrize("path", ["/opt/python/bin/python3.15", "C:\\Py\\python.exe"])
+def test_the_interpreter_is_named_as_the_reader_types_it(path):
+    line = f"{path}: can't open file 'cup.py': [Errno 2] No such file or directory\n"
+    assert hide_interpreter(line).startswith("python3: can't open file 'cup.py'")
 
 
 # Reading lab.toml

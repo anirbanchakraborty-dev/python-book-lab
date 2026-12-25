@@ -206,6 +206,11 @@ def transcript(raw: str, talk: list[tuple[str, str]]) -> str:
     return text
 
 
+def hide_interpreter(text: str) -> str:
+    """Name the interpreter as a reader types it when it cannot open a file."""
+    return re.sub(r"(?m)^.+(?=: can't open file ')", "python3", text)
+
+
 def hide_folder(text: str, folder: PurePath) -> str:
     """Replace the folder a run used with the reader's folder."""
     windows = isinstance(folder, PureWindowsPath)
@@ -243,7 +248,7 @@ def run_one(folder: Path, run: Run) -> Result:
             raise LabError(
                 f"{run.name}: the prompt {left[0][0]!r} never appeared in\n{output}"
             )
-        return Result(hide_folder(output, place), code)
+        return Result(hide_interpreter(hide_folder(output, place)), code)
 
 
 def commands(run: Run) -> list[list[str]]:
