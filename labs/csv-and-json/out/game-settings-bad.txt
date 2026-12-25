@@ -1,0 +1,5 @@
+Player: Mira
+Highest number: fifty
+Please type a whole number above 1.
+Highest number: 50
+Mira plays from 1 to 50.

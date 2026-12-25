@@ -1,6 +1,6 @@
 def looks_whole(text):
     """Say whether a test of the characters accepts the text."""
-    return text.isdigit()
+    return text.isdecimal()
 
 
 def is_whole(text):
@@ -12,6 +12,6 @@ def is_whole(text):
     return True
 
 
-print("text   isdigit()  int()")
-for text in ["42", "-5", " 7", "4²", "six"]:
-    print(f"{text:<7}{str(looks_whole(text)):<11}{is_whole(text)}")
+print("text   isdecimal()  int()")
+for text in ["42", "-5", " 7", "1_000", "six"]:
+    print(f"{text:<7}{str(looks_whole(text)):<13}{is_whole(text)}")

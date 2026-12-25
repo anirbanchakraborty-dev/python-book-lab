@@ -92,6 +92,11 @@ file = "solutions/game_settings.py"
 talk = [["Player: ", "Mira"], ["Highest number: ", "50"]]
 
 [[run]]
+name = "game-settings-bad"
+file = "solutions/game_settings.py"
+talk = [["Player: ", "Mira"], ["Highest number: ", "fifty"], ["Highest number: ", "50"]]
+
+[[run]]
 name = "game-settings-kept"
 steps = ["solutions/game_settings.py", "solutions/game_settings.py"]
 talk = [["Player: ", "Mira"], ["Highest number: ", "50"]]

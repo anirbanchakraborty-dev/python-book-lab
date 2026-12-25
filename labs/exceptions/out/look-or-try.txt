@@ -1,6 +1,6 @@
-text   isdigit()  int()
-42     True       True
--5     False      True
- 7     False      True
-4²     True       False
-six    False      False
+text   isdecimal()  int()
+42     True         True
+-5     False        True
+ 7     False        True
+1_000  False        True
+six    False        False
