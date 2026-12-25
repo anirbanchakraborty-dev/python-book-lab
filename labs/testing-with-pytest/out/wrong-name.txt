@@ -3,4 +3,4 @@ platform darwin -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
 rootdir: /Users/reader/programming
 collected 0 items
 
-============================ no tests ran in 0.21s =============================
+============================ no tests ran in 0.08s =============================

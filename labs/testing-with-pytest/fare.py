@@ -1,5 +1,5 @@
 def fare(age: int) -> int:
-    """Return the price of a museum ticket for an age."""
+    """Return the price of a bus ticket for an age."""
     if age < 6:
         return 0
     if age < 18:

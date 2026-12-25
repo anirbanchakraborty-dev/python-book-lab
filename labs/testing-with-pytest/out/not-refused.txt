@@ -16,4 +16,4 @@ E       Failed: DID NOT RAISE ValueError
 test_not_refused.py:7: Failed
 =========================== short test summary info ============================
 FAILED test_not_refused.py::test_price_below_zero_is_refused - Failed: DID NO...
-============================== 1 failed in 0.39s ===============================
+============================== 1 failed in 0.03s ===============================

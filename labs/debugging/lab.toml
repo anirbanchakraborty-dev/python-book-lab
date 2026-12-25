@@ -57,6 +57,17 @@ talk = [
 ]
 
 [[run]]
+name = "average-condition"
+command = ["-m", "pdb", "average.py"]
+talk = [
+  ["(Pdb) ", "b 5, reading < 12"],
+  ["(Pdb) ", "c"],
+  ["(Pdb) ", "p reading, total"],
+  ["(Pdb) ", "c"],
+  ["(Pdb) ", "q"],
+]
+
+[[run]]
 name = "average-repaired"
 file = "average_repaired.py"
 

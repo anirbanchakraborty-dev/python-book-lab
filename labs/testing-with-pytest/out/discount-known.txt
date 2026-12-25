@@ -16,4 +16,4 @@ E        +  where 55 = reduced(80, 25)
 test_discount_known.py:5: AssertionError
 =========================== short test summary info ============================
 FAILED test_discount_known.py::test_quarter_off_eighty_is_sixty - assert 55 =...
-============================== 1 failed in 0.30s ===============================
+============================== 1 failed in 0.17s ===============================

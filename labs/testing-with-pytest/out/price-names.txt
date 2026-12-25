@@ -5,4 +5,4 @@ test_price.py::test_tax_is_added PASSED                                  [ 33%]
 test_price.py::test_no_tax_leaves_the_price PASSED                       [ 66%]
 test_price.py::test_price_below_zero_is_refused PASSED                   [100%]
 
-============================== 3 passed in 0.18s ===============================
+============================== 3 passed in 0.01s ===============================

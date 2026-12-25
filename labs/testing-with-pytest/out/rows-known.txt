@@ -16,4 +16,4 @@ E        +  where 1 = rows_needed(9, 8)
 solutions/test_rows_known.py:5: AssertionError
 =========================== short test summary info ============================
 FAILED solutions/test_rows_known.py::test_nine_people_need_two_rows - assert ...
-============================== 1 failed in 0.32s ===============================
+============================== 1 failed in 0.10s ===============================
