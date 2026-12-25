@@ -5,10 +5,14 @@ class SavingsAccount:
         self.owner = owner
         self.balance = balance
 
+    def deposit(self, amount):
+        """Put money into the account."""
+        self.balance += amount
+
 
 anna = SavingsAccount("Anna", 50)
 omar = SavingsAccount("Omar")
-omar.balance += 20
+omar.deposit(20)
 
 print(vars(anna))
 print(vars(omar))

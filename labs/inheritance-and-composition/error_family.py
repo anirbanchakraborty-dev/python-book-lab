@@ -16,9 +16,9 @@ STOCK = {"tea": 2, "honey": 0}
 def buy(item):
     """Take one item from the shelf."""
     if item not in STOCK:
-        raise UnknownItem(f"there is no {item} in this shop")
+        raise UnknownItem(f"this shop does not sell {item}")
     if STOCK[item] == 0:
-        raise SoldOut(f"{item} is sold out")
+        raise SoldOut(f"the shop has run out of {item}")
     STOCK[item] -= 1
     return item
 

@@ -1,4 +1,4 @@
-Record 4: the count 'two' is not a number
-Record 5: nothing to add for a note
+Record 4: the count 'two' is no whole number
+Record 5: this note cannot be counted
 Record 6: 17 is not a record
 Total: 7

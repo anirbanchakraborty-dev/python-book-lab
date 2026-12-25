@@ -4,7 +4,7 @@ import json
 from datetime import date
 from pathlib import Path
 
-from errors import CatalogDamaged
+from errors import CatalogDamaged, LibraryError
 from library import Library
 from models import Book, Loan, Member, Status
 
@@ -55,6 +55,6 @@ def load(path: Path) -> Library:
             status = Status(item["status"])
             book = Book(item["code"], item["title"], item["author"], status, loan)
             library.add_book(book)
-    except (ValueError, KeyError, TypeError) as error:
+    except (LibraryError, ValueError, KeyError, TypeError) as error:
         raise CatalogDamaged(f"{path} cannot be read") from error
     return library

@@ -16,14 +16,14 @@ for number, record in enumerate(json.loads(TEXT), start=1):
     match record:
         case {"type": "sale", "count": int(count), "price": int(price)}:
             total += count * price
-        case {"type": "sale", "count": count}:
-            print(f"Record {number}: the count {count!r} is not a number")
+        case {"type": "sale", "count": count, "price": int(price)}:
+            print(f"Record {number}: the count {count!r} is no whole number")
         case {"type": "sale", "price": int(price)}:
             total += price
         case {"type": "refund", "amount": int(amount)}:
             total -= amount
         case {"type": kind}:
-            print(f"Record {number}: nothing to add for a {kind}")
+            print(f"Record {number}: this {kind} cannot be counted")
         case _:
             print(f"Record {number}: {record} is not a record")
 print("Total:", total)

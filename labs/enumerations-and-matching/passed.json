@@ -29,7 +29,7 @@
     "labs/enumerations-and-matching/out/no-case-fits.txt": "4ecb7ea43af41d1edee81c5f4d1623d26b7b1ca3dc03942b4c3c33b0c681c7f7",
     "labs/enumerations-and-matching/out/plain-values.txt": "f42594e96382a6cb8fbb98fcd412dea45bd6446ff0fccdfdc9439c2242965fe8",
     "labs/enumerations-and-matching/out/predict.txt": "ca62f29ba508a26951f4efc94539c2643b02d84d86c2ff40dd23423092ee599b",
-    "labs/enumerations-and-matching/out/records.txt": "aa952c9613d93c4bc4acf9ad7374f4e5efc78a170835d20c6cb73ebabbd58410",
+    "labs/enumerations-and-matching/out/records.txt": "53c5c6f2686ebbccd85f8824fbaa708fc13085d5ff1ffbc604e2b51e6c50c70a",
     "labs/enumerations-and-matching/out/shapes.txt": "969cb733b881540d1b323e172003678aed68cd1be7cf21f444eae2d560ba0695",
     "labs/enumerations-and-matching/out/size-from-text.txt": "585719b8df9ec02f7960e63483df46b84f27434ecac3effe8999bd0a8ecdae0c",
     "labs/enumerations-and-matching/out/sizes-checked.txt": "8133f4fd950e110fdeae5808b398f04e3ee56436f6923f5c9540de330f3249ff",
@@ -41,7 +41,7 @@
     "labs/enumerations-and-matching/sizes.py": "c26ca7d638c0e94647f4a8c8a99fcb01b33848d4b115de9a658d392c8539f092",
     "labs/enumerations-and-matching/solutions/more_commands.py": "d224a8f45e5fcced348d8a596b6ddc026f985d29dc29191d646e218d746c06f9",
     "labs/enumerations-and-matching/solutions/predict.py": "6d67a80452cd1a56862904160b94966f563a394a819015d84f2d556bbf7a823f",
-    "labs/enumerations-and-matching/solutions/records.py": "2ce9a2edaca52b3dbc95c3f73c085b47ab762ae701ad618ff6b883aee6c2cc2c",
+    "labs/enumerations-and-matching/solutions/records.py": "530cf97f24e4be6b032942f71b6dd8d91ba03bc1f59dea7eb038b8a234b061b1",
     "labs/enumerations-and-matching/solutions/shapes.py": "47e08bf4b9f2765cf38a0960341ad646d8c9c4dcb8a26def7bdbc3a87f0e4212",
     "labs/enumerations-and-matching/solutions/traffic_light.py": "00083e48623a4f37894913c11507b581aa043b864cbb3809d966d1c392e11911",
     "labs/enumerations-and-matching/text_typo.py": "307ce2397e463b5bc2c1920f33385e5af6e61684ac7bde48023ae750883861cc"
