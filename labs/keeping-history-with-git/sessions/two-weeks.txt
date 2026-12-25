@@ -1,0 +1,13 @@
+@use sessions/first-commits.txt
+@day 2027-03-02
+# In library.py, LOAN_DAYS becomes 14.
+@change library.py
+LOAN_DAYS = 21
+LOAN_DAYS = 14
+$ git status
+$ git diff
+$ git add library.py
+$ git diff
+$ git diff --staged
+$ git commit -m "Lend books for two weeks"
+$ git show --stat

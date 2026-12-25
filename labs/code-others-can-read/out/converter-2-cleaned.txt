@@ -1,0 +1,6 @@
+1  Distance, km to miles
+2  Weight, kg to pounds
+3  Temperature, Celsius to Fahrenheit
+Choice: 2
+Weight in kg: 10
+10.0 kg is 22.0 pounds

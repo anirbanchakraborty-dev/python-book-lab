@@ -1,0 +1,12 @@
+**********************************************************************
+File "/Users/reader/programming/doctest_wrong.py", line 4, in doctest_wrong.initials
+Failed example:
+    initials("Mei Lin")
+Expected:
+    ML
+Got:
+    'ML'
+**********************************************************************
+1 item had failures:
+   1 of   2 in doctest_wrong.initials
+***Test Failed*** 1 failure.

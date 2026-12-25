@@ -1,0 +1,8 @@
+@use sessions/two-weeks.txt
+$ git log --oneline
+$ git switch --detach HEAD~2
+$ git ls-files
+$ git switch main
+$ git ls-files
+$ git show HEAD~2:books.csv
+$ git show HEAD~1:books.csv

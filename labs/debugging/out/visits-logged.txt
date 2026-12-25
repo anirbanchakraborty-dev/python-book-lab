@@ -1,0 +1,3 @@
+WARNING: line 3 is empty
+INFO: 2 people counted
+{'Anna': 2, 'Omar': 1}

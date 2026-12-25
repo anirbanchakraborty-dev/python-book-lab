@@ -1,0 +1,30 @@
+$ git switch -c with-beans
+Switched to a new branch 'with-beans'
+$ git commit -am "Try beans"
+[with-beans 78cab75] Try beans
+ 1 file changed, 1 insertion(+)
+$ git switch main
+Switched to branch 'main'
+$ git diff main with-beans
+diff --git a/soup.txt b/soup.txt
+index da14aa8..052b121 100644
+--- a/soup.txt
++++ b/soup.txt
+@@ -1,5 +1,6 @@
+ Soup for 4
+ 5 carrots
+ 2 onions
++1 can of beans
+ 1 litre of water
+ Cook for 35 minutes.
+$ git branch -d with-beans
+error: the branch 'with-beans' is not fully merged
+hint: If you are sure you want to delete it, run 'git branch -D with-beans'
+hint: Disable this message with "git config set advice.forceDeleteBranch false"
+$ git branch -D with-beans
+Deleted branch with-beans (was 78cab75).
+$ git log --oneline
+5a0c4d0 Use two onions
+5a5581a Cook the soup longer
+cca7df7 Use more carrots
+4364337 Write down the soup

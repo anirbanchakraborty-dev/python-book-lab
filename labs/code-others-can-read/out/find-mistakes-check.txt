@@ -1,0 +1,6 @@
+find_mistakes.py:1:8: F401 [*] `json` imported but unused
+find_mistakes.py:2:8: F401 [*] `sys` imported but unused
+find_mistakes.py:5:30: B006 Do not use mutable data structures for parameter defaults
+find_mistakes.py:11:41: F821 Undefined name `txt`
+Found 4 errors.
+[*] 2 fixable with `--fix` (1 unsafe fix available with `--fix --unsafe-fixes`).

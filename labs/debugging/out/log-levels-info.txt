@@ -1,0 +1,4 @@
+INFO: The file was read.
+WARNING: The file has no rows.
+ERROR: The file could not be read.
+CRITICAL: The disk is full.

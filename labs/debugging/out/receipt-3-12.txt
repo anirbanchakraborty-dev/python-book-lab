@@ -1,0 +1,41 @@
+> /Users/reader/programming/receipt.py(9)price_of()
+-> return price
+(Pdb) w
+  /Users/reader/programming/receipt.py(26)<module>()
+-> print("To pay:", bill(["2 tea", "1 soup", "3 Tea"]))
+  /Users/reader/programming/receipt.py(22)bill()
+-> total += line_total(line)
+  /Users/reader/programming/receipt.py(15)line_total()
+-> return int(count) * price_of(dish)
+> /Users/reader/programming/receipt.py(9)price_of()
+-> return price
+(Pdb) p dish
+'Tea'
+(Pdb) u
+> /Users/reader/programming/receipt.py(15)line_total()
+-> return int(count) * price_of(dish)
+(Pdb) p line
+'3 Tea'
+(Pdb) u
+> /Users/reader/programming/receipt.py(22)bill()
+-> total += line_total(line)
+(Pdb) p total
+11.0
+(Pdb) d
+> /Users/reader/programming/receipt.py(15)line_total()
+-> return int(count) * price_of(dish)
+(Pdb) d
+> /Users/reader/programming/receipt.py(9)price_of()
+-> return price
+(Pdb) c
+Traceback (most recent call last):
+  File "/Users/reader/programming/receipt.py", line 26, in <module>
+    print("To pay:", bill(["2 tea", "1 soup", "3 Tea"]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/reader/programming/receipt.py", line 22, in bill
+    total += line_total(line)
+             ^^^^^^^^^^^^^^^^
+  File "/Users/reader/programming/receipt.py", line 15, in line_total
+    return int(count) * price_of(dish)
+           ~~~~~~~~~~~^~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for *: 'int' and 'NoneType'

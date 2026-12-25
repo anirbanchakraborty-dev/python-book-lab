@@ -1,0 +1,7 @@
+name is Anna
+name is Omar
+name is 
+EMPTY LINE!!!
+name is Anna
+finished 2
+{'Anna': 2, 'Omar': 1}

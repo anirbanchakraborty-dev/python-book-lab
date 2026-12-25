@@ -1,0 +1,8 @@
+$ git merge four-weeks -m "Merge the four weeks"
+Auto-merging library.py
+CONFLICT (content): Merge conflict in library.py
+Automatic merge failed; fix conflicts and then commit the result.
+$ git merge --abort
+$ git status
+On branch main
+nothing to commit, working tree clean

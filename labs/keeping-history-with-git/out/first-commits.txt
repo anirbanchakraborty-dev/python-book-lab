@@ -1,0 +1,80 @@
+$ cd library
+$ git init -b main
+Initialized empty Git repository in /Users/reader/programming/library/.git/
+$ git config user.name "Mei Lin"
+$ git config user.email mei@example.com
+$ git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	books.csv
+	errors.py
+	library.py
+	main.py
+	models.py
+	storage.py
+
+nothing added to commit but untracked files present (use "git add" to track)
+$ git add models.py errors.py
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   errors.py
+	new file:   models.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	books.csv
+	library.py
+	main.py
+	storage.py
+
+$ git commit -m "Add books, members, loans and errors"
+[main (root-commit) eff5724] Add books, members, loans and errors
+ 2 files changed, 65 insertions(+)
+ create mode 100644 errors.py
+ create mode 100644 models.py
+$ git add library.py
+$ git commit -m "Add the library and its rules"
+[main 6448739] Add the library and its rules
+ 1 file changed, 75 insertions(+)
+ create mode 100644 library.py
+$ git add .
+$ git commit -m "Add saving, the menu and three books"
+[main 3eb5cd2] Add saving, the menu and three books
+ 3 files changed, 181 insertions(+)
+ create mode 100644 books.csv
+ create mode 100644 main.py
+ create mode 100644 storage.py
+$ git status
+On branch main
+nothing to commit, working tree clean
+$ git log
+commit 3eb5cd2e3898923cdfdf14704dbe533fa10612bc
+Author: Mei Lin <mei@example.com>
+Date:   Mon Mar 1 10:50:00 2027 +0000
+
+    Add saving, the menu and three books
+
+commit 6448739aef44232f69259b379f624c6461990533
+Author: Mei Lin <mei@example.com>
+Date:   Mon Mar 1 10:40:00 2027 +0000
+
+    Add the library and its rules
+
+commit eff57240efd7ba488dfed7b31d0fea8aaba69fc9
+Author: Mei Lin <mei@example.com>
+Date:   Mon Mar 1 10:30:00 2027 +0000
+
+    Add books, members, loans and errors
+$ git log --oneline
+3eb5cd2 Add saving, the menu and three books
+6448739 Add the library and its rules
+eff5724 Add books, members, loans and errors

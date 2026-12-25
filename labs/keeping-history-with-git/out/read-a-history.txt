@@ -1,0 +1,45 @@
+$ git log --oneline
+5a0c4d0 Use two onions
+5a5581a Cook the soup longer
+cca7df7 Use more carrots
+4364337 Write down the soup
+$ git show HEAD~2
+commit cca7df717ae8dc7c434089835a9ddc524eac5c6c
+Author: Mei Lin <mei@example.com>
+Date:   Mon Mar 1 10:25:00 2027 +0000
+
+    Use more carrots
+
+diff --git a/soup.txt b/soup.txt
+index 2074d84..c2317c6 100644
+--- a/soup.txt
++++ b/soup.txt
+@@ -1,5 +1,5 @@
+ Soup for 4
+-3 carrots
++5 carrots
+ 1 onion
+ 1 litre of water
+ Cook for 20 minutes.
+$ git log --oneline -S "35 minutes"
+5a5581a Cook the soup longer
+$ git blame soup.txt
+^4364337 (Mei Lin 2027-03-01 10:20:00 +0000 1) Soup for 4
+cca7df71 (Mei Lin 2027-03-01 10:25:00 +0000 2) 5 carrots
+5a0c4d0e (Mei Lin 2027-03-01 10:35:00 +0000 3) 2 onions
+^4364337 (Mei Lin 2027-03-01 10:20:00 +0000 4) 1 litre of water
+5a5581aa (Mei Lin 2027-03-01 10:30:00 +0000 5) Cook for 35 minutes.
+$ git diff HEAD~3 HEAD
+diff --git a/soup.txt b/soup.txt
+index 2074d84..da14aa8 100644
+--- a/soup.txt
++++ b/soup.txt
+@@ -1,5 +1,5 @@
+ Soup for 4
+-3 carrots
+-1 onion
++5 carrots
++2 onions
+ 1 litre of water
+-Cook for 20 minutes.
++Cook for 35 minutes.

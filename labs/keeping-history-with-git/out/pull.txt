@@ -1,0 +1,26 @@
+# In the second copy, Leo adds a line to books.csv.
+$ git commit -am "Add Night Train"
+[main 5dca3f9] Add Night Train
+ 1 file changed, 1 insertion(+)
+$ git push
+To /Users/reader/programming/site.git
+   19e262f..5dca3f9  main -> main
+$ cd ../library
+$ git log --oneline
+19e262f Lend books for two weeks
+3eb5cd2 Add saving, the menu and three books
+6448739 Add the library and its rules
+eff5724 Add books, members, loans and errors
+$ git pull
+From ../site
+   19e262f..5dca3f9  main       -> origin/main
+Updating 19e262f..5dca3f9
+Fast-forward
+ books.csv | 1 +
+ 1 file changed, 1 insertion(+)
+$ git log --format="%h %an: %s"
+5dca3f9 Leo Costa: Add Night Train
+19e262f Mei Lin: Lend books for two weeks
+3eb5cd2 Mei Lin: Add saving, the menu and three books
+6448739 Mei Lin: Add the library and its rules
+eff5724 Mei Lin: Add books, members, loans and errors

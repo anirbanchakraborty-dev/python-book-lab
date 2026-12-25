@@ -1,0 +1,65 @@
+I001 [*] Import block is un-sorted or un-formatted
+ --> untidy.py:1:1
+  |
+1 | / import math
+2 | | import random
+  | |_____________^
+3 |   def Area( width,height ):
+4 |       result=width*height
+  |
+help: Organize imports
+  |
+2 | import random
+3 +
+4 +
+5 | def Area( width,height ):
+  |
+
+F401 [*] `random` imported but unused
+ --> untidy.py:2:8
+  |
+1 | import math
+2 | import random
+  |        ^^^^^^
+3 | def Area( width,height ):
+4 |     result=width*height
+  |
+help: Remove unused import: `random`
+  |
+1 | import math
+  - import random
+2 | def Area( width,height ):
+  |
+
+F841 Local variable `result` is assigned to but never used
+ --> untidy.py:4:5
+  |
+2 | import random
+3 | def Area( width,height ):
+4 |     result=width*height
+  |     ^^^^^^
+5 |     return width*height
+  |
+help: Remove assignment to unused variable `result`
+  |
+3 | def Area( width,height ):
+  -     result=width*height
+4 +     width*height
+5 |     return width*height
+  |
+note: This is an unsafe fix and may change runtime behavior
+
+PLC0206 Extracting value from dictionary without calling `.items()`
+  --> untidy.py:8:5
+   |
+ 7 | rooms = {'kitchen':(4,3), 'hall':(1.5,6), "bedroom":(3.5, 4)}
+ 8 | for name in rooms :
+   |     ^^^^^^^^^^^^^
+ 9 |     w,h = rooms[name]; print( name,Area(w,h) )
+   |           -----------
+10 | print('paint for the ceiling, in tins:', math.ceil( sum( Area(w,h) for w,h in rooms.values() )/12 ))
+   |
+help: Use `for name, value in rooms.items()` instead
+
+Found 4 errors.
+[*] 2 fixable with `--fix` (1 unsafe fix available with `--fix --unsafe-fixes`).

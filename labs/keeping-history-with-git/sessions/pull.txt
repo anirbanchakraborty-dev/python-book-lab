@@ -1,0 +1,14 @@
+@use sessions/remote.txt
+@day 2027-03-09
+= git config user.name "Leo Costa"
+= git config user.email leo@example.com
+# In the second copy, Leo adds a line to books.csv.
+@change books.csv
+B3,Island Maps,Mei Lin
+B3,Island Maps,Mei Lin\nB4,Night Train,Anna Berg
+$ git commit -am "Add Night Train"
+$ git push
+$ cd ../library
+$ git log --oneline
+$ git pull
+$ git log --format="%h %an: %s"

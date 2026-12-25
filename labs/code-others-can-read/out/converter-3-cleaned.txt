@@ -1,0 +1,6 @@
+1  Distance, km to miles
+2  Weight, kg to pounds
+3  Temperature, Celsius to Fahrenheit
+Choice: 3
+Temperature in degrees Celsius: 100
+100.0 C is 212.0 F

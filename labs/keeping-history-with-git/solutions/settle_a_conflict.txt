@@ -1,0 +1,30 @@
+@use exercises/soup.txt
+@day 2027-03-11
+$ git switch -c for-six
+@change soup.txt
+Soup for 4
+Soup for 6
+$ git commit -am "Make soup for six"
+$ git switch main
+@change soup.txt
+Soup for 4
+Soup for 2
+$ git commit -am "Make soup for two"
+$ git merge for-six -m "Merge the soup for six"
+$ cat soup.txt
+# In the editor, the marked lines are replaced by Soup for 6.
+@change soup.txt
+<<<<<<< HEAD
+@@drop
+@change soup.txt
+Soup for 2
+@@drop
+@change soup.txt
+=======
+@@drop
+@change soup.txt
+>>>>>>> for-six
+@@drop
+$ cat soup.txt
+$ git commit -am "Merge the soup for six"
+$ git log --oneline --graph

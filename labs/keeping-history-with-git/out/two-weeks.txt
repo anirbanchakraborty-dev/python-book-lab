@@ -1,0 +1,51 @@
+# In library.py, LOAN_DAYS becomes 14.
+$ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   library.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ git diff
+diff --git a/library.py b/library.py
+index 0670712..de8a833 100644
+--- a/library.py
++++ b/library.py
+@@ -6,7 +6,7 @@ from datetime import date, timedelta
+ from errors import CodeUsed, NotAvailable, NotFound, NotLent
+ from models import Book, Loan, Member, Status
+ 
+-LOAN_DAYS = 21
++LOAN_DAYS = 14
+ 
+ 
+ @dataclass
+$ git add library.py
+$ git diff
+$ git diff --staged
+diff --git a/library.py b/library.py
+index 0670712..de8a833 100644
+--- a/library.py
++++ b/library.py
+@@ -6,7 +6,7 @@ from datetime import date, timedelta
+ from errors import CodeUsed, NotAvailable, NotFound, NotLent
+ from models import Book, Loan, Member, Status
+ 
+-LOAN_DAYS = 21
++LOAN_DAYS = 14
+ 
+ 
+ @dataclass
+$ git commit -m "Lend books for two weeks"
+[main 19e262f] Lend books for two weeks
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git show --stat
+commit 19e262fb0f46933264c35a202a2c13d6a7a080c3
+Author: Mei Lin <mei@example.com>
+Date:   Tue Mar 2 10:25:00 2027 +0000
+
+    Lend books for two weeks
+
+ library.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/plain_assert.py", line 3, in <module>
+    assert with_tax(20, 8) == 21.60
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

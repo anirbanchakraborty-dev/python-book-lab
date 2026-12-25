@@ -1,0 +1,12 @@
+@use exercises/soup.txt
+@day 2027-03-13
+$ git switch -c with-beans
+@change soup.txt
+2 onions
+2 onions\n1 can of beans
+$ git commit -am "Try beans"
+$ git switch main
+$ git diff main with-beans
+$ git branch -d with-beans
+$ git branch -D with-beans
+$ git log --oneline

@@ -1,0 +1,11 @@
+$ git revert --no-edit HEAD
+[main 2c5ce72] Revert "Lend books for two weeks"
+ Date: Wed Mar 3 10:00:00 2027 +0000
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git log --oneline
+2c5ce72 Revert "Lend books for two weeks"
+19e262f Lend books for two weeks
+3eb5cd2 Add saving, the menu and three books
+6448739 Add the library and its rules
+eff5724 Add books, members, loans and errors
+$ git diff HEAD~2

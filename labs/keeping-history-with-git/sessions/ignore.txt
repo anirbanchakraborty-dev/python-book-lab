@@ -1,0 +1,13 @@
+@use sessions/two-weeks.txt
+@day 2027-03-06
+$ python3 main.py 2027-03-06 import books.csv
+$ git status
+@write .gitignore
+__pycache__/
+.venv/
+catalog.json
+.
+$ cat .gitignore
+$ git status
+$ git add .gitignore
+$ git commit -m "Leave out what the program makes"

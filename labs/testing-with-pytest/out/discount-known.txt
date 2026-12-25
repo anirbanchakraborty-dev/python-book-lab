@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+collected 1 item
+
+test_discount_known.py F                                                 [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_quarter_off_eighty_is_sixty _______________________
+
+    def test_quarter_off_eighty_is_sixty():
+>       assert reduced(80, 25) == 60
+E       assert 55 == 60
+E        +  where 55 = reduced(80, 25)
+
+test_discount_known.py:5: AssertionError
+=========================== short test summary info ============================
+FAILED test_discount_known.py::test_quarter_off_eighty_is_sixty - assert 55 =...
+============================== 1 failed in 0.30s ===============================

@@ -1,0 +1,17 @@
+@use sessions/two-weeks.txt
+@day 2027-03-12
+= python3 main.py 2027-03-12 import books.csv
+= git add catalog.json
+= git commit -m "Add the catalog"
+@write .gitignore
+__pycache__/
+catalog.json
+.
+= git add .gitignore
+= git commit -m "Leave out what the program makes"
+$ python3 main.py 2027-03-12 lost B2
+$ git status
+$ git rm --cached catalog.json
+$ git commit -m "Stop recording the catalog file"
+$ python3 main.py 2027-03-12 return B2
+$ git status

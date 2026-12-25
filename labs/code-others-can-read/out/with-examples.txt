@@ -1,0 +1,22 @@
+Trying:
+    minutes_and_seconds(185)
+Expecting:
+    '3:05'
+ok
+Trying:
+    minutes_and_seconds(59)
+Expecting:
+    '0:59'
+ok
+Trying:
+    minutes_and_seconds(0)
+Expecting:
+    '0:00'
+ok
+1 item had no tests:
+    with_examples
+1 item passed all tests:
+   3 tests in with_examples.minutes_and_seconds
+3 tests in 2 items.
+3 passed.
+Test passed.

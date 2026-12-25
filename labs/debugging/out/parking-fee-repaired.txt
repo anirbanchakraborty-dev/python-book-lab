@@ -1,0 +1,6 @@
+  30 minutes: 3
+  60 minutes: 3
+  61 minutes: 5
+  90 minutes: 5
+ 120 minutes: 5
+ 121 minutes: 7

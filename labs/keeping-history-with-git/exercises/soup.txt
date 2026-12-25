@@ -1,0 +1,25 @@
+@write recipe/soup.txt
+Soup for 4
+3 carrots
+1 onion
+1 litre of water
+Cook for 20 minutes.
+.
+= cd recipe
+= git init -b main
+= git config user.name "Mei Lin"
+= git config user.email mei@example.com
+= git add .
+= git commit -m "Write down the soup"
+@change soup.txt
+3 carrots
+5 carrots
+= git commit -am "Use more carrots"
+@change soup.txt
+Cook for 20 minutes.
+Cook for 35 minutes.
+= git commit -am "Cook the soup longer"
+@change soup.txt
+1 onion
+2 onions
+= git commit -am "Use two onions"

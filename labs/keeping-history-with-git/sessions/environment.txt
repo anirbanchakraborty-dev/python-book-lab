@@ -1,0 +1,5 @@
+@use sessions/two-weeks.txt
+@day 2027-03-06
+$ python3 -m venv .venv
+$ git status
+$ cat .venv/.gitignore

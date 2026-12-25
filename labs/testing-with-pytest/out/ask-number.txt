@@ -1,0 +1,4 @@
+How many guests? six
+Please type a whole number.
+How many guests? 6
+12 slices of bread

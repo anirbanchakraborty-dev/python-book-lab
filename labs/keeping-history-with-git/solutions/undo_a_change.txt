@@ -1,0 +1,7 @@
+@use exercises/soup.txt
+@day 2027-03-11
+$ cat soup.txt
+$ git log --oneline
+$ git revert --no-edit HEAD~1
+$ cat soup.txt
+$ git log --oneline

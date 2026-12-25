@@ -1,0 +1,8 @@
+@use sessions/two-weeks.txt
+@write notes.txt
+Ask Leo about the shelves.
+.
+$ git add .
+$ git status
+$ git restore --staged notes.txt
+$ git status

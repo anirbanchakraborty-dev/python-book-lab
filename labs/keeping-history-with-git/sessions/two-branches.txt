@@ -1,0 +1,15 @@
+@use sessions/branch.txt
+@day 2027-03-05
+= git switch -c longer-menu
+@change main.py
+  overdue"""
+  overdue\n\nDATE is written as 2027-03-05."""
+= git commit -am "Explain the date in the menu"
+= git switch main
+@change books.csv
+B4,Night Train,Anna Berg
+B4,Night Train,Anna Berg\nB5,Salt Roads,Leo Costa
+= git commit -am "Add Salt Roads"
+$ git log --oneline --graph --all
+$ git merge longer-menu -m "Merge the longer menu"
+$ git log --oneline --graph

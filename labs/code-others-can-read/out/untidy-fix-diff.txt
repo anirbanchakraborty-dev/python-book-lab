@@ -1,0 +1,12 @@
+--- untidy.py
++++ untidy.py
+@@ -1,5 +1,6 @@
+ import math
+-import random
++
++
+ def Area( width,height ):
+     result=width*height
+     return width*height
+
+Would fix 2 errors (1 additional fix available with `--unsafe-fixes`).

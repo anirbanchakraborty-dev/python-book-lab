@@ -1,0 +1,133 @@
+[[run]]
+name = "version"
+file = "record.py"
+args = ["sessions/version.txt"]
+match = "pattern"
+pattern = '\$ git --version\ngit version \d+\.\d+.*'
+
+[[run]]
+name = "catalog-runs"
+file = "catalog/main.py"
+args = ["2027-03-01", "import", "catalog/books.csv"]
+
+[[run]]
+name = "first-commits"
+file = "record.py"
+args = ["sessions/first-commits.txt"]
+
+[[run]]
+name = "no-name"
+file = "record.py"
+args = ["sessions/no-name.txt"]
+
+[[run]]
+name = "two-weeks"
+file = "record.py"
+args = ["sessions/two-weeks.txt"]
+
+[[run]]
+name = "restore"
+file = "record.py"
+args = ["sessions/restore.txt"]
+
+[[run]]
+name = "restore-staged"
+file = "record.py"
+args = ["sessions/restore-staged.txt"]
+
+[[run]]
+name = "look-back"
+file = "record.py"
+args = ["sessions/look-back.txt"]
+
+[[run]]
+name = "revert"
+file = "record.py"
+args = ["sessions/revert.txt"]
+
+[[run]]
+name = "branch"
+file = "record.py"
+args = ["sessions/branch.txt"]
+
+[[run]]
+name = "two-branches"
+file = "record.py"
+args = ["sessions/two-branches.txt"]
+
+[[run]]
+name = "conflict"
+file = "record.py"
+args = ["sessions/conflict.txt"]
+
+[[run]]
+name = "conflict-given-up"
+file = "record.py"
+args = ["sessions/conflict-given-up.txt"]
+
+[[run]]
+name = "ignore"
+file = "record.py"
+args = ["sessions/ignore.txt"]
+
+[[run]]
+name = "environment"
+file = "record.py"
+args = ["sessions/environment.txt"]
+since = "3.13"
+
+[[run]]
+name = "environment-committed"
+file = "record.py"
+args = ["sessions/environment-committed.txt"]
+match = "manual"
+
+[[run]]
+name = "password"
+file = "record.py"
+args = ["sessions/password.txt"]
+
+[[run]]
+name = "password-ignored"
+file = "record.py"
+args = ["sessions/password-ignored.txt"]
+
+[[run]]
+name = "remote"
+file = "record.py"
+args = ["sessions/remote.txt"]
+
+[[run]]
+name = "pull"
+file = "record.py"
+args = ["sessions/pull.txt"]
+
+[[run]]
+name = "push-refused"
+file = "record.py"
+args = ["sessions/push-refused.txt"]
+
+[[run]]
+name = "undo-a-change"
+file = "record.py"
+args = ["solutions/undo_a_change.txt"]
+
+[[run]]
+name = "settle-a-conflict"
+file = "record.py"
+args = ["solutions/settle_a_conflict.txt"]
+
+[[run]]
+name = "read-a-history"
+file = "record.py"
+args = ["solutions/read_a_history.txt"]
+
+[[run]]
+name = "stop-tracking"
+file = "record.py"
+args = ["solutions/stop_tracking.txt"]
+
+[[run]]
+name = "try-on-a-branch"
+file = "record.py"
+args = ["solutions/try_on_a_branch.txt"]

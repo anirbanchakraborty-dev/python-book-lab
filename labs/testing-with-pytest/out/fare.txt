@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+collecting ... collected 7 items
+
+test_fare.py::test_fare[0-0] PASSED                                      [ 14%]
+test_fare.py::test_fare[5-0] PASSED                                      [ 28%]
+test_fare.py::test_fare[6-4] PASSED                                      [ 42%]
+test_fare.py::test_fare[17-4] PASSED                                     [ 57%]
+test_fare.py::test_fare[18-9] PASSED                                     [ 71%]
+test_fare.py::test_fare[64-9] PASSED                                     [ 85%]
+test_fare.py::test_fare[65-6] PASSED                                     [100%]
+
+============================== 7 passed in 0.05s ===============================

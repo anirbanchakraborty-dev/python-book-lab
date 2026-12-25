@@ -1,0 +1,288 @@
+[[run]]
+name = "calc"
+file = "calc.py"
+
+[[run]]
+name = "calc-tested"
+command = ["-m", "pytest", "test_calc.py"]
+match = "pattern"
+pattern = '(?s).*collected 4 items.*test_calc\.py \.\.\.\..*4 passed in [\d.]+s =+'
+
+[[run]]
+name = "named"
+file = "named/late_fines.py"
+
+[[run]]
+name = "named-tested"
+command = ["-m", "pytest", "-o", "pythonpath=named", "test_late_fines.py"]
+match = "pattern"
+pattern = '(?s).*collected 4 items.*test_late_fines\.py \.\.\.\..*4 passed in [\d.]+s =+'
+
+[[run]]
+name = "split"
+file = "split/late_fines.py"
+
+[[run]]
+name = "split-tested"
+command = ["-m", "pytest", "-o", "pythonpath=split", "test_late_fines.py"]
+match = "pattern"
+pattern = '(?s).*collected 4 items.*test_late_fines\.py \.\.\.\..*4 passed in [\d.]+s =+'
+
+[[run]]
+name = "documented"
+file = "documented/late_fines.py"
+
+[[run]]
+name = "documented-tested"
+command = ["-m", "pytest", "-o", "pythonpath=documented", "test_late_fines.py"]
+match = "pattern"
+pattern = '(?s).*collected 4 items.*test_late_fines\.py \.\.\.\..*4 passed in [\d.]+s =+'
+
+[[run]]
+name = "doctest-verbose"
+command = ["-m", "doctest", "-v", "documented/late_fines.py"]
+match = "latest"
+
+[[run]]
+name = "doctest-wrong"
+command = ["-m", "doctest", "doctest_wrong.py"]
+match = "latest"
+exit = 1
+
+[[run]]
+name = "doctest-repaired"
+command = ["-m", "doctest", "doctest_repaired.py"]
+
+[[run]]
+name = "show-help"
+file = "show_help.py"
+match = "latest"
+
+[[run]]
+name = "comment-repeats"
+file = "comment_repeats.py"
+
+[[run]]
+name = "comment-out-of-date"
+file = "comment_out_of_date.py"
+
+[[run]]
+name = "comment-reason"
+file = "comment_reason.py"
+
+[[run]]
+name = "untidy"
+file = "untidy.py"
+
+[[run]]
+name = "untidy-check"
+command = ["-m", "ruff", "check", "untidy.py"]
+exit = 1
+
+[[run]]
+name = "untidy-check-short"
+command = ["-m", "ruff", "check", "--output-format", "concise", "untidy.py"]
+exit = 1
+
+[[run]]
+name = "untidy-fix-diff"
+command = ["-m", "ruff", "check", "--diff", "untidy.py"]
+exit = 1
+
+[[run]]
+name = "untidy-format-diff"
+command = ["-m", "ruff", "format", "--diff", "untidy.py"]
+exit = 1
+
+[[run]]
+name = "tidy"
+file = "tidy.py"
+
+[[run]]
+name = "tidy-check"
+command = ["-m", "ruff", "check", "tidy.py"]
+
+[[run]]
+name = "tidy-format"
+command = ["-m", "ruff", "format", "--check", "tidy.py"]
+
+[[run]]
+name = "seldom-run"
+file = "seldom_run.py"
+
+[[run]]
+name = "seldom-run-check"
+command = ["-m", "ruff", "check", "seldom_run.py"]
+exit = 1
+
+[[run]]
+name = "works-but-wrong"
+file = "works_but_wrong.py"
+
+[[run]]
+name = "works-but-wrong-check"
+command = ["-m", "ruff", "check", "works_but_wrong.py"]
+
+[[run]]
+name = "stock-comments"
+file = "stock_comments.py"
+
+[[run]]
+name = "find-mistakes"
+file = "find_mistakes.py"
+
+[[run]]
+name = "converter-1"
+file = "converter.py"
+talk = [
+  ["Choice: ", "1"],
+  ["Distance in km: ", "42.195"],
+]
+
+[[run]]
+name = "converter-2"
+file = "converter.py"
+talk = [
+  ["Choice: ", "2"],
+  ["Weight in kg: ", "10"],
+]
+
+[[run]]
+name = "converter-3"
+file = "converter.py"
+talk = [
+  ["Choice: ", "3"],
+  ["Temperature in degrees Celsius: ", "100"],
+]
+
+[[run]]
+name = "converter-4"
+file = "converter.py"
+talk = [
+  ["Choice: ", "4"],
+]
+
+[[run]]
+name = "computer-found"
+file = "computer.py"
+talk = [
+  ["Is it 50? low, high or right: ", "high"],
+  ["Is it 25? low, high or right: ", "low"],
+  ["Is it 37? low, high or right: ", "right"],
+]
+
+[[run]]
+name = "computer-asks-again"
+file = "computer.py"
+talk = [
+  ["Is it 50? low, high or right: ", "maybe"],
+  ["Is it 50? low, high or right: ", "right"],
+]
+
+[[run]]
+name = "computer-cheat"
+file = "computer.py"
+talk = [
+  ["Is it 50? low, high or right: ", "low"],
+  ["Is it 75? low, high or right: ", "high"],
+  ["Is it 62? low, high or right: ", "low"],
+  ["Is it 68? low, high or right: ", "high"],
+  ["Is it 65? low, high or right: ", "high"],
+  ["Is it 63? low, high or right: ", "low"],
+  ["Is it 64? low, high or right: ", "low"],
+]
+
+[[run]]
+name = "converter-1-cleaned"
+file = "solutions/converter.py"
+talk = [
+  ["Choice: ", "1"],
+  ["Distance in km: ", "42.195"],
+]
+
+[[run]]
+name = "converter-2-cleaned"
+file = "solutions/converter.py"
+talk = [
+  ["Choice: ", "2"],
+  ["Weight in kg: ", "10"],
+]
+
+[[run]]
+name = "converter-3-cleaned"
+file = "solutions/converter.py"
+talk = [
+  ["Choice: ", "3"],
+  ["Temperature in degrees Celsius: ", "100"],
+]
+
+[[run]]
+name = "converter-4-cleaned"
+file = "solutions/converter.py"
+talk = [
+  ["Choice: ", "4"],
+]
+
+[[run]]
+name = "converter-tested"
+command = ["-m", "pytest", "solutions/test_converter.py"]
+match = "pattern"
+pattern = '(?s).*collected 3 items.*solutions[\\/]test_converter\.py \.\.\..*3 passed in [\d.]+s =+'
+
+[[run]]
+name = "computer-found-cleaned"
+file = "solutions/computer.py"
+talk = [
+  ["Is it 50? low, high or right: ", "high"],
+  ["Is it 25? low, high or right: ", "low"],
+  ["Is it 37? low, high or right: ", "right"],
+]
+
+[[run]]
+name = "computer-asks-again-cleaned"
+file = "solutions/computer.py"
+talk = [
+  ["Is it 50? low, high or right: ", "maybe"],
+  ["Is it 50? low, high or right: ", "right"],
+]
+
+[[run]]
+name = "computer-cheat-cleaned"
+file = "solutions/computer.py"
+talk = [
+  ["Is it 50? low, high or right: ", "low"],
+  ["Is it 75? low, high or right: ", "high"],
+  ["Is it 62? low, high or right: ", "low"],
+  ["Is it 68? low, high or right: ", "high"],
+  ["Is it 65? low, high or right: ", "high"],
+  ["Is it 63? low, high or right: ", "low"],
+  ["Is it 64? low, high or right: ", "low"],
+]
+
+[[run]]
+name = "computer-tested"
+command = ["-m", "pytest", "solutions/test_computer.py"]
+match = "pattern"
+pattern = '(?s).*collected 4 items.*solutions[\\/]test_computer\.py \.\.\.\..*4 passed in [\d.]+s =+'
+
+[[run]]
+name = "stock-comments-repaired"
+file = "solutions/stock_comments.py"
+
+[[run]]
+name = "find-mistakes-check"
+command = ["-m", "ruff", "check", "--output-format", "concise", "find_mistakes.py"]
+exit = 1
+
+[[run]]
+name = "find-mistakes-repaired"
+file = "solutions/find_mistakes.py"
+
+[[run]]
+name = "find-mistakes-repaired-check"
+command = ["-m", "ruff", "check", "solutions/find_mistakes.py"]
+
+[[run]]
+name = "with-examples"
+command = ["-m", "doctest", "-v", "solutions/with_examples.py"]
+match = "latest"

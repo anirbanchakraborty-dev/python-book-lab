@@ -1,0 +1,4 @@
+kitchen 12
+hall 9.0
+bedroom 14.0
+paint for the ceiling, in tins: 3

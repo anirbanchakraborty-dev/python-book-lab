@@ -1,0 +1,18 @@
+Trying:
+    fine(date(2027, 3, 22), date(2027, 3, 29))
+Expecting:
+    140
+ok
+Trying:
+    fine(date(2027, 3, 22), date(2027, 3, 1))
+Expecting:
+    0
+ok
+2 items had no tests:
+    late_fines
+    late_fines.late_fines
+1 item passed all tests:
+   2 tests in late_fines.fine
+2 tests in 3 items.
+2 passed.
+Test passed.

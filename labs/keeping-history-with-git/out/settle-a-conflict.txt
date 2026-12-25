@@ -1,0 +1,43 @@
+$ git switch -c for-six
+Switched to a new branch 'for-six'
+$ git commit -am "Make soup for six"
+[for-six b765590] Make soup for six
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git switch main
+Switched to branch 'main'
+$ git commit -am "Make soup for two"
+[main 9d4f319] Make soup for two
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git merge for-six -m "Merge the soup for six"
+Auto-merging soup.txt
+CONFLICT (content): Merge conflict in soup.txt
+Automatic merge failed; fix conflicts and then commit the result.
+$ cat soup.txt
+<<<<<<< HEAD
+Soup for 2
+=======
+Soup for 6
+>>>>>>> for-six
+5 carrots
+2 onions
+1 litre of water
+Cook for 35 minutes.
+# In the editor, the marked lines are replaced by Soup for 6.
+$ cat soup.txt
+Soup for 6
+5 carrots
+2 onions
+1 litre of water
+Cook for 35 minutes.
+$ git commit -am "Merge the soup for six"
+[main b0f0445] Merge the soup for six
+$ git log --oneline --graph
+*   b0f0445 Merge the soup for six
+|\  
+| * b765590 Make soup for six
+* | 9d4f319 Make soup for two
+|/  
+* 5a0c4d0 Use two onions
+* 5a5581a Cook the soup longer
+* cca7df7 Use more carrots
+* 4364337 Write down the soup

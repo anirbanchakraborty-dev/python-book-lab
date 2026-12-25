@@ -1,0 +1,10 @@
+Help on function initials in module doctest_repaired:
+
+initials(name: str) -> str
+    Return the first letter of each part of a name.
+
+    >>> initials("Mei Lin")
+    'ML'
+    >>> initials("anna berg")
+    'AB'
+

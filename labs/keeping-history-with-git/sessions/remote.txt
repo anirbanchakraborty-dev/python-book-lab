@@ -1,0 +1,13 @@
+@use sessions/two-weeks.txt
+@day 2027-03-08
+= cd ..
+$ git init --bare -b main site.git
+$ cd library
+$ git remote add origin ../site.git
+$ git push -u origin main
+$ git status
+$ cd ..
+$ git clone site.git second-copy
+$ cd second-copy
+$ git log --oneline
+$ git remote -v

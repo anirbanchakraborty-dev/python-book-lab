@@ -1,0 +1,6 @@
+@copy catalog library
+$ cd library
+$ git init -b main
+$ git config user.useConfigOnly true
+$ git add .
+$ git commit -m "Add the library catalog"

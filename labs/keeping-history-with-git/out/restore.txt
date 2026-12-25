@@ -1,0 +1,19 @@
+# In library.py, LOAN_DAYS is mistyped, and the file is saved.
+$ git diff
+diff --git a/library.py b/library.py
+index de8a833..209bf0d 100644
+--- a/library.py
++++ b/library.py
+@@ -6,7 +6,7 @@ from datetime import date, timedelta
+ from errors import CodeUsed, NotAvailable, NotFound, NotLent
+ from models import Book, Loan, Member, Status
+ 
+-LOAN_DAYS = 14
++LOAN_DAYS = 1o4
+ 
+ 
+ @dataclass
+$ git restore library.py
+$ git status
+On branch main
+nothing to commit, working tree clean

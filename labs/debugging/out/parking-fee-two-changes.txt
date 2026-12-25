@@ -1,0 +1,6 @@
+  30 minutes: 3
+  60 minutes: 5, but 3 is right
+  61 minutes: 5
+  90 minutes: 5
+ 120 minutes: 7, but 5 is right
+ 121 minutes: 7

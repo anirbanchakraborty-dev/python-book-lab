@@ -1,0 +1,32 @@
+@use sessions/two-weeks.txt
+@day 2027-03-04
+= git switch -c four-weeks
+@change library.py
+LOAN_DAYS = 14
+LOAN_DAYS = 28
+$ git commit -am "Lend books for four weeks"
+$ git switch main
+# On main, the same line is changed in another way.
+@change library.py
+LOAN_DAYS = 14
+LOAN_DAYS = 10
+$ git commit -am "Lend books for ten days"
+$ git merge four-weeks -m "Merge the four weeks"
+$ git status
+$ git diff
+# In the editor, the marked lines are replaced by LOAN_DAYS = 28.
+@change library.py
+<<<<<<< HEAD
+@@drop
+@change library.py
+LOAN_DAYS = 10
+@@drop
+@change library.py
+=======
+@@drop
+@change library.py
+>>>>>>> four-weeks
+@@drop
+$ git add library.py
+$ git commit -m "Merge the four weeks"
+$ git log --oneline --graph

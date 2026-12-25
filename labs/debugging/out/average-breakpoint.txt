@@ -1,0 +1,27 @@
+> /Users/reader/programming/average.py(1)<module>()
+-> def average(readings: list[float]) -> float:
+(Pdb) b 5
+Breakpoint 1 at /Users/reader/programming/average.py:5
+(Pdb) c
+> /Users/reader/programming/average.py(5)average()
+-> total = reading
+(Pdb) p reading, total
+(12, 0)
+(Pdb) c
+> /Users/reader/programming/average.py(5)average()
+-> total = reading
+(Pdb) p reading, total
+(15, 12)
+(Pdb) c
+> /Users/reader/programming/average.py(5)average()
+-> total = reading
+(Pdb) p reading, total
+(11, 15)
+(Pdb) cl 1
+Deleted breakpoint 1 at /Users/reader/programming/average.py:5
+(Pdb) c
+Average: 3.5
+The program finished and will be restarted
+> /Users/reader/programming/average.py(1)<module>()
+-> def average(readings: list[float]) -> float:
+(Pdb) q

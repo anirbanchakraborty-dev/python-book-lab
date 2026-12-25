@@ -1,0 +1,3 @@
+WARNING:root:The file has no rows.
+ERROR:root:The file could not be read.
+CRITICAL:root:The disk is full.

@@ -1,0 +1,7 @@
+days: 30  longest dry spell: 3
+days: 15  longest dry spell: 3
+days:  8  longest dry spell: 0
+days:  4  longest dry spell: 0
+days:  2  longest dry spell: 0
+days:  1  longest dry spell: 0
+days:  2  longest dry spell: 1

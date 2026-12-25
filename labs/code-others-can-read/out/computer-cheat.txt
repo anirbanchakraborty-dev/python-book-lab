@@ -1,0 +1,9 @@
+Think of a number from 1 to 100.
+Is it 50? low, high or right: low
+Is it 75? low, high or right: high
+Is it 62? low, high or right: low
+Is it 68? low, high or right: high
+Is it 65? low, high or right: high
+Is it 63? low, high or right: low
+Is it 64? low, high or right: low
+No number fits those answers.

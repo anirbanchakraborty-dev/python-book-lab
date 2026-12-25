@@ -1,0 +1,7 @@
+$ python3 -m venv .venv
+$ git status
+On branch main
+nothing to commit, working tree clean
+$ cat .venv/.gitignore
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*

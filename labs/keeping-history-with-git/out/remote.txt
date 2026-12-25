@@ -1,0 +1,26 @@
+$ git init --bare -b main site.git
+Initialized empty Git repository in /Users/reader/programming/site.git/
+$ cd library
+$ git remote add origin ../site.git
+$ git push -u origin main
+To ../site.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+$ cd ..
+$ git clone site.git second-copy
+Cloning into 'second-copy'...
+done.
+$ cd second-copy
+$ git log --oneline
+19e262f Lend books for two weeks
+3eb5cd2 Add saving, the menu and three books
+6448739 Add the library and its rules
+eff5724 Add books, members, loans and errors
+$ git remote -v
+origin	/Users/reader/programming/site.git (fetch)
+origin	/Users/reader/programming/site.git (push)

@@ -1,0 +1,32 @@
+> /Users/reader/programming/share_bill.py(1)<module>()
+-> def with_tip(amount: float) -> float:
+(Pdb) b share
+Breakpoint 1 at /Users/reader/programming/share_bill.py:6
+(Pdb) c
+> /Users/reader/programming/share_bill.py(8)share()
+-> return with_tip(amount) / people
+(Pdb) a
+amount = 88.0
+people = 4
+(Pdb) u
+> /Users/reader/programming/share_bill.py(14)bill_lines()
+-> each = share(total, people)
+(Pdb) p amount, total
+(80, 88.0)
+(Pdb) d
+> /Users/reader/programming/share_bill.py(8)share()
+-> return with_tip(amount) / people
+(Pdb) s
+--Call--
+> /Users/reader/programming/share_bill.py(1)with_tip()
+-> def with_tip(amount: float) -> float:
+(Pdb) s
+> /Users/reader/programming/share_bill.py(3)with_tip()
+-> return amount * 1.10
+(Pdb) a
+amount = 88.0
+(Pdb) r
+--Return--
+> /Users/reader/programming/share_bill.py(3)with_tip()->96.80000000000001
+-> return amount * 1.10
+(Pdb) q

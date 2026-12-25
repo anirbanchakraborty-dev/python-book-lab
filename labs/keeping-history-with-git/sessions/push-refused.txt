@@ -1,0 +1,17 @@
+@use sessions/pull.txt
+@day 2027-03-10
+= cd ../second-copy
+@change books.csv
+B4,Night Train,Anna Berg
+B4,Night Train,Anna Berg\nB5,Salt Roads,Leo Costa
+= git commit -am "Add Salt Roads"
+= git push
+= cd ../library
+@change main.py
+  overdue"""
+  overdue\n\nDATE is written as 2027-03-05."""
+$ git commit -am "Explain the date in the menu"
+$ git push
+$ git pull --no-rebase --no-edit
+$ git push
+$ git log --oneline --graph

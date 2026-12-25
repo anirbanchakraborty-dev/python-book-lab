@@ -1,0 +1,4 @@
+> /Users/reader/programming/average_stopped.py(4)average()
+-> breakpoint()
+(Pdb) q
+Quitting pdb will kill the process. Quit anyway? [y/n] y

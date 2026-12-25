@@ -1,0 +1,5 @@
+@use sessions/two-weeks.txt
+@day 2027-03-03
+$ git revert --no-edit HEAD
+$ git log --oneline
+$ git diff HEAD~2

@@ -1,0 +1,5 @@
+Think of a number from 1 to 100.
+Is it 50? low, high or right: maybe
+Please answer low, high or right.
+Is it 50? low, high or right: right
+Found. Tries: 1

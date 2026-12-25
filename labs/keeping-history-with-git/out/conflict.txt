@@ -1,0 +1,55 @@
+$ git commit -am "Lend books for four weeks"
+[four-weeks 72117ad] Lend books for four weeks
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git switch main
+Switched to branch 'main'
+# On main, the same line is changed in another way.
+$ git commit -am "Lend books for ten days"
+[main 4abfb34] Lend books for ten days
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git merge four-weeks -m "Merge the four weeks"
+Auto-merging library.py
+CONFLICT (content): Merge conflict in library.py
+Automatic merge failed; fix conflicts and then commit the result.
+$ git status
+On branch main
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   library.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ git diff
+diff --cc library.py
+index 15ec998,e8d4c51..0000000
+--- a/library.py
++++ b/library.py
+@@@ -6,7 -6,7 +6,11 @@@ from datetime import date, timedelt
+  from errors import CodeUsed, NotAvailable, NotFound, NotLent
+  from models import Book, Loan, Member, Status
+  
+++<<<<<<< HEAD
+ +LOAN_DAYS = 10
+++=======
++ LOAN_DAYS = 28
+++>>>>>>> four-weeks
+  
+  
+  @dataclass
+# In the editor, the marked lines are replaced by LOAN_DAYS = 28.
+$ git add library.py
+$ git commit -m "Merge the four weeks"
+[main 7fbebfc] Merge the four weeks
+$ git log --oneline --graph
+*   7fbebfc Merge the four weeks
+|\  
+| * 72117ad Lend books for four weeks
+* | 4abfb34 Lend books for ten days
+|/  
+* 19e262f Lend books for two weeks
+* 3eb5cd2 Add saving, the menu and three books
+* 6448739 Add the library and its rules
+* eff5724 Add books, members, loans and errors

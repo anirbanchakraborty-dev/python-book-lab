@@ -1,0 +1,28 @@
+$ git log --oneline
+19e262f Lend books for two weeks
+3eb5cd2 Add saving, the menu and three books
+6448739 Add the library and its rules
+eff5724 Add books, members, loans and errors
+$ git switch --detach HEAD~2
+HEAD is now at 6448739 Add the library and its rules
+$ git ls-files
+errors.py
+library.py
+models.py
+$ git switch main
+Previous HEAD position was 6448739 Add the library and its rules
+Switched to branch 'main'
+$ git ls-files
+books.csv
+errors.py
+library.py
+main.py
+models.py
+storage.py
+$ git show HEAD~2:books.csv
+fatal: path 'books.csv' exists on disk, but not in 'HEAD~2'
+$ git show HEAD~1:books.csv
+code,title,author
+B1,The Harbor,Mei Lin
+B2,Winter Bread,Leo Costa
+B3,Island Maps,Mei Lin

@@ -1,0 +1,8 @@
+@use sessions/two-weeks.txt
+# In library.py, LOAN_DAYS is mistyped, and the file is saved.
+@change library.py
+LOAN_DAYS = 14
+LOAN_DAYS = 1o4
+$ git diff
+$ git restore library.py
+$ git status

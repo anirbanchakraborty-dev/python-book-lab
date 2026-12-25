@@ -1,0 +1,238 @@
+[[run]]
+name = "average"
+file = "average.py"
+
+[[run]]
+name = "average-stopped"
+file = "average_stopped.py"
+match = "latest"
+talk = [
+  ["(Pdb) ", "l"],
+  ["(Pdb) ", "p readings"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "p total"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "p total"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "p reading, total"],
+  ["(Pdb) ", "c"],
+]
+
+[[run]]
+name = "average-stopped-3-12"
+file = "average_stopped.py"
+match = "manual"
+talk = [
+  ["(Pdb) ", "l"],
+  ["(Pdb) ", "p readings"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "p total"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "p total"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "n"],
+  ["(Pdb) ", "p reading, total"],
+  ["(Pdb) ", "c"],
+]
+
+[[run]]
+name = "average-breakpoint"
+command = ["-m", "pdb", "average.py"]
+talk = [
+  ["(Pdb) ", "b 5"],
+  ["(Pdb) ", "c"],
+  ["(Pdb) ", "p reading, total"],
+  ["(Pdb) ", "c"],
+  ["(Pdb) ", "p reading, total"],
+  ["(Pdb) ", "c"],
+  ["(Pdb) ", "p reading, total"],
+  ["(Pdb) ", "cl 1"],
+  ["(Pdb) ", "c"],
+  ["(Pdb) ", "q"],
+]
+
+[[run]]
+name = "average-repaired"
+file = "average_repaired.py"
+
+[[run]]
+name = "average-tested"
+command = ["-m", "pytest", "test_average.py"]
+match = "pattern"
+pattern = '(?s).*collected 2 items.*test_average\.py \.\..*2 passed in [\d.]+s =+'
+
+[[run]]
+name = "leave-the-debugger"
+file = "average_stopped.py"
+since = "3.14"
+exit = 1
+talk = [
+  ["(Pdb) ", "q"],
+  ["[y/n] ", "y"],
+]
+
+[[run]]
+name = "receipt"
+file = "receipt.py"
+match = "latest"
+exit = 1
+talk = [
+  ["(Pdb) ", "w"],
+  ["(Pdb) ", "p dish"],
+  ["(Pdb) ", "u"],
+  ["(Pdb) ", "p line"],
+  ["(Pdb) ", "u"],
+  ["(Pdb) ", "p total"],
+  ["(Pdb) ", "d"],
+  ["(Pdb) ", "d"],
+  ["(Pdb) ", "c"],
+]
+
+[[run]]
+name = "receipt-3-12"
+file = "receipt.py"
+match = "manual"
+exit = 1
+talk = [
+  ["(Pdb) ", "w"],
+  ["(Pdb) ", "p dish"],
+  ["(Pdb) ", "u"],
+  ["(Pdb) ", "p line"],
+  ["(Pdb) ", "u"],
+  ["(Pdb) ", "p total"],
+  ["(Pdb) ", "d"],
+  ["(Pdb) ", "d"],
+  ["(Pdb) ", "c"],
+]
+
+[[run]]
+name = "dry-days"
+file = "dry_days.py"
+
+[[run]]
+name = "dry-days-small"
+file = "dry_days_small.py"
+
+[[run]]
+name = "dry-days-test-first"
+command = ["-m", "pytest", "test_dry_days_first.py"]
+exit = 1
+match = "pattern"
+pattern = '(?s).*collected 1 item.*test_dry_days_first\.py F.*E       assert 0 == 1.*E        \+  where 0 = longest_dry_spell\(\[0\]\).*FAILED test_dry_days_first\.py::test_spell_that_reaches_the_last_day_counts - \.\.\..*1 failed in [\d.]+s =+'
+
+[[run]]
+name = "dry-days-repaired"
+file = "dry_days_repaired.py"
+
+[[run]]
+name = "dry-days-tested"
+command = ["-m", "pytest", "test_dry_days.py"]
+match = "pattern"
+pattern = '(?s).*collected 6 items.*test_dry_days\.py \.\.\.\.\.\..*6 passed in [\d.]+s =+'
+
+[[run]]
+name = "parking-fee"
+file = "parking_fee.py"
+
+[[run]]
+name = "parking-fee-two-changes"
+file = "parking_fee_two_changes.py"
+
+[[run]]
+name = "parking-fee-one-change"
+file = "parking_fee_one_change.py"
+
+[[run]]
+name = "parking-fee-repaired"
+file = "parking_fee_repaired.py"
+
+[[run]]
+name = "log-levels"
+file = "log_levels.py"
+
+[[run]]
+name = "log-levels-info"
+file = "log_levels_info.py"
+
+[[run]]
+name = "log-import"
+steps = ["log_import.py", "show_log.py"]
+
+[[run]]
+name = "log-times"
+file = "log_times.py"
+match = "pattern"
+pattern = '\d{4}-\d\d-\d\d \d\d:\d\d:\d\d,\d{3} INFO The shop is open\.'
+
+[[run]]
+name = "log-error"
+file = "log_error.py"
+match = "latest"
+
+[[run]]
+name = "highest"
+file = "highest.py"
+
+[[run]]
+name = "change-due"
+file = "change_due.py"
+
+[[run]]
+name = "short-words"
+file = "short_words.py"
+
+[[run]]
+name = "share-bill"
+file = "share_bill.py"
+
+[[run]]
+name = "visits-printed"
+file = "visits_printed.py"
+
+[[run]]
+name = "share-bill-debugged"
+command = ["-m", "pdb", "share_bill.py"]
+talk = [
+  ["(Pdb) ", "b share"],
+  ["(Pdb) ", "c"],
+  ["(Pdb) ", "a"],
+  ["(Pdb) ", "u"],
+  ["(Pdb) ", "p amount, total"],
+  ["(Pdb) ", "d"],
+  ["(Pdb) ", "s"],
+  ["(Pdb) ", "s"],
+  ["(Pdb) ", "a"],
+  ["(Pdb) ", "r"],
+  ["(Pdb) ", "q"],
+]
+
+[[run]]
+name = "highest-repaired"
+file = "solutions/highest.py"
+
+[[run]]
+name = "change-due-repaired"
+file = "solutions/change_due.py"
+
+[[run]]
+name = "short-words-repaired"
+file = "solutions/short_words.py"
+
+[[run]]
+name = "share-bill-repaired"
+file = "solutions/share_bill.py"
+
+[[run]]
+name = "four-repairs"
+command = ["-m", "pytest", "solutions/test_four_repairs.py"]
+match = "pattern"
+pattern = '(?s).*collected 4 items.*solutions[\\/]test_four_repairs\.py \.\.\.\..*4 passed in [\d.]+s =+'
+
+[[run]]
+name = "visits-logged"
+file = "solutions/visits_logged.py"

@@ -1,0 +1,3 @@
+nails 1
+hooks 3
+hinges 3

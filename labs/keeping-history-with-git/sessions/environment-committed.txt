@@ -1,0 +1,16 @@
+@use sessions/two-weeks.txt
+@day 2027-03-06
+$ python3 -m venv .venv
+$ git add .
+$ git commit --quiet -m "Add the menu's colors"
+$ git show --shortstat --oneline
+@write .gitignore
+.venv/
+.
+# A new file .gitignore holds the line .venv/
+$ git status
+$ git rm -r --cached --quiet .venv
+$ git add .gitignore
+$ git commit --quiet -m "Stop recording the virtual environment"
+$ git show --shortstat --oneline
+$ git status

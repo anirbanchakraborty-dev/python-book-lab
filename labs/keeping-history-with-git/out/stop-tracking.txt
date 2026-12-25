@@ -1,0 +1,21 @@
+$ python3 main.py 2027-03-12 lost B2
+Lost: Winter Bread
+$ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   catalog.json
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ git rm --cached catalog.json
+rm 'catalog.json'
+$ git commit -m "Stop recording the catalog file"
+[main 2f4435e] Stop recording the catalog file
+ 1 file changed, 26 deletions(-)
+ delete mode 100644 catalog.json
+$ python3 main.py 2027-03-12 return B2
+Returned: Winter Bread
+$ git status
+On branch main
+nothing to commit, working tree clean

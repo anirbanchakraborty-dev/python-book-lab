@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+collected 1 item
+
+test_not_refused.py F                                                    [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_price_below_zero_is_refused _______________________
+
+    def test_price_below_zero_is_refused():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+test_not_refused.py:7: Failed
+=========================== short test summary info ============================
+FAILED test_not_refused.py::test_price_below_zero_is_refused - Failed: DID NO...
+============================== 1 failed in 0.39s ===============================

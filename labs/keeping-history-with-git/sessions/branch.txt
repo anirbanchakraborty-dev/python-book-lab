@@ -1,0 +1,13 @@
+@use sessions/two-weeks.txt
+@day 2027-03-04
+$ git switch -c more-books
+# In the editor, a line is added to books.csv.
+@change books.csv
+B3,Island Maps,Mei Lin
+B3,Island Maps,Mei Lin\nB4,Night Train,Anna Berg
+$ git commit -am "Add Night Train"
+$ git switch main
+$ cat books.csv
+$ git merge more-books
+$ cat books.csv
+$ git branch -d more-books

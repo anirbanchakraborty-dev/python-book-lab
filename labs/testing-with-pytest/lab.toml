@@ -1,0 +1,183 @@
+[[run]]
+name = "plain-assert"
+file = "plain_assert.py"
+match = "latest"
+exit = 1
+
+[[run]]
+name = "first-test-fails"
+command = ["-m", "pytest", "test_price_started.py"]
+exit = 1
+match = "pattern"
+pattern = '(?s).*collected 1 item.*test_price_started\.py F.*E       assert 20 == 21\.6.*E        \+  where 20 = with_tax\(20, 8\).*FAILED test_price_started\.py::test_tax_is_added - assert 20 == 21\.6.*1 failed in [\d.]+s =+'
+
+[[run]]
+name = "price"
+command = ["-m", "pytest", "test_price.py"]
+match = "pattern"
+pattern = '(?s).*collected 3 items.*test_price\.py \.\.\..*3 passed in [\d.]+s =+'
+
+[[run]]
+name = "price-names"
+command = ["-m", "pytest", "-v", "--no-header", "test_price.py"]
+match = "pattern"
+pattern = '(?s).*test_price\.py::test_tax_is_added PASSED.*test_price\.py::test_no_tax_leaves_the_price PASSED.*test_price\.py::test_price_below_zero_is_refused PASSED.*3 passed in [\d.]+s =+'
+
+[[run]]
+name = "one-test"
+command = ["-m", "pytest", "-v", "--no-header", "test_price.py::test_tax_is_added"]
+match = "pattern"
+pattern = '(?s).*test_price\.py::test_tax_is_added PASSED.*1 passed in [\d.]+s =+'
+
+[[run]]
+name = "wrong-name"
+command = ["-m", "pytest", "test_wrong_name.py"]
+exit = 5
+match = "pattern"
+pattern = '(?s).*collected 0 items.*no tests ran in [\d.]+s =+'
+
+[[run]]
+name = "not-refused"
+command = ["-m", "pytest", "test_not_refused.py"]
+exit = 1
+match = "pattern"
+pattern = '(?s).*collected 1 item.*test_not_refused\.py F.*E       Failed: DID NOT RAISE ValueError.*FAILED test_not_refused\.py::test_price_below_zero_is_refused - Failed: DID NO\.\.\..*1 failed in [\d.]+s =+'
+
+[[run]]
+name = "sum-exact"
+command = ["-m", "pytest", "test_sum_exact.py"]
+exit = 1
+match = "pattern"
+pattern = '(?s).*collected 1 item.*test_sum_exact\.py F.*E       assert \(\(0\.1 \+ 0\.1\) \+ 0\.1\) == 0\.3.*FAILED test_sum_exact\.py::test_three_coins - assert \(\(0\.1 \+ 0\.1\) \+ 0\.1\) == 0\.3.*1 failed in [\d.]+s =+'
+
+[[run]]
+name = "sum-close"
+command = ["-m", "pytest", "test_sum_close.py"]
+match = "pattern"
+pattern = '(?s).*collected 1 item.*test_sum_close\.py \..*1 passed in [\d.]+s =+'
+
+[[run]]
+name = "fare"
+command = ["-m", "pytest", "-v", "--no-header", "test_fare.py"]
+match = "pattern"
+pattern = '(?s).*test_fare\.py::test_fare\[0-0\] PASSED.*test_fare\.py::test_fare\[5-0\] PASSED.*test_fare\.py::test_fare\[6-4\] PASSED.*test_fare\.py::test_fare\[17-4\] PASSED.*test_fare\.py::test_fare\[18-9\] PASSED.*test_fare\.py::test_fare\[64-9\] PASSED.*test_fare\.py::test_fare\[65-6\] PASSED.*7 passed in [\d.]+s =+'
+
+[[run]]
+name = "fare-wrong"
+command = ["-m", "pytest", "test_fare_wrong.py"]
+exit = 1
+match = "pattern"
+pattern = '(?s).*collected 7 items.*test_fare_wrong\.py \.\.\.\.F\.\..*E       assert 4 == 9.*E        \+  where 4 = fare\(18\).*FAILED test_fare_wrong\.py::test_fare\[18-9\] - assert 4 == 9.*1 failed, 6 passed in [\d.]+s =+'
+
+[[run]]
+name = "shopping"
+command = ["-m", "pytest", "test_shopping.py"]
+match = "pattern"
+pattern = '(?s).*collected 2 items.*test_shopping\.py \.\..*2 passed in [\d.]+s =+'
+
+[[run]]
+name = "umbrella-real"
+file = "umbrella.py"
+match = "pattern"
+pattern = '(Take an umbrella|Leave the umbrella at home)\.'
+
+[[run]]
+name = "umbrella"
+command = ["-m", "pytest", "test_umbrella.py"]
+match = "pattern"
+pattern = '(?s).*collected 3 items.*test_umbrella\.py \.\.\..*3 passed in [\d.]+s =+'
+
+[[run]]
+name = "with-unittest"
+command = ["-m", "unittest", "-v", "test_price_unittest.py"]
+match = "pattern"
+pattern = '(?s).*Ran 2 tests in [\d.]+s.*OK'
+
+[[run]]
+name = "unittest-in-pytest"
+command = ["-m", "pytest", "test_price_unittest.py"]
+match = "pattern"
+pattern = '(?s).*collected 2 items.*test_price_unittest\.py \.\..*2 passed in [\d.]+s =+'
+
+[[run]]
+name = "discount-repeats"
+command = ["-m", "pytest", "test_discount_repeats.py"]
+match = "pattern"
+pattern = '(?s).*collected 1 item.*test_discount_repeats\.py \..*1 passed in [\d.]+s =+'
+
+[[run]]
+name = "discount-known"
+command = ["-m", "pytest", "test_discount_known.py"]
+exit = 1
+match = "pattern"
+pattern = '(?s).*collected 1 item.*test_discount_known\.py F.*E       assert 55 == 60.*E        \+  where 55 = reduced\(80, 25\).*FAILED test_discount_known\.py::test_quarter_off_eighty_is_sixty - assert 55 =\.\.\..*1 failed in [\d.]+s =+'
+
+[[run]]
+name = "discount-repaired"
+command = ["-m", "pytest", "test_discount_repaired.py"]
+match = "pattern"
+pattern = '(?s).*collected 2 items.*test_discount_repaired\.py \.\..*2 passed in [\d.]+s =+'
+
+[[run]]
+name = "first-loan"
+command = ["-m", "pytest", "test_first_loan.py"]
+match = "pattern"
+pattern = '(?s).*collected 1 item.*test_first_loan\.py \..*1 passed in [\d.]+s =+'
+
+[[run]]
+name = "rows-repeats"
+command = ["-m", "pytest", "test_rows_repeats.py"]
+match = "pattern"
+pattern = '(?s).*collected 1 item.*test_rows_repeats\.py \..*1 passed in [\d.]+s =+'
+
+[[run]]
+name = "loans"
+command = ["-m", "pytest", "solutions/test_loans.py"]
+match = "pattern"
+pattern = '(?s).*collected 11 items.*solutions[\\/]test_loans\.py \.\.\.\.\.\.\.\.\.\.\..*11 passed in [\d.]+s =+'
+
+[[run]]
+name = "loans-planted"
+command = ["-m", "pytest", "-o", "pythonpath=planted", "solutions/test_loans.py"]
+exit = 1
+match = "pattern"
+pattern = '''(?s).*collected 11 items.*solutions[\\/]test_loans\.py \.\.\.\.\.\.\.\.F\.\..*E       AssertionError: assert \['The Harbor'\] == \[\].*E.*E         Left contains one more item: 'The Harbor'.*E         Use -v to get more diff.*FAILED solutions/test_loans\.py::test_book_is_overdue_only_after_its_last_day\[today1-titles1\].*1 failed, 10 passed in [\d.]+s =+'''
+
+[[run]]
+name = "storage"
+command = ["-m", "pytest", "solutions/test_storage.py"]
+match = "pattern"
+pattern = '(?s).*collected 6 items.*solutions[\\/]test_storage\.py \.\.\.\.\.\..*6 passed in [\d.]+s =+'
+
+[[run]]
+name = "leap-year"
+command = ["-m", "pytest", "solutions/test_leap_year.py"]
+match = "pattern"
+pattern = '(?s).*collected 4 items.*solutions[\\/]test_leap_year\.py \.\.\.\..*4 passed in [\d.]+s =+'
+
+[[run]]
+name = "ask-number"
+file = "solutions/ask_number.py"
+talk = [
+  ["How many guests? ", "six"],
+  ["How many guests? ", "6"],
+]
+
+[[run]]
+name = "ask-number-tested"
+command = ["-m", "pytest", "solutions/test_ask_number.py"]
+match = "pattern"
+pattern = '(?s).*collected 1 item.*solutions[\\/]test_ask_number\.py \..*1 passed in [\d.]+s =+'
+
+[[run]]
+name = "rows-known"
+command = ["-m", "pytest", "solutions/test_rows_known.py"]
+exit = 1
+match = "pattern"
+pattern = '(?s).*collected 1 item.*solutions[\\/]test_rows_known\.py F.*E       assert 1 == 2.*E        \+  where 1 = rows_needed\(9, 8\).*FAILED solutions/test_rows_known\.py::test_nine_people_need_two_rows - assert \.\.\..*1 failed in [\d.]+s =+'
+
+[[run]]
+name = "enough-rows"
+command = ["-m", "pytest", "solutions/test_enough_rows.py"]
+match = "pattern"
+pattern = '(?s).*collected 7 items.*solutions[\\/]test_enough_rows\.py \.\.\.\.\.\.\..*7 passed in [\d.]+s =+'

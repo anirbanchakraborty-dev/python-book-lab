@@ -1,0 +1,24 @@
+$ git log --oneline --graph --all
+* 20e690a Add Salt Roads
+| * d29d270 Explain the date in the menu
+|/  
+* 513ed0a Add Night Train
+* 19e262f Lend books for two weeks
+* 3eb5cd2 Add saving, the menu and three books
+* 6448739 Add the library and its rules
+* eff5724 Add books, members, loans and errors
+$ git merge longer-menu -m "Merge the longer menu"
+Merge made by the 'ort' strategy.
+ main.py | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+$ git log --oneline --graph
+*   e534eb1 Merge the longer menu
+|\  
+| * d29d270 Explain the date in the menu
+* | 20e690a Add Salt Roads
+|/  
+* 513ed0a Add Night Train
+* 19e262f Lend books for two weeks
+* 3eb5cd2 Add saving, the menu and three books
+* 6448739 Add the library and its rules
+* eff5724 Add books, members, loans and errors

@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+collected 11 items
+
+solutions/test_loans.py ........F..                                      [100%]
+
+=================================== FAILURES ===================================
+_________ test_book_is_overdue_only_after_its_last_day[today1-titles1] _________
+
+today = datetime.date(2027, 3, 22), titles = []
+
+    @pytest.mark.parametrize(
+        "today, titles",
+        [
+            (date(2027, 3, 21), []),
+            (date(2027, 3, 22), []),
+            (date(2027, 3, 23), ["The Harbor"]),
+        ],
+    )
+    def test_book_is_overdue_only_after_its_last_day(today, titles):
+        library = small_library()
+        library.lend("B1", "M1", LENT_ON)
+>       assert [book.title for book, _ in library.overdue(today)] == titles
+E       AssertionError: assert ['The Harbor'] == []
+E         
+E         Left contains one more item: 'The Harbor'
+E         Use -v to get more diff
+
+solutions/test_loans.py:75: AssertionError
+=========================== short test summary info ============================
+FAILED solutions/test_loans.py::test_book_is_overdue_only_after_its_last_day[today1-titles1]
+========================= 1 failed, 10 passed in 0.27s =========================

@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+collected 1 item
+
+test_price_started.py F                                                  [100%]
+
+=================================== FAILURES ===================================
+______________________________ test_tax_is_added _______________________________
+
+    def test_tax_is_added():
+>       assert with_tax(20, 8) == 21.60
+E       assert 20 == 21.6
+E        +  where 20 = with_tax(20, 8)
+
+test_price_started.py:5: AssertionError
+=========================== short test summary info ============================
+FAILED test_price_started.py::test_tax_is_added - assert 20 == 21.6
+============================== 1 failed in 0.50s ===============================

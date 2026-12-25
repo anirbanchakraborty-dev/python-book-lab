@@ -1,0 +1,4 @@
+{'tea': 2.5, 'bread': 3.2}
+WARNING line 2 left out: 'soup;six'
+WARNING line 3 left out: 'cake'
+INFO 2 of 4 lines read

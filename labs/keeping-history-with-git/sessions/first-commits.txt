@@ -1,0 +1,16 @@
+@copy catalog library
+$ cd library
+$ git init -b main
+$ git config user.name "Mei Lin"
+$ git config user.email mei@example.com
+$ git status
+$ git add models.py errors.py
+$ git status
+$ git commit -m "Add books, members, loans and errors"
+$ git add library.py
+$ git commit -m "Add the library and its rules"
+$ git add .
+$ git commit -m "Add saving, the menu and three books"
+$ git status
+$ git log
+$ git log --oneline

@@ -1,0 +1,42 @@
+> /Users/reader/programming/average_stopped.py(5)average()
+-> for reading in readings:
+(Pdb) l
+  1  	def average(readings: list[float]) -> float:
+  2  	    """Return the average of some readings."""
+  3  	    total = 0
+  4  	    breakpoint()
+  5  ->	    for reading in readings:
+  6  	        total = reading
+  7  	    return total / len(readings)
+  8  	
+  9  	
+ 10  	if __name__ == "__main__":
+ 11  	    print("Average:", average([12, 15, 11, 14]))
+(Pdb) p readings
+[12, 15, 11, 14]
+(Pdb) n
+> /Users/reader/programming/average_stopped.py(6)average()
+-> total = reading
+(Pdb) n
+> /Users/reader/programming/average_stopped.py(5)average()
+-> for reading in readings:
+(Pdb) p total
+12
+(Pdb) n
+> /Users/reader/programming/average_stopped.py(6)average()
+-> total = reading
+(Pdb) n
+> /Users/reader/programming/average_stopped.py(5)average()
+-> for reading in readings:
+(Pdb) p total
+15
+(Pdb) n
+> /Users/reader/programming/average_stopped.py(6)average()
+-> total = reading
+(Pdb) n
+> /Users/reader/programming/average_stopped.py(5)average()
+-> for reading in readings:
+(Pdb) p reading, total
+(11, 11)
+(Pdb) c
+Average: 3.5
