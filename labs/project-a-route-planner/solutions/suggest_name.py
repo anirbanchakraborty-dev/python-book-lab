@@ -22,7 +22,7 @@ def changes(first: str, second: str) -> int:
 
 
 def suggest(name: str, towns: list[str]) -> str | None:
-    """Return the nearest town name, or None if a third of it is wrong."""
+    """Return the nearest town name, or None if over a third is wrong."""
     nearest = min(towns, key=lambda town: changes(name.lower(), town.lower()))
     wrong = changes(name.lower(), nearest.lower())
     return nearest if wrong * 3 <= len(nearest) else None

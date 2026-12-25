@@ -10,10 +10,10 @@ Q . . . . . . .
 squares tried for the first way: 876
 ways: 92, squares tried in all: 15,720
 ways to put one queen in each row: 16,777,216
-ways on a board of 1 by 1: 1
-ways on a board of 2 by 2: 0
-ways on a board of 3 by 3: 0
-ways on a board of 4 by 4: 2
-ways on a board of 5 by 5: 10
-ways on a board of 6 by 6: 4
-ways on a board of 7 by 7: 40
+1 by 1: ways 1, squares tried 1
+2 by 2: ways 0, squares tried 6
+3 by 3: ways 0, squares tried 18
+4 by 4: ways 2, squares tried 60
+5 by 5: ways 10, squares tried 220
+6 by 6: ways 4, squares tried 894
+7 by 7: ways 40, squares tried 3,584

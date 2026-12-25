@@ -28,7 +28,7 @@ file = "ready_order.py"
 
 [[run]]
 name = "groups-of-friends"
-file = "solutions/groups_of_friends.py"
+command = ["-m", "solutions.groups_of_friends"]
 
 [[run]]
 name = "maze"
@@ -40,8 +40,8 @@ file = "solutions/task_order.py"
 
 [[run]]
 name = "within-two-stops"
-file = "solutions/within_two_stops.py"
+command = ["-m", "solutions.within_two_stops"]
 
 [[run]]
 name = "visited-repaired"
-file = "solutions/visited_repaired.py"
+command = ["-m", "solutions.visited_repaired"]

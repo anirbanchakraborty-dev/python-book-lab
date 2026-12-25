@@ -1,11 +1,6 @@
 """Finds the separate groups in a list of friendships."""
 
-import sys
-from pathlib import Path
-
-sys.path.append(str(Path(__file__).resolve().parent.parent))
-
-from stations import add_station, build  # noqa: E402
+from stations import add_station, build
 
 FRIENDS = [
     ("Anna", "Omar"),

@@ -47,4 +47,5 @@ if __name__ == "__main__":
     for size in range(1, 8):
         board = Queens(size)
         board.place()
-        print(f"ways on a board of {size} by {size}: {len(board.found)}")
+        ways = len(board.found)
+        print(f"{size} by {size}: ways {ways}, squares tried {board.tried:,}")

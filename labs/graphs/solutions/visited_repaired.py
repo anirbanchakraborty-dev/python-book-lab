@@ -1,12 +1,8 @@
 """Remembers the stations that have joined the queue, so the search ends."""
 
-import sys
 from collections import deque
-from pathlib import Path
 
-sys.path.append(str(Path(__file__).resolve().parent.parent))
-
-from stations import LINKS, build  # noqa: E402
+from stations import LINKS, build
 
 graph = build(LINKS)
 goal = "Island"

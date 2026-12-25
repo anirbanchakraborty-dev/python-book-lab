@@ -1,12 +1,8 @@
 """Lists the stations that are at most two stops away."""
 
-import sys
 from collections import deque
-from pathlib import Path
 
-sys.path.append(str(Path(__file__).resolve().parent.parent))
-
-from stations import LINKS, build  # noqa: E402
+from stations import LINKS, build
 
 
 def within(graph, start, most):
