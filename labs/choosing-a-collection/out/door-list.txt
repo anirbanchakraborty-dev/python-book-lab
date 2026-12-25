@@ -1,0 +1,6 @@
+Name, or Enter to stop: Lina
+Welcome.
+Name, or Enter to stop: omar
+Welcome.
+Name, or Enter to stop: 
+Still to come: ['petra']

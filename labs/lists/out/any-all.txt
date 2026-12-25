@@ -1,0 +1,4 @@
+[True, True, False, True, True]
+On at least one day: True
+On every day: False
+Days: 4

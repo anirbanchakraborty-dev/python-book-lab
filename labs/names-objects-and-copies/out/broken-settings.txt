@@ -1,0 +1,2 @@
+standard: {'volume': 5, 'alarms': ['7:00', '7:10']}
+mine:     {'volume': 9, 'alarms': ['7:00', '7:10']}

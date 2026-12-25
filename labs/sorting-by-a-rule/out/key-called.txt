@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/key_called.py", line 6, in <module>
+    print(sorted(["pear", "fig", "banana"], key=last_letter()))
+                                                ~~~~~~~~~~~^^
+TypeError: last_letter() missing 1 required positional argument: 'word'

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/list_as_key.py", line 2, in <module>
+    seats[[3, "B"]] = "Lina"
+    ~~~~~^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')

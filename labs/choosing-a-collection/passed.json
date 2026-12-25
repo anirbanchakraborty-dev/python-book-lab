@@ -1,0 +1,32 @@
+{
+  "files": {
+    "labs/choosing-a-collection/boxes_moved.py": "9b455aaa5043286ab75cfd261675d129f801cfad45d622be3529abce2ea08849",
+    "labs/choosing-a-collection/by_subject.py": "dcc001974ac6fe2978100fa29ad6005f23db639dba6010e80057f99976766cda",
+    "labs/choosing-a-collection/clubs.py": "9d3c2aba2e2e3c8c59f989b56b4383b62f620c21bbe2194e18e451aa7bf83084",
+    "labs/choosing-a-collection/four_kinds.py": "653b26fa2b9d34bffe7aff89dede86bf9008a12de72b60de42b579041ec1a40a",
+    "labs/choosing-a-collection/lab.toml": "e632c1ff044e056cb08b00a70633662f47f1bf75519b8f52cc6b2b5dc82ea35e",
+    "labs/choosing-a-collection/look_up.py": "1e4360fdfb8b856710106d2dcf5920a03326269c0f65b62b2b628ec0f49f6fb5",
+    "labs/choosing-a-collection/out/bakery-queue.txt": "1fa7c59ef18a465dd123809eb35d4c3bc9320d56d9553f82ac23a0a75e2cbe94",
+    "labs/choosing-a-collection/out/boxes-moved.txt": "b4926ec11f9fd60afb3453b360c61dc161cb3000f2ea8089bb743daecfc45704",
+    "labs/choosing-a-collection/out/by-subject.txt": "a7ce7305692992d2ab4fcf178c5f66f90ea0940e21ab886a3b3c06be72ae564f",
+    "labs/choosing-a-collection/out/clubs.txt": "e56f31eb1b3194da966915cbc12d688f4b3ab0446bcbe62b659b4a5f54b0a655",
+    "labs/choosing-a-collection/out/door-list-bad.txt": "92e1e2f182f7ee08bcb0b59cdc4a7c4fd88851540192d1438557e393c514a44e",
+    "labs/choosing-a-collection/out/door-list.txt": "cda05779f2d3ad1f4535c48d37e5bd251c528dd0793755b0edd4761e43e04c14",
+    "labs/choosing-a-collection/out/four-kinds.txt": "6862dc9c99d9fb6298f8e9820ebb5a5e7ea33dfe99a9eec0a7ee9b05c37176e1",
+    "labs/choosing-a-collection/out/look-up.txt": "51cc9fb6d08b150f10bd5dc57bdef70495706174470058946a623459c017c3bd",
+    "labs/choosing-a-collection/out/lost-property.txt": "17502157ce8dddf55ef536aed243d9f771cb4a834996e91c43e47441b0bd22af",
+    "labs/choosing-a-collection/out/planets.txt": "c5988a45a9fe98a1c49b03e0086e325bac2a8c79cbc5d9ad5968eae70bade2c5",
+    "labs/choosing-a-collection/out/records.txt": "db6865b71195c33e030be3d7ef5289876cf6a8c96c5db3c65fe8752c86508157",
+    "labs/choosing-a-collection/out/search-again.txt": "226ac51747771324229ef41159222b964012db83f3d3585b6249ac28b89c3670",
+    "labs/choosing-a-collection/out/theater.txt": "47d520675d5a201dc87d5ee44b8d26491294d53e9bf808fc7c7f6b115331cbc9",
+    "labs/choosing-a-collection/out/timetable.txt": "6e09c90f69e08f8cec15fc549c7f55e693b336c32b785c68f3ab9cf9debac7cd",
+    "labs/choosing-a-collection/records.py": "69fcd6f009dd8c58a0712cecd45d60913b2b291a23483ed93e230a8b7df27f26",
+    "labs/choosing-a-collection/search_again.py": "c42fcfda0d152792bf100c3e12bd797cfead006b0196c843e3d309b23476853d",
+    "labs/choosing-a-collection/solutions/bakery_queue.py": "029354a213ce2f1fe34d89058c99012cead7cc3b483a244266db34eeb2902ea6",
+    "labs/choosing-a-collection/solutions/door_list.py": "6ea6a83943c1a1478ce7f6cf806498415d9c2296ee893e9d33eff733eeecec00",
+    "labs/choosing-a-collection/solutions/lost_property.py": "3fc0fc296582b43625ad448d35fbae71129241c0eb3ce1a34cbd5472b49746e3",
+    "labs/choosing-a-collection/solutions/planets.py": "9eb91df5a2fdcb0f989b2ae5c7c30de74e5ae3f40fc6413c853c95156836f8cb",
+    "labs/choosing-a-collection/solutions/theater.py": "4617106594702843c139540f8eb48edc89c0fd94148346adfad6568729529ab7",
+    "labs/choosing-a-collection/timetable.py": "5c512ca62979b82ce78eb3dfacac1b5c428ae25b12dea8d6301b858b91e915c6"
+  }
+}

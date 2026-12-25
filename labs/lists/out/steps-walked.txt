@@ -1,0 +1,4 @@
+Total:   35300
+Fewest:  4300
+Most:    9700
+Average: 7060.0

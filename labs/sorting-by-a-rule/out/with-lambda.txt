@@ -1,0 +1,2 @@
+[('Raj', 689), ('Tom', 698), ('Ines', 731), ('Sana', 754)]
+['fig', 'pear', 'plum', 'banana']

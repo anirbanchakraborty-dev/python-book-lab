@@ -1,0 +1,4 @@
+['map']
+['map', 'torch']
+['tent', 'rope']
+['map', 'torch', 'whistle']

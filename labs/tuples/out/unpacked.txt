@@ -1,0 +1,4 @@
+lamp    35
+chair   60
+rug     48
+total  143

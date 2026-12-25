@@ -1,0 +1,6 @@
+either:       ['bus', 'ferry', 'taxi', 'tram']
+both:         ['bus']
+morning only: ['ferry', 'tram']
+night only:   ['taxi']
+just one:     ['ferry', 'taxi', 'tram']
+True False

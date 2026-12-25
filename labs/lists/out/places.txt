@@ -1,0 +1,8 @@
+['atlas', 'novel', 'diary', 'comic']
+4
+atlas
+comic
+comic
+['atlas', 'poems', 'diary', 'comic']
+True
+False

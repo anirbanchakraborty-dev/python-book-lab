@@ -1,0 +1,5 @@
+10
+closed
+frozendict({'Mon': 9, 'Sat': 10})
+frozendict({'Mon': 9, 'Sat': 8})
+summer

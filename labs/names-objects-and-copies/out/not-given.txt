@@ -1,0 +1,4 @@
+Monday is set to 6:30
+Tuesday is switched off
+Wednesday stays as it is
+NOT_GIVEN

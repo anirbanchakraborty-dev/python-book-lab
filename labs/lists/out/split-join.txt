@@ -1,0 +1,4 @@
+['bread', 'milk', 'eggs']
+bread and milk and eggs
+['the', 'ferry', 'leaves', 'at', 'nine']
+the ferry leaves at nine

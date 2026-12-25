@@ -1,0 +1,7 @@
+5 values
+  insert at the front moves 5
+  insert at the end moves 0
+1000 values
+  insert at the front moves 1000
+  insert at the end moves 0
+[10, 15, 20, 30, 40]

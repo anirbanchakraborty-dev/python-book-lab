@@ -1,0 +1,6 @@
+True
+art      Clay
+cooking  Bread
+cooking  Soups
+history  Egypt
+history  Rome

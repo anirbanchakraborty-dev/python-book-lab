@@ -1,0 +1,1 @@
+[('Mon', 'bins'), ('Mon', 'post'), ('Thu', 'plants'), ('Sat', 'shop')]

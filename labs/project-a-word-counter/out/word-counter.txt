@@ -1,0 +1,11 @@
+123 words, 41 different ones counted
+boy       5
+bread     4
+mara      4
+market    4
+box       3
+ferry     3
+calm      2
+coins     2
+gave      2
+gone      2

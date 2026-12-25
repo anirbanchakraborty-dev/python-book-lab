@@ -1,0 +1,5 @@
+key of pear is 4
+key of fig is 3
+key of banana is 6
+key of plum is 4
+['fig', 'pear', 'plum', 'banana']

@@ -1,0 +1,6 @@
+('lamp', 35)
+lamp
+35
+2
+('lamp',) <class 'tuple'>
+lamp <class 'str'>

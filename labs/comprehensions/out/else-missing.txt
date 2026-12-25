@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/else_missing.py", line 3
+    words = ["late" if minutes > 5 for minutes in delays]
+             ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression

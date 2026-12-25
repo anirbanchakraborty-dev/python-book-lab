@@ -1,0 +1,6 @@
+0
+Traceback (most recent call last):
+  File "/Users/reader/programming/empty_list.py", line 3, in <module>
+    print(max(readings))
+          ~~~^^^^^^^^^^
+ValueError: max() iterable argument is empty

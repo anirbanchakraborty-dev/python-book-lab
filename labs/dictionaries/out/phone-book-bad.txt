@@ -1,0 +1,7 @@
+Name, or Enter to stop: Dentits
+That name is new.
+Number, or Enter to skip: 
+Name, or Enter to stop: Dentist
+555 0127
+Name, or Enter to stop: 
+Names in the book: 2

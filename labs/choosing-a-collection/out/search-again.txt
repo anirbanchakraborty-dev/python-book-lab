@@ -1,0 +1,2 @@
+200 orders cost 201000
+Steps: 100500

@@ -1,0 +1,9 @@
+0 Quay
+1 Mill Lane
+2 Castle
+3 Airport
+
+Stop 1: Quay
+Stop 2: Mill Lane
+Stop 3: Castle
+Stop 4: Airport

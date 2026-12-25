@@ -1,0 +1,6 @@
+True
+Traceback (most recent call last):
+  File "/Users/reader/programming/frozen_add.py", line 3, in <module>
+    holidays.add("1 May")
+    ^^^^^^^^^^^^
+AttributeError: 'frozenset' object has no attribute 'add'. Did you mean to use a 'set' object?

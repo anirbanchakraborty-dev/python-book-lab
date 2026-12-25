@@ -1,0 +1,4 @@
+{'chess': ['Ana', 'Chidi'], 'choir': ['Ben', 'Ana'], 'judo': ['Dora']}
+chess: Ana, Chidi
+choir: Ben, Ana
+judo: Dora

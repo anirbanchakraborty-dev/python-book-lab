@@ -1,0 +1,4 @@
+list:       ['yes', 'no', 'yes', 'maybe']
+tuple:      ('yes', 'no', 'yes', 'maybe')
+set:        ['maybe', 'no', 'yes']
+dictionary: {'yes': 2, 'no': 1, 'maybe': 1}

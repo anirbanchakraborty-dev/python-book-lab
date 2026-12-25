@@ -1,0 +1,5 @@
+hall: north, east, up
+kitchen: west, south
+cellar: north
+garden: south, north
+attic: down

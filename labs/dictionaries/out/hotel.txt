@@ -1,0 +1,5 @@
+{'beds': 4, 'price': 130}
+4
+Room 12: beds 2, price 80
+Room 14: beds 1, price 60
+Room 20: beds 4, price 130

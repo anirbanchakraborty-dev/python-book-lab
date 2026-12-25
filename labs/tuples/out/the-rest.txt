@@ -1,0 +1,4 @@
+Sana
+['Tom', 'Ines', 'Raj', 'Kofi']
+Tom ['Ines', 'Raj', 'Kofi']
+Kofi ['Sana', 'Tom', 'Ines', 'Raj']

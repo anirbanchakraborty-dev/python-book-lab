@@ -1,0 +1,19 @@
+{
+  "files": {
+    "labs/project-a-word-counter/all_counted.py": "4c80adfce01182fce5355965494e9c54f79ee9bf9ff6aff9aa4baccc42fd7aa2",
+    "labs/project-a-word-counter/clean_words.py": "5dace440013ae546f91ddeead7d0cacbe568d669993ef906629a14eaf08d8e48",
+    "labs/project-a-word-counter/lab.toml": "eee1ec188913cb8b65fa80d075561cb7446d2c98aca845a6c71fee97dca584f9",
+    "labs/project-a-word-counter/out/all-counted.txt": "6c5c7a13495a7beeb43b86e3209a5bd6ad781001654879a48ccfaedf0e3df490",
+    "labs/project-a-word-counter/out/clean-words.txt": "b8c2f69e65e5c8b4af6588f28594f70b05bcea6345ccc6c97e4674d2ce4d3c5d",
+    "labs/project-a-word-counter/out/longest-words.txt": "ff0d5792a5393247558b1b05bf38f1c8e98ece8609dc42de19e64090609c2c01",
+    "labs/project-a-word-counter/out/raw-words.txt": "baa9c716866894bbe36dc008d792653357a4913ef33d18523536664aae932fc3",
+    "labs/project-a-word-counter/out/star-bars.txt": "dbf8513a1f3db20ee7dec63b01ada2d7beb9729dfcd51ee9d46bff877268634f",
+    "labs/project-a-word-counter/out/word-counter.txt": "8a034dca950e0fd4d5b5a25bf4675d4bc03fbfcf848879a48d53224f29e4dd7a",
+    "labs/project-a-word-counter/out/word-pairs.txt": "c768aa4c58fac77adb3cbee7cbf639b1dc70cc8b52357110c97c32b646a00484",
+    "labs/project-a-word-counter/raw_words.py": "ca5bae6c0dfd040ff3488613c45c198040a31b20165f9541ff926c0565484dda",
+    "labs/project-a-word-counter/solutions/longest_words.py": "b7f46ca9a3ab51d1b7ec4492f6d18e0b967d3c29b6ecdd1400d67bbd5184951e",
+    "labs/project-a-word-counter/solutions/star_bars.py": "a3eb513dc8251582aab6bd33641e134d1306c7a760eda3e796638e1eee8c2384",
+    "labs/project-a-word-counter/solutions/word_pairs.py": "3f80fa118d950ff8c09d35ddebfb7cf54880abdcef33406d12492aa6c7b1a9e7",
+    "labs/project-a-word-counter/word_counter.py": "57d1a1488283590d603530bcb54d47656dd8f9e863342ba9f6ce1fd17301b2fd"
+  }
+}

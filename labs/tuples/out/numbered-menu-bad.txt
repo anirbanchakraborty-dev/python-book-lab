@@ -1,0 +1,9 @@
+1  Soup        6
+2  Curry      11
+3  Pancakes    8
+Your choice: tea
+Please type a number from 1 to 3.
+Your choice: 0
+Please type a number from 1 to 3.
+Your choice: 2
+Curry, that is 11 dollars.

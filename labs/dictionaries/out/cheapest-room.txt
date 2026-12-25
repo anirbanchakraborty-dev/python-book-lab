@@ -1,0 +1,2 @@
+Two beds: room 16
+Three beds: room 20

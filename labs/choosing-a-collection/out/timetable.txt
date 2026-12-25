@@ -1,0 +1,9 @@
+What is on Wed at 11?
+  list:       ('Math', 9)
+  dictionary: ('Math', 1)
+Is Thu at 11 free?
+  list:       ('free', 11)
+  dictionary: ('free', 1)
+When is Art?
+  list:       ([('Mon', 10), ('Thu', 9)], 11)
+  dictionary: ([('Mon', 10), ('Thu', 9)], 11)

@@ -1,0 +1,5 @@
+[('Quay', 0), ('Mill Lane', 4), ('Castle', 9), ('Airport', 21)]
+Quay        0 min
+Mill Lane   4 min
+Castle      9 min
+Airport    21 min

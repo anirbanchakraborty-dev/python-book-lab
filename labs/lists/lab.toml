@@ -1,0 +1,105 @@
+[[run]]
+name = "rainfall"
+file = "rainfall.py"
+
+[[run]]
+name = "rainfall-shown"
+file = "rainfall_shown.py"
+
+[[run]]
+name = "places"
+file = "places.py"
+
+[[run]]
+name = "one-by-one"
+file = "one_by_one.py"
+
+[[run]]
+name = "part-of-list"
+file = "part_of_list.py"
+
+[[run]]
+name = "playlist"
+file = "playlist.py"
+
+[[run]]
+name = "grow"
+file = "grow.py"
+
+[[run]]
+name = "steps-walked"
+file = "steps_walked.py"
+
+[[run]]
+name = "any-all"
+file = "any_all.py"
+
+[[run]]
+name = "in-order"
+file = "in_order.py"
+
+[[run]]
+name = "sort-gives-none"
+file = "sort_gives_none.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "sort-repaired"
+file = "sort_repaired.py"
+
+[[run]]
+name = "past-the-last"
+file = "past_the_last.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "not-in-list"
+file = "not_in_list.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "empty-list"
+file = "empty_list.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "board"
+file = "board.py"
+
+[[run]]
+name = "split-join"
+file = "split_join.py"
+
+[[run]]
+name = "shopping"
+file = "solutions/shopping.py"
+talk = [["> ", "add milk"], ["> ", "add rice"], ["> ", "add tea"], ["> ", "remove rice"], ["> ", "show"], ["> ", "done"]]
+
+[[run]]
+name = "shopping-bad"
+file = "solutions/shopping.py"
+talk = [["> ", "add milk"], ["> ", "remove bread"], ["> ", "milk"], ["> ", ""], ["> ", "done"]]
+
+[[run]]
+name = "running-average"
+file = "solutions/running_average.py"
+
+[[run]]
+name = "seating-plan"
+file = "solutions/seating_plan.py"
+
+[[run]]
+name = "warmer"
+file = "solutions/warmer.py"
+
+[[run]]
+name = "word-order"
+file = "solutions/word_order.py"
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"

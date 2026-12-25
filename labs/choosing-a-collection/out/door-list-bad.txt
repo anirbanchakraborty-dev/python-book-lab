@@ -1,0 +1,8 @@
+Name, or Enter to stop: Zed
+Not on the list.
+Name, or Enter to stop: Lina
+Welcome.
+Name, or Enter to stop: lina
+Already inside.
+Name, or Enter to stop: 
+Still to come: ['omar', 'petra']

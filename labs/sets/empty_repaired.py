@@ -1,0 +1,5 @@
+seen = set()
+print(type(seen))
+seen.add("Spain")
+print(seen)
+print(set())

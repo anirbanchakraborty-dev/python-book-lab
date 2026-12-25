@@ -1,0 +1,2 @@
+{'otter': 5, 'owl': 3, 'bear': 4, 'badger': 6, 'ox': 2}
+['b', 'o']

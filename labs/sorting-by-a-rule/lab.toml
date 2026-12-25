@@ -1,0 +1,73 @@
+[[run]]
+name = "runners"
+file = "runners.py"
+
+[[run]]
+name = "without-key"
+file = "without_key.py"
+
+[[run]]
+name = "key-shown"
+file = "key_shown.py"
+
+[[run]]
+name = "with-lambda"
+file = "with_lambda.py"
+
+[[run]]
+name = "other-way"
+file = "other_way.py"
+
+[[run]]
+name = "highest"
+file = "highest.py"
+
+[[run]]
+name = "two-rules"
+file = "two_rules.py"
+
+[[run]]
+name = "equal-items"
+file = "equal_items.py"
+
+[[run]]
+name = "sort-twice"
+file = "sort_twice.py"
+
+[[run]]
+name = "most-votes"
+file = "most_votes.py"
+
+[[run]]
+name = "text-key"
+file = "text_key.py"
+
+[[run]]
+name = "text-key-repaired"
+file = "text_key_repaired.py"
+
+[[run]]
+name = "key-called"
+file = "key_called.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "league"
+file = "solutions/league.py"
+
+[[run]]
+name = "three-cheapest"
+file = "solutions/three_cheapest.py"
+
+[[run]]
+name = "no-capitals"
+file = "solutions/no_capitals.py"
+
+[[run]]
+name = "weekdays"
+file = "solutions/weekdays.py"
+
+[[run]]
+name = "photo-numbers"
+file = "solutions/photo_numbers.py"

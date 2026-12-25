@@ -1,0 +1,2 @@
+Best three: [30, 25, 18]
+First day: 12

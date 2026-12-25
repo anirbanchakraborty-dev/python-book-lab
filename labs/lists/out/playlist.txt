@@ -1,0 +1,7 @@
+['Rain', 'Lanterns', 'Home']
+append: ['Rain', 'Lanterns', 'Home', 'Ferry']
+insert: ['Rain', 'Dawn', 'Lanterns', 'Home', 'Ferry']
+pop:    ['Rain', 'Dawn', 'Lanterns', 'Home'] and gives Ferry
+pop(0): ['Dawn', 'Lanterns', 'Home'] and gives Rain
+remove: ['Dawn', 'Home']
+del:    ['Home']

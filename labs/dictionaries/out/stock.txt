@@ -1,0 +1,6 @@
+{'soap': 40, 'towel': 15}
+add:    {'soap': 40, 'towel': 15, 'brush': 22}
+change: {'soap': 38, 'towel': 15, 'brush': 22}
+sell:   {'soap': 38, 'towel': 14, 'brush': 22}
+del:    {'soap': 38, 'towel': 14}
+2 True False

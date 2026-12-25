@@ -1,0 +1,3 @@
+spoon 3
+mug 8
+tray 15

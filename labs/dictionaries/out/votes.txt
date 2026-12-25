@@ -1,0 +1,6 @@
+pizza  {'pizza': 1}
+salad  {'pizza': 1, 'salad': 1}
+pizza  {'pizza': 2, 'salad': 1}
+soup   {'pizza': 2, 'salad': 1, 'soup': 1}
+salad  {'pizza': 2, 'salad': 2, 'soup': 1}
+pizza  {'pizza': 3, 'salad': 2, 'soup': 1}

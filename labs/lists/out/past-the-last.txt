@@ -1,0 +1,9 @@
+0 31
+1 12
+2 29
+3 10
+Traceback (most recent call last):
+  File "/Users/reader/programming/past_the_last.py", line 3, in <module>
+    print(position, tides[position])
+                    ~~~~~^^^^^^^^^^
+IndexError: list index out of range

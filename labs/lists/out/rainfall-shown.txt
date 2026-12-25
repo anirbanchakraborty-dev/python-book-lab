@@ -1,0 +1,7 @@
+start: wettest 0
+position 1 rain 0 wettest 0
+position 2 rain 11 wettest 2
+position 3 rain 7 wettest 2
+position 4 rain 23 wettest 4
+position 5 rain 2 wettest 4
+position 6 rain 0 wettest 4

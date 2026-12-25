@@ -1,0 +1,9 @@
+Name, or Enter to stop: Mum
+555 0101
+Name, or Enter to stop: Nadia
+That name is new.
+Number, or Enter to skip: 555 0144
+Name, or Enter to stop: nadia
+555 0144
+Name, or Enter to stop: 
+Names in the book: 3

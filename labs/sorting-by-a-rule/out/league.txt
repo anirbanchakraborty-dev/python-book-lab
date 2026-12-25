@@ -1,0 +1,4 @@
+Golds   60
+Blues   56
+Greens  41
+Reds    41

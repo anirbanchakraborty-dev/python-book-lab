@@ -1,0 +1,93 @@
+[[run]]
+name = "low-high"
+file = "low_high.py"
+
+[[run]]
+name = "price-tag"
+file = "price_tag.py"
+
+[[run]]
+name = "cannot-change"
+file = "cannot_change.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "new-tag"
+file = "new_tag.py"
+
+[[run]]
+name = "unpacked"
+file = "unpacked.py"
+
+[[run]]
+name = "change-seats"
+file = "change_seats.py"
+
+[[run]]
+name = "the-rest"
+file = "the_rest.py"
+
+[[run]]
+name = "egg-boxes"
+file = "egg_boxes.py"
+
+[[run]]
+name = "stations"
+file = "stations.py"
+
+[[run]]
+name = "side-by-side"
+file = "side_by_side.py"
+
+[[run]]
+name = "uneven"
+file = "uneven.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "too-many"
+file = "too_many.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "too-few"
+file = "too_few.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "count-repaired"
+file = "count_repaired.py"
+
+[[run]]
+name = "blocks"
+file = "solutions/blocks.py"
+
+[[run]]
+name = "numbered-menu"
+file = "solutions/numbered_menu.py"
+talk = [["Your choice: ", "3"]]
+
+[[run]]
+name = "numbered-menu-bad"
+file = "solutions/numbered_menu.py"
+talk = [["Your choice: ", "tea"], ["Your choice: ", "0"], ["Your choice: ", "2"]]
+
+[[run]]
+name = "two-tests"
+file = "solutions/two_tests.py"
+
+[[run]]
+name = "packing"
+file = "solutions/packing.py"
+
+[[run]]
+name = "turn-names"
+file = "solutions/turn_names.py"
+
+[[run]]
+name = "longest-name"
+file = "solutions/longest_name.py"

@@ -1,0 +1,4 @@
+['red', 'gold', 'green', 'blue']
+red
+blue 3
+[]

@@ -1,0 +1,12 @@
+Quay 0
+Mill Lane 4
+Castle 9
+
+Quay 0
+Mill Lane 4
+Castle 9
+Traceback (most recent call last):
+  File "/Users/reader/programming/uneven.py", line 8, in <module>
+    for station, minute in zip(stations, minutes, strict=True):
+                           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zip() argument 2 is shorter than argument 1

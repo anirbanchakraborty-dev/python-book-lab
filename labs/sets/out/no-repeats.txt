@@ -1,0 +1,4 @@
+6 visitors
+3 countries
+['Brazil', 'Japan', 'Spain']
+True

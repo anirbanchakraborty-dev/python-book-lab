@@ -1,0 +1,2 @@
+{'Nairobi': 'Kenya', 'Lima': 'Peru', 'Tokyo': 'Japan'}
+Peru

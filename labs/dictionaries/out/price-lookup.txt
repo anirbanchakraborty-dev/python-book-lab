@@ -1,0 +1,2 @@
+Product: soap
+soap costs 3 dollars.

@@ -1,0 +1,2 @@
+(9, 19)
+From 9 to 19 degrees, a range of 10.

@@ -1,0 +1,3 @@
+pool    31
+cinema  22
+park    14

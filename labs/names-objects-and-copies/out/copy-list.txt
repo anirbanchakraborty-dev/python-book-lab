@@ -1,0 +1,3 @@
+Monday:  ['swim', 'piano']
+Tuesday: ['swim', 'piano', 'chess']
+False False

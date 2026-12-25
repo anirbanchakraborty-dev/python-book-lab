@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/too_few.py", line 2, in <module>
+    name, price, color = tag
+    ^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 2)

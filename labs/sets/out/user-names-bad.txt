@@ -1,0 +1,8 @@
+User name, or Enter to stop: admin
+admin is taken.
+User name, or Enter to stop: Maya
+Welcome, maya.
+User name, or Enter to stop:  maya 
+maya is taken.
+User name, or Enter to stop: 
+Names in use: admin, help, maya

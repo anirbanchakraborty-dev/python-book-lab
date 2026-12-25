@@ -1,0 +1,57 @@
+[[run]]
+name = "timetable"
+file = "timetable.py"
+
+[[run]]
+name = "by-subject"
+file = "by_subject.py"
+
+[[run]]
+name = "four-kinds"
+file = "four_kinds.py"
+
+[[run]]
+name = "boxes-moved"
+file = "boxes_moved.py"
+
+[[run]]
+name = "search-again"
+file = "search_again.py"
+
+[[run]]
+name = "look-up"
+file = "look_up.py"
+
+[[run]]
+name = "clubs"
+file = "clubs.py"
+
+[[run]]
+name = "records"
+file = "records.py"
+
+[[run]]
+name = "bakery-queue"
+file = "solutions/bakery_queue.py"
+
+[[run]]
+name = "door-list"
+file = "solutions/door_list.py"
+talk = [["Name, or Enter to stop: ", "Lina"], ["Name, or Enter to stop: ", "omar"], ["Name, or Enter to stop: ", ""]]
+
+[[run]]
+name = "door-list-bad"
+file = "solutions/door_list.py"
+talk = [["Name, or Enter to stop: ", "Zed"], ["Name, or Enter to stop: ", "Lina"], ["Name, or Enter to stop: ", "lina"], ["Name, or Enter to stop: ", ""]]
+
+[[run]]
+name = "theater"
+file = "solutions/theater.py"
+
+[[run]]
+name = "planets"
+file = "solutions/planets.py"
+
+[[run]]
+name = "lost-property"
+file = "solutions/lost_property.py"

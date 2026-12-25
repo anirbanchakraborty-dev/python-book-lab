@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/not_there.py", line 2, in <module>
+    present.remove("Zoe")
+    ~~~~~~~~~~~~~~^^^^^^^
+KeyError: 'Zoe'

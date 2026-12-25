@@ -1,0 +1,3 @@
+after add_rest: ['swim', 'rest']
+inside: ['sleep']
+after start_again: ['swim', 'rest']

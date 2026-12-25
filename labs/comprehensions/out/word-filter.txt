@@ -1,0 +1,3 @@
+Long: ['river', 'level', 'stream', 'radar']
+With an e: ['river', 'level', 'stream', 'sea']
+Same both ways: ['noon', 'level', 'radar']

@@ -1,0 +1,100 @@
+[[run]]
+name = "one-list"
+file = "one_list.py"
+
+[[run]]
+name = "numbers-apart"
+file = "numbers_apart.py"
+
+[[run]]
+name = "change-or-rename"
+file = "change_or_rename.py"
+
+[[run]]
+name = "same-or-equal"
+file = "same_or_equal.py"
+
+[[run]]
+name = "copy-list"
+file = "copy_list.py"
+
+[[run]]
+name = "copy-of-rows"
+file = "copy_of_rows.py"
+
+[[run]]
+name = "deep-copy"
+file = "deep_copy.py"
+
+[[run]]
+name = "in-a-function"
+file = "in_a_function.py"
+
+[[run]]
+name = "new-list-back"
+file = "new_list_back.py"
+
+[[run]]
+name = "kept-between-calls"
+file = "kept_between_calls.py"
+
+[[run]]
+name = "new-each-call"
+file = "new_each_call.py"
+
+[[run]]
+name = "frozen-opening"
+file = "frozen_opening.py"
+since = "3.15"
+
+[[run]]
+name = "frozen-change"
+file = "frozen_change.py"
+since = "3.15"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "not-given"
+file = "not_given.py"
+since = "3.15"
+
+[[run]]
+name = "drawn"
+file = "solutions/drawn.py"
+
+[[run]]
+name = "drawn-call"
+file = "solutions/drawn_call.py"
+
+[[run]]
+name = "broken-garden"
+file = "solutions/broken_garden.py"
+
+[[run]]
+name = "repaired-garden"
+file = "solutions/repaired_garden.py"
+
+[[run]]
+name = "broken-best"
+file = "solutions/broken_best.py"
+
+[[run]]
+name = "repaired-best"
+file = "solutions/repaired_best.py"
+
+[[run]]
+name = "broken-settings"
+file = "solutions/broken_settings.py"
+
+[[run]]
+name = "repaired-settings"
+file = "solutions/repaired_settings.py"
+
+[[run]]
+name = "broken-score"
+file = "solutions/broken_score.py"
+
+[[run]]
+name = "repaired-score"
+file = "solutions/repaired_score.py"

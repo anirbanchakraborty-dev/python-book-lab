@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/not_in_list.py", line 2, in <module>
+    songs.remove("Ferry")
+    ~~~~~~~~~~~~^^^^^^^^^
+ValueError: list.remove(x): x not in list

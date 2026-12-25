@@ -1,0 +1,11 @@
+Everest
+Denali
+Elbrus
+
+Everest   8849 m
+Denali    6190 m
+Elbrus    5642 m
+
+['Everest', 'Denali', 'Elbrus']
+[8849, 6190, 5642]
+8849

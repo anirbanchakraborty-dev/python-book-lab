@@ -1,0 +1,11 @@
+You are in the hall. Ways lead north and east.
+Which way? up
+Please type north, south, east, west or quit.
+Which way? west
+There is no way there.
+Which way? north
+You are in the garden. A way leads south, and a gate north.
+Which way? north
+The gate is locked. It needs a key.
+Which way? quit
+You sit down and wait for morning.

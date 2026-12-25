@@ -1,0 +1,27 @@
+[[run]]
+name = "raw-words"
+file = "raw_words.py"
+
+[[run]]
+name = "clean-words"
+file = "clean_words.py"
+
+[[run]]
+name = "all-counted"
+file = "all_counted.py"
+
+[[run]]
+name = "word-counter"
+file = "word_counter.py"
+
+[[run]]
+name = "longest-words"
+file = "solutions/longest_words.py"
+
+[[run]]
+name = "word-pairs"
+file = "solutions/word_pairs.py"
+
+[[run]]
+name = "star-bars"
+file = "solutions/star_bars.py"

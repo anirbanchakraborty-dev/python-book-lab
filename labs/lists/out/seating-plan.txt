@@ -1,0 +1,5 @@
+Row 1: 10 people
+Row 2: 11 people
+Row 3: 11 people
+In the room: 32
+At the first tables: 13

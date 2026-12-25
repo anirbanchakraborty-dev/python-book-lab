@@ -1,0 +1,10 @@
+> add milk
+> add rice
+> add tea
+> remove rice
+> show
+milk, tea
+> done
+To buy: 2
+- milk
+- tea

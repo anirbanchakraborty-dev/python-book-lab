@@ -1,0 +1,10 @@
+> add milk
+> remove bread
+bread is not on the list.
+> milk
+Type add or remove and one word, or show, or done.
+> 
+Type add or remove and one word, or show, or done.
+> done
+To buy: 1
+- milk

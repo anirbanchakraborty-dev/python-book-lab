@@ -1,0 +1,6 @@
+User name, or Enter to stop: maya
+Welcome, maya.
+User name, or Enter to stop: jun
+Welcome, jun.
+User name, or Enter to stop: 
+Names in use: admin, help, jun, maya

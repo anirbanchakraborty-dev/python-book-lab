@@ -1,0 +1,75 @@
+[[run]]
+name = "trips"
+file = "trips.py"
+
+[[run]]
+name = "trips-loop"
+file = "trips_loop.py"
+
+[[run]]
+name = "no-repeats"
+file = "no_repeats.py"
+
+[[run]]
+name = "changing"
+file = "changing.py"
+
+[[run]]
+name = "not-there"
+file = "not_there.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "library-cards"
+file = "library_cards.py"
+
+[[run]]
+name = "operations"
+file = "operations.py"
+
+[[run]]
+name = "ferry-fares"
+file = "ferry_fares.py"
+
+[[run]]
+name = "frozen-add"
+file = "frozen_add.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "empty-braces"
+file = "empty_braces.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "empty-repaired"
+file = "empty_repaired.py"
+
+[[run]]
+name = "recipes"
+file = "solutions/recipes.py"
+
+[[run]]
+name = "missing-students"
+file = "solutions/missing_students.py"
+
+[[run]]
+name = "repeated-words"
+file = "solutions/repeated_words.py"
+
+[[run]]
+name = "every-letter"
+file = "solutions/every_letter.py"
+
+[[run]]
+name = "user-names"
+file = "solutions/user_names.py"
+talk = [["User name, or Enter to stop: ", "maya"], ["User name, or Enter to stop: ", "jun"], ["User name, or Enter to stop: ", ""]]
+
+[[run]]
+name = "user-names-bad"
+file = "solutions/user_names.py"
+talk = [["User name, or Enter to stop: ", "admin"], ["User name, or Enter to stop: ", "Maya"], ["User name, or Enter to stop: ", " maya "], ["User name, or Enter to stop: ", ""]]

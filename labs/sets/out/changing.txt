@@ -1,0 +1,4 @@
+add Chidi:   ['Ana', 'Ben', 'Chidi']
+add Ben:     ['Ana', 'Ben', 'Chidi']
+remove Ana:  ['Ben', 'Chidi']
+discard Zoe: ['Ben', 'Chidi']

@@ -1,0 +1,78 @@
+[[run]]
+name = "currency-loop"
+file = "currency_loop.py"
+
+[[run]]
+name = "currency"
+file = "currency.py"
+
+[[run]]
+name = "late-trains"
+file = "late_trains.py"
+
+[[run]]
+name = "choose-value"
+file = "choose_value.py"
+
+[[run]]
+name = "else-missing"
+file = "else_missing.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "sets-and-dictionaries"
+file = "sets_and_dictionaries.py"
+
+[[run]]
+name = "swap-pairs"
+file = "swap_pairs.py"
+
+[[run]]
+name = "new-board"
+file = "new_board.py"
+
+[[run]]
+name = "one-long-row"
+file = "one_long_row.py"
+
+[[run]]
+name = "star-rows"
+file = "star_rows.py"
+since = "3.15"
+
+[[run]]
+name = "star-rows-before"
+file = "star_rows_before.py"
+
+[[run]]
+name = "packed"
+file = "packed.py"
+
+[[run]]
+name = "unpacked"
+file = "unpacked.py"
+
+[[run]]
+name = "to-comprehensions"
+file = "solutions/to_comprehensions.py"
+
+[[run]]
+name = "to-loops"
+file = "solutions/to_loops.py"
+
+[[run]]
+name = "word-filter"
+file = "solutions/word_filter.py"
+
+[[run]]
+name = "sale"
+file = "solutions/sale.py"
+
+[[run]]
+name = "columns"
+file = "solutions/columns.py"
+
+[[run]]
+name = "readable"
+file = "solutions/readable.py"

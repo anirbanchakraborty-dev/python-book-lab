@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/too_many.py", line 2, in <module>
+    name, price = tag
+    ^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2, got 3)

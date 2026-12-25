@@ -1,0 +1,89 @@
+[[run]]
+name = "price-lookup"
+file = "price_lookup.py"
+talk = [["Product: ", "soap"]]
+
+[[run]]
+name = "price-lookup-bad"
+file = "price_lookup.py"
+talk = [["Product: ", "candle"]]
+
+[[run]]
+name = "stock"
+file = "stock.py"
+
+[[run]]
+name = "get-or-else"
+file = "get_or_else.py"
+
+[[run]]
+name = "all-pairs"
+file = "all_pairs.py"
+
+[[run]]
+name = "votes"
+file = "votes.py"
+
+[[run]]
+name = "hotel"
+file = "hotel.py"
+
+[[run]]
+name = "missing-key"
+file = "missing_key.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "list-as-key"
+file = "list_as_key.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "tuple-as-key"
+file = "tuple_as_key.py"
+
+[[run]]
+name = "ways"
+file = "ways.py"
+
+[[run]]
+name = "adventure"
+file = "adventure.py"
+talk = [["Which way? ", "east"], ["Which way? ", "south"], ["Which way? ", "north"], ["Which way? ", "west"], ["Which way? ", "north"], ["Which way? ", "north"]]
+
+[[run]]
+name = "adventure-bad"
+file = "adventure.py"
+talk = [["Which way? ", "up"], ["Which way? ", "west"], ["Which way? ", "north"], ["Which way? ", "north"], ["Which way? ", "quit"]]
+
+[[run]]
+name = "phone-book"
+file = "solutions/phone_book.py"
+talk = [["Name, or Enter to stop: ", "Mum"], ["Name, or Enter to stop: ", "Nadia"], ["Number, or Enter to skip: ", "555 0144"], ["Name, or Enter to stop: ", "nadia"], ["Name, or Enter to stop: ", ""]]
+
+[[run]]
+name = "phone-book-bad"
+file = "solutions/phone_book.py"
+talk = [["Name, or Enter to stop: ", "Dentits"], ["Number, or Enter to skip: ", ""], ["Name, or Enter to stop: ", "Dentist"], ["Name, or Enter to stop: ", ""]]
+
+[[run]]
+name = "letter-count"
+file = "solutions/letter_count.py"
+
+[[run]]
+name = "regions"
+file = "solutions/regions.py"
+
+[[run]]
+name = "attic"
+file = "solutions/attic.py"
+
+[[run]]
+name = "turned-round"
+file = "solutions/turned_round.py"
+
+[[run]]
+name = "cheapest-room"
+file = "solutions/cheapest_room.py"

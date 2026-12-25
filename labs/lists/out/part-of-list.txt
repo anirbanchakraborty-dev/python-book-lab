@@ -1,0 +1,6 @@
+['Market', 'Museum']
+['Harbor', 'Market']
+['Park', 'Station']
+['Park', 'Station']
+['Harbor', 'Museum', 'Station']
+['Harbor', 'Market', 'Museum', 'Park', 'Station']

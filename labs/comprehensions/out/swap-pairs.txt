@@ -1,0 +1,2 @@
+{14: 'Lina', 20: 'Omar', 12: 'Petra'}
+{'Lina': 14, 'Omar': 20}

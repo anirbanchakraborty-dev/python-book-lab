@@ -1,0 +1,6 @@
+Math [('Mon', 9), ('Tue', 10), ('Wed', 11)]
+Art [('Mon', 10), ('Thu', 9)]
+Music [('Mon', 11), ('Wed', 10)]
+History [('Tue', 9), ('Thu', 10)]
+Science [('Tue', 11), ('Wed', 9)]
+Art: [('Mon', 10), ('Thu', 9)]
