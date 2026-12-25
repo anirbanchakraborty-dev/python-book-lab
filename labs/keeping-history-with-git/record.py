@@ -144,5 +144,6 @@ class Recorder:
 if __name__ == "__main__":
     if not shutil.which("git"):
         raise SystemExit("record.py needs Git, and there is none on this computer.")
-    EMPTY.write_text("", encoding="utf-8")
+    # Windows ends a line with two characters. Git stores one, so a commit has the same name.
+    EMPTY.write_text("[core]\n\tautocrlf = input\n\tsafecrlf = false\n", encoding="utf-8")
     Recorder().play(LAB / sys.argv[1])

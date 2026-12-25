@@ -268,7 +268,9 @@ def program(words: list[str]) -> list[str]:
 
 def environment() -> dict[str, str]:
     """Return settings that make a program print the same on every computer."""
-    kept = {k: v for k, v in os.environ.items() if k not in ("FORCE_COLOR", "PYTHON_COLORS")}
+    # pytest prints longer summary lines when CI or BUILD_NUMBER is set.
+    left_out = ("FORCE_COLOR", "PYTHON_COLORS", "CI", "BUILD_NUMBER")
+    kept = {k: v for k, v in os.environ.items() if k not in left_out}
     return kept | {
         "PYTHONUNBUFFERED": "1",
         "NO_COLOR": "1",
