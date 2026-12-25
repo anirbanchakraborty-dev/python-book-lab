@@ -1,0 +1,2 @@
+Width in meters: 3
+Half of it is 1.5 meters.

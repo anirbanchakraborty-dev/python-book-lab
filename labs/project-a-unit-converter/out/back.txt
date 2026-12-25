@@ -1,0 +1,7 @@
+Distance in miles: 1
+Weight in pounds: 1
+Temperature in degrees Fahrenheit: 212
+
+Distance           1.0 miles       1.6 km
+Weight             1.0 pounds      0.5 kg
+Temperature      212.0 F         100.0 C

@@ -1,0 +1,67 @@
+[[run]]
+name = "hello"
+file = "hello.py"
+talk = [["Name: ", "Mira"]]
+
+[[run]]
+name = "recipe"
+file = "recipe.py"
+talk = [["Guests: ", "6"]]
+
+[[run]]
+name = "bad-answer"
+file = "recipe.py"
+talk = [["Guests: ", "six"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "bad-decimal"
+file = "recipe.py"
+talk = [["Guests: ", "6.5"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "text-answer"
+file = "text_answer.py"
+talk = [["Guests: ", "6"]]
+
+[[run]]
+name = "width"
+file = "width.py"
+talk = [["Width in meters: ", "2.5"]]
+
+[[run]]
+name = "width-whole"
+file = "width.py"
+talk = [["Width in meters: ", "3"]]
+
+[[run]]
+name = "separators"
+file = "separators.py"
+
+[[run]]
+name = "tip"
+file = "solutions/tip.py"
+talk = [["Bill: ", "48.50"], ["Tip in percent: ", "15"]]
+
+[[run]]
+name = "trip"
+file = "solutions/trip.py"
+talk = [["Distance in km: ", "420"], ["Liters per 100 km: ", "6.5"], ["Price of a liter: ", "1.80"]]
+
+[[run]]
+name = "letter"
+file = "solutions/letter.py"
+talk = [["Name: ", "Mira"], ["Item: ", "lamp"], ["Days late: ", "3"]]
+
+[[run]]
+name = "date"
+file = "solutions/date.py"
+talk = [["Day: ", "25"], ["Month: ", "12"], ["Year: ", "2026"]]
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"
+talk = [["Age: ", "35"]]

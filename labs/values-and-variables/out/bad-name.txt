@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/bad_name.py", line 1
+    2nd_reading = 4195
+    ^
+SyntaxError: invalid decimal literal

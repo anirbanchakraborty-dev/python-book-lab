@@ -1,0 +1,6 @@
+KM_IN_A_MILE = 1.609344
+KG_IN_A_POUND = 0.45359237
+
+print(1.609344 / KM_IN_A_MILE)
+print(0.45359237 / KG_IN_A_POUND)
+print(100 * 9 / 5 + 32)

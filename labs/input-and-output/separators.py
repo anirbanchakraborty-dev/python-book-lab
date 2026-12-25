@@ -1,0 +1,5 @@
+print("tea", "coffee", "cake")
+print("tea", "coffee", "cake", sep=", ")
+print("Loading", end="")
+print("...", end=" ")
+print("done")

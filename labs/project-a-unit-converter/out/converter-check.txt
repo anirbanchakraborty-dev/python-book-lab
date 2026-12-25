@@ -1,0 +1,7 @@
+Distance in km: 1.609344
+Weight in kg: 0.45359237
+Temperature in degrees Celsius: 100
+
+Distance           1.6 km      1.0 miles
+Weight             0.5 kg      1.0 pounds
+Temperature      100.0 C     212.0 F

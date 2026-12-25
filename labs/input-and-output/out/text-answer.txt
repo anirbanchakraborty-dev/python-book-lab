@@ -1,0 +1,3 @@
+Guests: 6
+66
+<class 'str'>

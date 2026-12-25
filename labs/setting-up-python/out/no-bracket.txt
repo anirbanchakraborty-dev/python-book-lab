@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/no_bracket.py", line 2
+    print("One cup costs", price
+         ^
+SyntaxError: '(' was never closed

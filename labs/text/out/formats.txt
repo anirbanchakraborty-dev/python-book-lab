@@ -1,0 +1,4 @@
+3 cups of tea cost 7.50
+|tea       |    2.50|
+|   tea    |       3|
+1,234,567

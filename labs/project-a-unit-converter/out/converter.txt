@@ -1,0 +1,7 @@
+Distance in km: 42.195
+Weight in kg: 70
+Temperature in degrees Celsius: 21.5
+
+Distance          42.2 km     26.2 miles
+Weight            70.0 kg    154.3 pounds
+Temperature       21.5 C      70.7 F

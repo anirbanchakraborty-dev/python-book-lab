@@ -1,0 +1,20 @@
+{
+  "files": {
+    "labs/setting-up-python/cups.py": "1c112b8faac330f1d6945f1ba61c7c3e8015df329f54a8ab47e9c2afa63b82e0",
+    "labs/setting-up-python/lab.toml": "a0ab3911b37bd86357541401979daf3449fc782a907dade4706bd36fb8427d34",
+    "labs/setting-up-python/no_bracket.py": "7710c6cd4c41d602a8b6ceaafadc583ee90b573730d705401272e107baf057ce",
+    "labs/setting-up-python/no_quote.py": "4f61b0500f320eec2bccd9394e073205761094cc4a2a04d440287bd8ebff3377",
+    "labs/setting-up-python/out/cups-five.txt": "b75be019f79545c1fbb3b32d38a6549ed8ec7d9babe4076840095a6a5e0fc73e",
+    "labs/setting-up-python/out/cups-price.txt": "9aca0a5239dacbbd5e8193de1e5b2e98017e3540167d36a872871080e9f5ea41",
+    "labs/setting-up-python/out/cups-thanks.txt": "a8228a574c4109ecca6dc5a2e49f38c46a8a1be6dc0ee1172e317cc0e2476a21",
+    "labs/setting-up-python/out/cups.txt": "53157a9e6aef02a913737632f001435bc657c595e4c57b8a3a92a64fa4b1f3bc",
+    "labs/setting-up-python/out/no-bracket.txt": "db42dd6981716394b644aa46ceec428e9f9798f2b05bf5dbdcbe24fd8bedb7e7",
+    "labs/setting-up-python/out/no-quote.txt": "48d6179a1d005eb59f36e40ae48c09a5a363fc63595eb17b60c64ab95f3dcf33",
+    "labs/setting-up-python/out/prompt.txt": "db6618d16875d5b1fa73c9ac40ebf845821a2f2f6c3746cef9735f4af66b0c81",
+    "labs/setting-up-python/out/version.txt": "e69e3237ecd0d568b78ab446b750c2778323edd15d8a36d6e06b01e6335e3dc7",
+    "labs/setting-up-python/out/wrong-name.txt": "c51418d59f2e52dd6056586143b5bc908171cc883c5345f2eec17a8bfb5cf762",
+    "labs/setting-up-python/solutions/cups_five.py": "bd75c010f2b1b546886bb8f87fdee1b31ef2cb3a3638f696d786fed15f23ab09",
+    "labs/setting-up-python/solutions/cups_price.py": "9db4188d37789146717f3d22b469a385cfb2401528552628fa247d7fca396d55",
+    "labs/setting-up-python/solutions/cups_thanks.py": "15b1492b8b1f580a430d4913843c0108669d32947c63f6e334dfac59a3d665b1"
+  }
+}

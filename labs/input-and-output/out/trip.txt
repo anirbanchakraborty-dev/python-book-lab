@@ -1,0 +1,5 @@
+Distance in km: 420
+Liters per 100 km: 6.5
+Price of a liter: 1.80
+Fuel: 27.3 liters
+Cost: 49.14

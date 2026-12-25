@@ -1,0 +1,28 @@
+{
+  "files": {
+    "labs/input-and-output/hello.py": "70aae82917d35822da086cae7850c1faa7116ea15b105135acf9e0ede6f58040",
+    "labs/input-and-output/lab.toml": "61b7e0f79830ffa310b1d2a2f4ae0e9a604a7a9379e3a5de6b2b4d669c607460",
+    "labs/input-and-output/out/bad-answer.txt": "835f9c6a197ee4919216b0dee926a135d1acf11de9471d6274bec6e00f77c825",
+    "labs/input-and-output/out/bad-decimal.txt": "204f5aaaabb54bb0d3f16ab0dfa75380c11d7b67465b7d0f91f1ddf06a965060",
+    "labs/input-and-output/out/date.txt": "de27c818b185f15334a3ae63d6ab6eaec8a0ba31ecd05c43333de7386d6be893",
+    "labs/input-and-output/out/hello.txt": "e4d5ae820aaadaa656a5bbe9f240b16b02cee6fce51da1b6ce0f1a9577e7776d",
+    "labs/input-and-output/out/letter.txt": "7790f5ac565936200c2a3a791e8d0198a8d6cf43ee292fd73a6c01bff64ff36d",
+    "labs/input-and-output/out/predict.txt": "795bff03bdcabb37294d4de7b00accc99ee5db9383907340191fa25917db90d5",
+    "labs/input-and-output/out/recipe.txt": "18933d64495cd2877af0e1234dd1d79aa6835cc95ba0fd9715f46f444bc06909",
+    "labs/input-and-output/out/separators.txt": "6e5f2bae51f9080e42bad6ae643709622a9272deb2ba32dc9fe3aa1f9debf75d",
+    "labs/input-and-output/out/text-answer.txt": "da7bb4a58cbbdcaa9ebbfb05852830f510049e91f57234977f4ec43822ae4d4b",
+    "labs/input-and-output/out/tip.txt": "e11da891a2c69f6b0087916e5363e13e7bacf1a76a0bc1e6e6657c80b3aa9881",
+    "labs/input-and-output/out/trip.txt": "7ae546228da6af766c5c5dfa5aafa587e686f8adbc163cd0f6d89201ad913a44",
+    "labs/input-and-output/out/width-whole.txt": "a5fb68b6422d0c25611d29b41dd8699926fd9eafe51af7b237d8eaa39b5c014f",
+    "labs/input-and-output/out/width.txt": "b0805c66935601ece0b78c985168b2ffb3a6107eebc22e024efbe6397c4fc710",
+    "labs/input-and-output/recipe.py": "8ead63c47c408546abfb2fc1c48f7fb82ce39d243e2303853b8afb780f68ffea",
+    "labs/input-and-output/separators.py": "79c86d5e60ab439044a53ab19bed67ffb14790c498e2b8fbe61213ad7cd7ae7c",
+    "labs/input-and-output/solutions/date.py": "23f7e5dcabc1742435afe4b032e46d56e022c7952bea26e207b1691eec163f9d",
+    "labs/input-and-output/solutions/letter.py": "60fef9ddc6dadcd151650b2b0eab1bc3b5eee845425bd212049d3cf65addc641",
+    "labs/input-and-output/solutions/predict.py": "240b2322a9a7d61ee286967f4b9b22f73c1ca79a5abf886d7cfec3f2f214e34a",
+    "labs/input-and-output/solutions/tip.py": "4377de2dcb6c9f7f84cc9cda1dc79774d7dcceb686016db0c28dcac3f7a27aa1",
+    "labs/input-and-output/solutions/trip.py": "af4960e2a57824dd88a1087fb0ae969a4fdc051220c25714acf1130020a4bdc5",
+    "labs/input-and-output/text_answer.py": "1395db415a1959befb1c7dcad18b31b08c4b7de3bda7b36f51d9b754c2494b17",
+    "labs/input-and-output/width.py": "0128d9d066fa31b8402eb8b4bc3f5b1276930b2e4a7b6726aebc728ca34ecd28"
+  }
+}

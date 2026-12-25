@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/join_number.py", line 2, in <module>
+    print("Seat " + seat)
+          ~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "int") to str

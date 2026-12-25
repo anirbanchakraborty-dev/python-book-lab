@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/no_guests.py", line 3, in <module>
+    print(cakes / guests)
+          ~~~~~~^~~~~~~~
+ZeroDivisionError: division by zero

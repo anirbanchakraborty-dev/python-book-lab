@@ -1,0 +1,3 @@
+Guests: 6
+Flour: 375 g
+Milk: 450 ml

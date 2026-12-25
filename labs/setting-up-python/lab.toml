@@ -1,0 +1,41 @@
+[[run]]
+name = "cups"
+file = "cups.py"
+
+[[run]]
+name = "no-quote"
+file = "no_quote.py"
+exit = 1
+
+[[run]]
+name = "cups-price"
+file = "solutions/cups_price.py"
+
+[[run]]
+name = "cups-five"
+file = "solutions/cups_five.py"
+
+[[run]]
+name = "cups-thanks"
+file = "solutions/cups_thanks.py"
+
+[[run]]
+name = "no-bracket"
+file = "no_bracket.py"
+exit = 1
+
+[[run]]
+name = "version"
+command = ["--version"]
+match = "pattern"
+pattern = 'Python 3\.\d+\.\d+\S*'
+
+[[run]]
+name = "wrong-name"
+command = ["cup.py"]
+exit = 2
+
+[[run]]
+name = "prompt"
+command = ["-q", "-i"]
+talk = [[">>> ", "2 + 3"], [">>> ", "print(\"Hello\")"], [">>> ", "exit()"]]

@@ -1,0 +1,67 @@
+[[run]]
+name = "distance"
+file = "distance.py"
+talk = [["Distance in km: ", "42.195"]]
+
+[[run]]
+name = "distance-check"
+file = "distance.py"
+talk = [["Distance in km: ", "1.609344"]]
+
+[[run]]
+name = "temperature-check"
+file = "temperature_check.py"
+
+[[run]]
+name = "temperature-wrong"
+file = "temperature_wrong.py"
+
+[[run]]
+name = "checks"
+file = "checks.py"
+
+[[run]]
+name = "converter"
+file = "converter.py"
+talk = [["Distance in km: ", "42.195"], ["Weight in kg: ", "70"], ["Temperature in degrees Celsius: ", "21.5"]]
+
+[[run]]
+name = "converter-check"
+file = "converter.py"
+talk = [["Distance in km: ", "1.609344"], ["Weight in kg: ", "0.45359237"], ["Temperature in degrees Celsius: ", "100"]]
+
+[[run]]
+name = "bad-answer"
+file = "converter.py"
+talk = [["Distance in km: ", "12 km"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "fuel"
+file = "solutions/fuel.py"
+talk = [["Liters per 100 km: ", "6.5"]]
+
+[[run]]
+name = "cups"
+file = "solutions/cups.py"
+talk = [["Cups: ", "1.5"]]
+
+[[run]]
+name = "height-wrong"
+file = "solutions/height_wrong.py"
+talk = [["Height in cm: ", "182"]]
+
+[[run]]
+name = "height"
+file = "solutions/height.py"
+talk = [["Height in cm: ", "182"]]
+
+[[run]]
+name = "back"
+file = "solutions/back.py"
+talk = [["Distance in miles: ", "1"], ["Weight in pounds: ", "1"], ["Temperature in degrees Fahrenheit: ", "212"]]
+
+[[run]]
+name = "mistyped"
+file = "solutions/mistyped.py"

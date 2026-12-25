@@ -1,0 +1,5 @@
+| Line carried out | yesterday | today | used |
+| --- | --- | --- | --- |
+| `yesterday = 4182` | 4182 | | |
+| `today = 4195` | 4182 | 4195 | |
+| `used = today - yesterday` | 4182 | 4195 | 13 |

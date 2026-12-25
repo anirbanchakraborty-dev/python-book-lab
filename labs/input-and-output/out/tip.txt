@@ -1,0 +1,4 @@
+Bill: 48.50
+Tip in percent: 15
+Tip:       7.28
+Total:    55.77

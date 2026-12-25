@@ -1,0 +1,74 @@
+[[run]]
+name = "badge"
+file = "badge.py"
+
+[[run]]
+name = "positions"
+file = "positions.py"
+
+[[run]]
+name = "slices"
+file = "slices.py"
+
+[[run]]
+name = "methods"
+file = "methods.py"
+
+[[run]]
+name = "codes"
+file = "codes.py"
+
+[[run]]
+name = "lines"
+file = "lines.py"
+
+[[run]]
+name = "formats"
+file = "formats.py"
+
+[[run]]
+name = "older-forms"
+file = "older_forms.py"
+
+[[run]]
+name = "join-number"
+file = "join_number.py"
+exit = 1
+
+[[run]]
+name = "join-repaired"
+file = "join_repaired.py"
+
+[[run]]
+name = "past-the-end"
+file = "past_the_end.py"
+exit = 1
+
+[[run]]
+name = "change-letter"
+file = "change_letter.py"
+exit = 1
+
+[[run]]
+name = "new-text"
+file = "new_text.py"
+
+[[run]]
+name = "label"
+file = "solutions/label.py"
+
+[[run]]
+name = "card"
+file = "solutions/card.py"
+
+[[run]]
+name = "prices"
+file = "solutions/prices.py"
+
+[[run]]
+name = "surname"
+file = "solutions/surname.py"
+
+[[run]]
+name = "shift"
+file = "solutions/shift.py"

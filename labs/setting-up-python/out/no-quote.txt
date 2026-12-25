@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/no_quote.py", line 6
+    print("Three cups cost, total)
+          ^
+SyntaxError: unterminated string literal (detected at line 6)

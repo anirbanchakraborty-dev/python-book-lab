@@ -1,0 +1,68 @@
+[[run]]
+name = "film"
+file = "film.py"
+
+[[run]]
+name = "operators"
+file = "operators.py"
+
+[[run]]
+name = "division"
+file = "division.py"
+
+[[run]]
+name = "order"
+file = "order.py"
+
+[[run]]
+name = "below-zero"
+file = "below_zero.py"
+
+[[run]]
+name = "tenths"
+file = "tenths.py"
+
+[[run]]
+name = "rounding"
+file = "rounding.py"
+
+[[run]]
+name = "savings"
+file = "savings.py"
+
+[[run]]
+name = "circle"
+file = "circle.py"
+
+[[run]]
+name = "large"
+file = "large.py"
+
+[[run]]
+name = "bases"
+file = "bases.py"
+
+[[run]]
+name = "no-guests"
+file = "no_guests.py"
+exit = 1
+
+[[run]]
+name = "bill"
+file = "solutions/bill.py"
+
+[[run]]
+name = "paint"
+file = "solutions/paint.py"
+
+[[run]]
+name = "coins"
+file = "solutions/coins.py"
+
+[[run]]
+name = "clock"
+file = "solutions/clock.py"
+
+[[run]]
+name = "check-bits"
+file = "solutions/check_bits.py"

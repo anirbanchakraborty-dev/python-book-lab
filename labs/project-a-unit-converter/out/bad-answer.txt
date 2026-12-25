@@ -1,0 +1,5 @@
+Distance in km: 12 km
+Traceback (most recent call last):
+  File "/Users/reader/programming/converter.py", line 4, in <module>
+    km = float(input("Distance in km: "))
+ValueError: could not convert string to float: '12 km'

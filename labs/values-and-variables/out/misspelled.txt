@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/misspelled.py", line 3, in <module>
+    used = today - yesteday
+                   ^^^^^^^^
+NameError: name 'yesteday' is not defined. Did you mean: 'yesterday'?

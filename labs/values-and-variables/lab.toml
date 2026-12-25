@@ -1,0 +1,61 @@
+[[run]]
+name = "meter"
+file = "meter.py"
+
+[[run]]
+name = "trace-meter"
+file = "trace_meter.py"
+
+[[run]]
+name = "new-value"
+file = "new_value.py"
+
+[[run]]
+name = "two-names"
+file = "two_names.py"
+
+[[run]]
+name = "count"
+file = "count.py"
+
+[[run]]
+name = "kinds"
+file = "kinds.py"
+
+[[run]]
+name = "comments"
+file = "comments.py"
+
+[[run]]
+name = "misspelled"
+file = "misspelled.py"
+exit = 1
+
+[[run]]
+name = "bad-name"
+file = "bad_name.py"
+exit = 1
+
+[[run]]
+name = "follow"
+file = "solutions/follow.py"
+
+[[run]]
+name = "trace-follow"
+file = "solutions/trace_follow.py"
+
+[[run]]
+name = "swap-wrong"
+file = "solutions/swap_wrong.py"
+
+[[run]]
+name = "swap"
+file = "solutions/swap.py"
+
+[[run]]
+name = "names"
+file = "solutions/names.py"
+
+[[run]]
+name = "week"
+file = "solutions/week.py"

@@ -1,0 +1,7 @@
+Name: Mira
+Item: lamp
+Days late: 3
+
+Dear Mira,
+The lamp you ordered will arrive 3 days late.
+We are sorry for the delay.
