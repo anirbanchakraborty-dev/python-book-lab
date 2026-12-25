@@ -1,0 +1,10 @@
+nobody        first end
+Anna joins    first Anna -> end
+Omar joins    first Anna -> Omar -> end
+Leo joins     first Anna -> Omar -> Leo -> end
+Anna leaves   first Omar -> Leo -> end
+Maya joins    first Omar -> Leo -> Maya -> end
+Omar leaves   first Leo -> Maya -> end
+Leo leaves    first Maya -> end
+Maya leaves   first end
+Refused: the queue is empty

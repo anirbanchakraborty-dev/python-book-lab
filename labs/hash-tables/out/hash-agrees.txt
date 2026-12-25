@@ -1,0 +1,4 @@
+equal: True
+same hash: True
+found in the dictionary: True
+entries for one tag: 1 with 3 photos

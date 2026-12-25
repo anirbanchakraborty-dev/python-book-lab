@@ -1,0 +1,8 @@
+Coast goes between Rain and Lamp
+before                       Rain->Lamp  Coast->end  Lamp->Home  Home->end
+coast.next = rain.next       Rain->Lamp  Coast->Lamp  Lamp->Home  Home->end
+rain.next = coast            Rain->Coast  Coast->Lamp  Lamp->Home  Home->end
+
+Lamp is taken out
+coast.next = lamp.next       Rain->Coast  Coast->Home  Lamp->Home  Home->end
+Lamp still points at Home, but nothing points at Lamp

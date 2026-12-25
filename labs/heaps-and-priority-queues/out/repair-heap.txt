@@ -1,0 +1,12 @@
+broken places: []
+       45
+   30      20
+ 50  40  60  25
+broken places: [1, 2]
+       20
+   30      25
+ 50  40  60  45
+broken places: []
+
+[45, 30, 20, 5, 40, 60, 25] broken places: [1, 2, 3]
+[5, 30, 20, 45, 40, 60, 25] broken places: []

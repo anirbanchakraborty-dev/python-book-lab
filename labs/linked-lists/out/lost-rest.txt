@@ -1,0 +1,6 @@
+Insert, with the two lines in the wrong order
+['Rain', 'Coast', 'Coast', 'Coast', 'Coast', 'Coast']
+Coast points at Coast
+
+Reverse, without saving the rest
+['Rain']

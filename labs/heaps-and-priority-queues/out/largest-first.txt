@@ -1,0 +1,5 @@
+stored: [-140, -110, -120, -95]
+highest bid: 140
+highest bid: 120
+highest bid: 110
+highest bid: 95

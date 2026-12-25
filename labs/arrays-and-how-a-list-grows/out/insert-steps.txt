@@ -1,0 +1,5 @@
+[ tea | salt | rice | oil |   |   ]
+[ tea | salt | rice | oil | oil |   ]  box 3 copied to box 4
+[ tea | salt | rice | rice | oil |   ]  box 2 copied to box 3
+[ tea | salt | salt | rice | oil |   ]  box 1 copied to box 2
+[ tea | honey | salt | rice | oil |   ]  honey put in box 1

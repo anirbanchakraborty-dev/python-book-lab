@@ -1,0 +1,5 @@
+numbers read: 100,000
+kept in memory: 10 and replaced 97 times
+[999989, 999973, 999969, 999949, 999926, 999916, 999889, 999887, 999886, 999851]
+same as nlargest: True
+same as sorting: True

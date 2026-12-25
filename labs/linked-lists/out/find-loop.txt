@@ -1,0 +1,11 @@
+  slow at B fast at C
+  slow at C fast at E
+loop: False
+E now points at C
+  slow at B fast at C
+  slow at C fast at E
+  slow at D fast at D
+loop: True
+
+no items: False one item: False
+one item that points at itself: True

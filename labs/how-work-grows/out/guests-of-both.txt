@@ -1,0 +1,4 @@
+['Anna', 'Leo'] ['Anna', 'Leo']
+   10        100 comparisons, or     20 hashes
+  100     10,000 comparisons, or    200 hashes
+1,000  1,000,000 comparisons, or  2,000 hashes

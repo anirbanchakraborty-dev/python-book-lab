@@ -1,0 +1,15 @@
+Leo  goes into box 6, which now holds ['Leo']
+Omar goes into box 7, which now holds ['Omar']
+Rosa goes into box 3, which now holds ['Rosa']
+Ida  goes into box 6, which now holds ['Leo', 'Ida']
+Anna goes into box 0, which now holds ['Anna']
+Eva  goes into box 0, which now holds ['Anna', 'Eva']
+
+0 Anna -> Eva -> end
+1 end
+2 end
+3 Rosa -> end
+4 end
+5 end
+6 Leo -> Ida -> end
+7 Omar -> end

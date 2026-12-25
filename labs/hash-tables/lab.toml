@@ -1,0 +1,75 @@
+[[run]]
+name = "small-table"
+file = "small_table.py"
+
+[[run]]
+name = "text-hash"
+file = "text_hash.py"
+
+[[run]]
+name = "find-steps"
+file = "find_steps.py"
+
+[[run]]
+name = "chains"
+file = "chains.py"
+
+[[run]]
+name = "fuller"
+file = "fuller.py"
+
+[[run]]
+name = "any-size"
+file = "any_size.py"
+
+[[run]]
+name = "dict-sizes"
+file = "dict_sizes.py"
+
+[[run]]
+name = "number-hash"
+file = "number_hash.py"
+
+[[run]]
+name = "new-each-run"
+file = "new_each_run.py"
+match = "pattern"
+pattern = '-?\d+'
+
+[[run]]
+name = "key-changed"
+file = "key_changed.py"
+
+[[run]]
+name = "hash-disagrees"
+file = "hash_disagrees.py"
+
+[[run]]
+name = "hash-agrees"
+file = "hash_agrees.py"
+
+[[run]]
+name = "no-hash"
+file = "no_hash.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "remove-key"
+command = ["-m", "solutions.remove_key"]
+
+[[run]]
+name = "enlarge"
+command = ["-m", "solutions.enlarge"]
+
+[[run]]
+name = "count-collisions"
+command = ["-m", "solutions.count_collisions"]
+
+[[run]]
+name = "same-hash"
+command = ["-m", "solutions.same_hash"]
+
+[[run]]
+name = "frozen-seat"
+file = "solutions/frozen_seat.py"

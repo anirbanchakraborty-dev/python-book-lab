@@ -1,0 +1,7 @@
+turned                                 still to do
+end                                    Rain -> Coast -> Lamp -> Home -> end
+Rain -> end                            Coast -> Lamp -> Home -> end
+Coast -> Rain -> end                   Lamp -> Home -> end
+Lamp -> Coast -> Rain -> end           Home -> end
+Home -> Lamp -> Coast -> Rain -> end   end
+Home -> Lamp -> Coast -> Rain -> end

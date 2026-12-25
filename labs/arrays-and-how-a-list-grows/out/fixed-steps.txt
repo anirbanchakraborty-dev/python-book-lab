@@ -1,0 +1,5 @@
+[   |   |   |   ]
+[ tea |   |   |   ]
+[ tea |   |   | salt ]
+salt 4
+Refused: there is no box 4

@@ -1,0 +1,11 @@
+0:Ida 1:Anna 2: 3:Rosa 4: 5: 6:Leo 7:Omar
+Leo   room 12   boxes looked into: 1
+Ida   room 20   boxes looked into: 3
+Anna  room 4    boxes looked into: 2
+Eva   not here  boxes looked into: 3
+Ben   not here  boxes looked into: 2
+Kim   not here  boxes looked into: 4
+Lena  not here  boxes looked into: 1
+Leo moves to room 15 and there are still 5
+0:Ida 1:Anna 2:Tom 3:Rosa 4:Lena 5:Hugo 6:Leo 7:Omar
+Ben refused: the table is full

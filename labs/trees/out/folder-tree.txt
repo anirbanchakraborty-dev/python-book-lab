@@ -1,0 +1,9 @@
+home
+  garden
+    photos
+      list.txt
+    plan.txt
+  recipes
+    bread.txt
+    soup.txt
+  tasks.txt

@@ -1,0 +1,8 @@
+   0 keys:     64 bytes
+   1 keys:    224 bytes
+   6 keys:    352 bytes
+  11 keys:    632 bytes
+  22 keys:   1168 bytes
+  43 keys:   2264 bytes
+  86 keys:   4688 bytes
+ 171 keys:   9304 bytes

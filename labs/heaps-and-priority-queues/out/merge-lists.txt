@@ -1,0 +1,11 @@
+  first items: [55, 58, 60]
+  first items: [58, 60, 80]
+  first items: [60, 64, 80]
+  first items: [61, 64, 80]
+  first items: [62, 64, 80]
+  first items: [64, 80]
+  first items: [71, 80]
+  first items: [80]
+[55, 58, 60, 61, 62, 64, 71, 80]
+same as heapq.merge: True
+[] [3]

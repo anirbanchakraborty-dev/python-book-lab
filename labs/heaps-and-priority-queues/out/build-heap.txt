@@ -1,0 +1,15 @@
+       70
+   60      50
+ 40  30  20  10
+50 sinks from place 2: [70, 60, 10, 40, 30, 20, 50]
+60 sinks from place 1: [70, 30, 10, 40, 60, 20, 50]
+70 sinks from place 0: [10, 30, 20, 40, 60, 70, 50]
+       10
+   30      20
+ 40  60  70  50
+
+comparisons for numbers that start with the largest
+ items  add each  in place
+     7        10         8
+   100       480       190
+ 1,000     7,987     1,982

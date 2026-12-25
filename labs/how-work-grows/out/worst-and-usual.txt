@@ -1,0 +1,11 @@
+Anna 1
+Omar 2
+Leo  3
+Maya 4
+Ivan 5
+Rosa 5
+
+   5 items: best 1, worst 5, usual 3.0
+  10 items: best 1, worst 10, usual 5.5
+ 100 items: best 1, worst 100, usual 50.5
+1000 items: best 1, worst 1000, usual 500.5

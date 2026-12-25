@@ -1,0 +1,70 @@
+[[run]]
+name = "patients"
+file = "patients.py"
+
+[[run]]
+name = "places"
+file = "places.py"
+
+[[run]]
+name = "rise-steps"
+file = "rise_steps.py"
+
+[[run]]
+name = "sink-steps"
+file = "sink_steps.py"
+
+[[run]]
+name = "heapq-ready"
+file = "heapq_ready.py"
+
+[[run]]
+name = "patients-heapq"
+file = "patients_heapq.py"
+
+[[run]]
+name = "not-sorted"
+file = "not_sorted.py"
+
+[[run]]
+name = "same-urgency"
+file = "same_urgency.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "three-ways"
+file = "three_ways.py"
+
+[[run]]
+name = "build-heap"
+file = "build_heap.py"
+
+[[run]]
+name = "largest-first"
+file = "largest_first.py"
+
+[[run]]
+name = "max-heap"
+file = "max_heap.py"
+since = "3.14"
+
+[[run]]
+name = "ten-largest"
+file = "solutions/ten_largest.py"
+
+[[run]]
+name = "merge-lists"
+file = "solutions/merge_lists.py"
+
+[[run]]
+name = "repair-heap"
+command = ["-m", "solutions.repair_heap"]
+
+[[run]]
+name = "change-urgency"
+file = "solutions/change_urgency.py"
+
+[[run]]
+name = "running-middle"
+file = "solutions/running_middle.py"

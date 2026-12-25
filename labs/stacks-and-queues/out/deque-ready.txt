@@ -1,0 +1,5 @@
+deque(['Anna', 'Omar', 'Leo'])
+Anna leaves deque(['Omar', 'Leo'])
+Maya is let in first deque(['Maya', 'Omar', 'Leo'])
+Leo gives up deque(['Maya', 'Omar'])
+2 Maya True

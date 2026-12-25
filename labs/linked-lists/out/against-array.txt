@@ -1,0 +1,7 @@
+task, with 1,000 items        array linked
+read item 500                     1    500
+add in front                   1000      2
+insert behind a known item      499      2
+find the last item             1002   1002
+arrows kept for each item         1      2
+Same items: True

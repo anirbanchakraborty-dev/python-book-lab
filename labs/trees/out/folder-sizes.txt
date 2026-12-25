@@ -1,0 +1,4 @@
+home/garden/photos   1
+home/garden          2
+home/recipes         2
+home                 5

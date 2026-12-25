@@ -1,0 +1,11 @@
+Anna arrives with urgency 3, next is Anna
+Omar arrives with urgency 1, next is Omar
+Leo arrives with urgency 4, next is Omar
+Maya arrives with urgency 1, next is Omar
+Rosa arrives with urgency 2, next is Omar
+
+Omar, urgency 1, arrived as number 2
+Maya, urgency 1, arrived as number 4
+Rosa, urgency 2, arrived as number 5
+Anna, urgency 3, arrived as number 1
+Leo, urgency 4, arrived as number 3

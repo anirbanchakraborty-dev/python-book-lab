@@ -1,0 +1,3 @@
+Rain -> Lamp -> Home -> Kite -> end
+evening: end
+Rain -> Lamp -> Home -> Kite -> end

@@ -1,0 +1,69 @@
+[[run]]
+name = "address"
+file = "address.py"
+
+[[run]]
+name = "arrows"
+file = "arrows.py"
+
+[[run]]
+name = "sizes"
+file = "sizes.py"
+
+[[run]]
+name = "spare-room"
+file = "spare_room.py"
+
+# From 3.14 a small list keeps its boxes, so the last lines differ.
+[[run]]
+name = "list-shrinks"
+file = "list_shrinks.py"
+match = "latest"
+
+[[run]]
+name = "array-ready"
+file = "array_ready.py"
+
+[[run]]
+name = "fixed-steps"
+file = "fixed_steps.py"
+
+[[run]]
+name = "growing-steps"
+file = "growing_steps.py"
+
+[[run]]
+name = "insert-steps"
+file = "insert_steps.py"
+
+[[run]]
+name = "append-cost"
+file = "append_cost.py"
+
+[[run]]
+name = "insert-front"
+file = "insert_front.py"
+
+[[run]]
+name = "insert-front-repaired"
+file = "insert_front_repaired.py"
+
+[[run]]
+name = "remove-item"
+file = "solutions/remove_item.py"
+
+[[run]]
+name = "shrink"
+file = "solutions/shrink.py"
+
+[[run]]
+name = "usual-cost"
+file = "solutions/usual_cost.py"
+
+[[run]]
+name = "remove-many"
+file = "solutions/remove_many.py"
+
+[[run]]
+name = "seats"
+file = "solutions/seats.py"

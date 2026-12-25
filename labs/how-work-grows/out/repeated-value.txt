@@ -1,0 +1,15 @@
+every_pair finds 17
+sort_first finds 17
+remember finds 17
+
+No value is repeated, the worst case
+| Items | Every pair | Sort first | Remember |
+| ----- | ---------- | ---------- | -------- |
+| 8     | 28         | 26         | 8        |
+| 16    | 120        | 60         | 16       |
+| 32    | 496        | 155        | 32       |
+| 64    | 2,016      | 365        | 64       |
+| 128   | 8,128      | 868        | 128      |
+| 256   | 32,640     | 1,975      | 256      |
+| 512   | 130,816    | 4,471      | 512      |
+| 1,024 | 523,776    | 9,948      | 1,024    |

@@ -1,0 +1,4 @@
+equal: True
+made at once: 10 boxes
+one by one:   16 boxes
+one more:     16 boxes

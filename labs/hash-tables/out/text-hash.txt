@@ -1,0 +1,14 @@
+Leo
+  L: 0 * 31 + 76 = 76
+  e: 76 * 31 + 101 = 2457
+  o: 2457 * 31 + 111 = 76278
+  76278 divided by 8 leaves 6, so box 6
+
+text       hash  of 8 of 16
+Leo       76278     6     6
+Loe       76578     2     2
+Ida       73350     6     6
+Omar    2461359     7    15
+Anna    2045632     0     0
+Rosa    2553195     3    11
+leo      107030     6     6

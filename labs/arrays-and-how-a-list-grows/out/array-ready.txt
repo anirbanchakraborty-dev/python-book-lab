@@ -1,0 +1,5 @@
+array('q', [6200, 8150, 4900, 7300])
+bytes in one box: 8
+bytes in all boxes: 32
+box 2 begins 16 bytes after the first
+TypeError: 'str' object cannot be interpreted as an integer

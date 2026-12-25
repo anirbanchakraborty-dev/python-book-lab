@@ -1,0 +1,57 @@
+# Python's sort compares in a slightly different order on 3.12 and 3.13.
+[[run]]
+name = "repeated-value"
+file = "repeated_value.py"
+match = "latest"
+
+[[run]]
+name = "halving"
+file = "halving.py"
+
+[[run]]
+name = "six-growths"
+file = "six_growths.py"
+
+[[run]]
+name = "growth-table"
+file = "growth_table.py"
+
+[[run]]
+name = "worst-and-usual"
+file = "worst_and_usual.py"
+
+[[run]]
+name = "crossing"
+file = "crossing.py"
+
+[[run]]
+name = "memory-cost"
+file = "memory_cost.py"
+
+[[run]]
+name = "hidden-loop"
+file = "hidden_loop.py"
+
+[[run]]
+name = "hidden-loop-repaired"
+file = "hidden_loop_repaired.py"
+
+[[run]]
+name = "short-functions"
+file = "solutions/short_functions.py"
+
+[[run]]
+name = "match-curves"
+file = "solutions/match_curves.py"
+
+[[run]]
+name = "guests-of-both"
+command = ["-m", "solutions.guests_of_both"]
+
+[[run]]
+name = "halves-or-thirds"
+file = "solutions/halves_or_thirds.py"
+
+[[run]]
+name = "voucher"
+file = "solutions/voucher.py"

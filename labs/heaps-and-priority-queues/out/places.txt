@@ -1,0 +1,12 @@
+[10, 30, 20, 50, 40, 60, 25]
+       10
+   30      20
+ 50  40  60  25
+
+place 0 holds 10, above it nothing, below it [1, 2]
+place 1 holds 30, above it place 0, below it [3, 4]
+place 2 holds 20, above it place 0, below it [5, 6]
+place 3 holds 50, above it place 1, below it []
+place 4 holds 40, above it place 1, below it []
+place 5 holds 60, above it place 2, below it []
+place 6 holds 25, above it place 2, below it []

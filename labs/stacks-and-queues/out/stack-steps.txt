@@ -1,0 +1,10 @@
+push red     bottom [ red ] top
+push blue    bottom [ red | blue ] top
+push green   bottom [ red | blue | green ] top
+top is green and there are 3
+push white   bottom [ red | blue | green | white ] top
+pop  white   bottom [ red | blue | green ] top
+pop  green   bottom [ red | blue ] top
+pop  blue    bottom [ red ] top
+pop  red     bottom [  ] top
+Refused: the stack is empty

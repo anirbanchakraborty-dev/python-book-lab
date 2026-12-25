@@ -1,0 +1,17 @@
+               10
+       15              20
+   30      40      60      25
+ 50
+10 is taken, and 50 fills its place: [50, 15, 20, 30, 40, 60, 25]
+       50
+   15      20
+ 30  40  60  25
+the smaller one below is 15, swap 0 and 1
+       15
+   50      20
+ 30  40  60  25
+the smaller one below is 30, swap 1 and 3
+       15
+   30      20
+ 50  40  60  25
+[15, 30, 20, 50, 40, 60, 25]

@@ -1,0 +1,11 @@
+home             depth 0  parent none     children: 3
+  garden         depth 1  parent home     children: 2
+    photos       depth 2  parent garden   children: 1
+      list.txt   depth 3  parent photos   leaf
+    plan.txt     depth 2  parent garden   leaf
+  recipes        depth 1  parent home     children: 2
+    bread.txt    depth 2  parent recipes  leaf
+    soup.txt     depth 2  parent recipes  leaf
+  tasks.txt      depth 1  parent home     leaf
+9 nodes, so 8 lines join them
+the subtree of garden has 4 nodes

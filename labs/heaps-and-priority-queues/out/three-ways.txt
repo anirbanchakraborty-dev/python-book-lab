@@ -1,0 +1,5 @@
+comparisons to add every item and take every item
+ items  unsorted    sorted    heap
+    10        45        28      39
+   100     4,950     2,653   1,058
+ 1,000   499,500   243,777  17,238

@@ -1,0 +1,63 @@
+[[run]]
+name = "folder-tree"
+file = "folder_tree.py"
+
+[[run]]
+name = "parts-of-tree"
+file = "parts_of_tree.py"
+
+[[run]]
+name = "add-steps"
+file = "add_steps.py"
+
+[[run]]
+name = "find-steps"
+file = "find_steps.py"
+
+[[run]]
+name = "three-orders"
+file = "three_orders.py"
+
+[[run]]
+name = "sorted-items"
+file = "sorted_items.py"
+
+[[run]]
+name = "mixed-items"
+file = "mixed_items.py"
+
+[[run]]
+name = "chain-breaks"
+file = "chain_breaks.py"
+
+[[run]]
+name = "rotation"
+file = "rotation.py"
+
+[[run]]
+name = "balanced-tree"
+file = "balanced_tree.py"
+
+[[run]]
+name = "python-ready"
+file = "python_ready.py"
+
+[[run]]
+name = "height"
+command = ["-m", "solutions.height"]
+
+[[run]]
+name = "smallest"
+command = ["-m", "solutions.smallest"]
+
+[[run]]
+name = "in-range"
+command = ["-m", "solutions.in_range"]
+
+[[run]]
+name = "folder-sizes"
+file = "solutions/folder_sizes.py"
+
+[[run]]
+name = "check-tree"
+command = ["-m", "solutions.check_tree"]

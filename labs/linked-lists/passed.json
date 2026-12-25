@@ -1,0 +1,30 @@
+{
+  "files": {
+    "labs/linked-lists/against_array.py": "a29753adc66a79cc70e176ee80d4f6993c51bf32f7d0cc12adf73f04e993f53c",
+    "labs/linked-lists/arrow_steps.py": "d03139d5cf297dd0ac4f288cfc420a443d2635e296e94260bae2a07f995dfa55",
+    "labs/linked-lists/in_memory.py": "f31710e147b606f326fdb5f986fe5b57a6061ae1b2043696f85a9d2723c7fafc",
+    "labs/linked-lists/lab.toml": "1bf2b7587404aee2df52789c2f326d04ca1b3ca6a0e3b55381f159c65a69e25a",
+    "labs/linked-lists/linked_list.py": "42b833edfcc091f4a79c7c5720ae03108aa3a23ced9cac8b34cfba8adae9d8bd",
+    "labs/linked-lists/lost_rest.py": "ae613945428be11130e787f3935beb07e1f45bd134d478af5bc57005129281c9",
+    "labs/linked-lists/out/against-array.txt": "3db1b785843a06370072e2860e83fda786c72e5025cb6b343d6ba2b99c3df5ee",
+    "labs/linked-lists/out/arrow-steps.txt": "1c3d7f333eb3a75a57b3d1a7ea66ffff5fcf7a19734024a0c8bda44fd3a108a8",
+    "labs/linked-lists/out/count-songs.txt": "e39d5c9d1701875d508953c378875188207172f4929a00635af75c894db034c5",
+    "labs/linked-lists/out/find-loop.txt": "57016efc4ae1174e61ba5f2e25f5479a6e5db68f5feb2a3fd8f20677e7ef3a8c",
+    "labs/linked-lists/out/in-memory.txt": "c3d805624ed74c34bd53f7673c9cb5f035bef5ee2128e5678f87bad34e779e2d",
+    "labs/linked-lists/out/join-lists.txt": "06f25b3b7f884cbaa0aa06b5ef5cc12f493a48140ccc712d2f6e1977d5727502",
+    "labs/linked-lists/out/keep-in-order.txt": "425a65753f9d9769b6991882520fa13013a17fb36a54d8c221e8c16d2a622673",
+    "labs/linked-lists/out/lost-rest.txt": "bad4063ce8a489d24adabdc84f77270a62e981bd7cab4eae98c8d167f877b483",
+    "labs/linked-lists/out/playlist.txt": "28056a420906ce921f6c52e491b940f8b71c78b0857bed0258ad1cd5826829e1",
+    "labs/linked-lists/out/reverse-copy.txt": "02f2b0bbaed63a811e80ad3a8a0562e6d6f5c3ce379189defc782fc9ba789639",
+    "labs/linked-lists/out/reverse-steps.txt": "44f2a3c86c4eb69ae07500e78a320b8cbb2425f40f13b1391259e6a401e918e2",
+    "labs/linked-lists/out/three-songs.txt": "89f2357ba9561581ebe05c2b2735358905c0525898a65c1a16590dc1552316e3",
+    "labs/linked-lists/playlist.py": "718dc091772c2bf9d64510e5ad86fa0ef07da2269ec2a49c5fb684b40cccedb4",
+    "labs/linked-lists/reverse_steps.py": "53c8aeaa08b95e51f32730b0dcbb8e7d292791bc9bf7c62c94d5ef1876e0dce6",
+    "labs/linked-lists/solutions/count_songs.py": "2f3212237a1e79f43da9021b59f4e8111b542eb7f93761490b9152728c9dbaae",
+    "labs/linked-lists/solutions/find_loop.py": "afb51295318cef23e8eb5bf5820651e05965930a31476cffa0fd3ee22cd38493",
+    "labs/linked-lists/solutions/join_lists.py": "205fdc0a061054bcfafedb7dce91a9543cda41fd7b30b8e319fa32986b0f2b12",
+    "labs/linked-lists/solutions/keep_in_order.py": "5caa6a105e8cad0d1b6d6daea1a4463998a7cda35a3ef7945a39b71ca44f6784",
+    "labs/linked-lists/solutions/reverse_copy.py": "89d11631a4513063627d6021b5d9b193522ebd46d316deb937639635591ab798",
+    "labs/linked-lists/three_songs.py": "665dc89056422b1b783e6c0dee200b162be08325ee4bee6419520a2eaf74facd"
+  }
+}

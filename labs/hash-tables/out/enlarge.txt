@@ -1,0 +1,8 @@
+1 of 8 | 0: 1: 2: 3: 4: 5: 6:Leo 7:
+2 of 8 | 0: 1: 2: 3: 4: 5: 6:Leo 7:Omar
+3 of 8 | 0: 1: 2: 3:Rosa 4: 5: 6:Leo 7:Omar
+4 of 8 | 0:Ida 1: 2: 3:Rosa 4: 5: 6:Leo 7:Omar
+5 of 8 | 0:Ida 1:Anna 2: 3:Rosa 4: 5: 6:Leo 7:Omar
+6 of 16 | 0:Anna 1:Eva 2: 3: 4: 5: 6:Ida 7:Leo 8: 9: 10: 11:Rosa 12: 13: 14: 15:Omar
+1000 pairs in 2048 boxes
+True

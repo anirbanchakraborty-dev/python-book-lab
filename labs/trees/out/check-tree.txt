@@ -1,0 +1,6 @@
+True True
+         50
+   30       70
+20    60
+True False
+60 found: False

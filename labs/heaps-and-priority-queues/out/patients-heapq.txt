@@ -1,0 +1,5 @@
+Omar, urgency 1, arrived as number 2
+Maya, urgency 1, arrived as number 4
+Rosa, urgency 2, arrived as number 5
+Anna, urgency 3, arrived as number 1
+Leo, urgency 4, arrived as number 3

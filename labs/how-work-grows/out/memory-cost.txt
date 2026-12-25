@@ -1,0 +1,5 @@
+New list: ['Kite', 'Coast', 'Home', 'Lamp', 'Rain'] extra places: 5
+Before:   ['Rain', 'Lamp', 'Home', 'Coast', 'Kite']
+  swapped 0 and 4 ['Kite', 'Lamp', 'Home', 'Coast', 'Rain']
+  swapped 1 and 3 ['Kite', 'Coast', 'Home', 'Lamp', 'Rain']
+In place: ['Kite', 'Coast', 'Home', 'Lamp', 'Rain'] extra places: 1

@@ -1,0 +1,6 @@
+back to home
+Traceback (most recent call last):
+  File "/Users/reader/programming/empty_stack.py", line 8, in <module>
+    visited.pop()
+    ~~~~~~~~~~~^^
+IndexError: pop from empty list

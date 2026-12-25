@@ -1,0 +1,6 @@
+...A.....B..
+. . . A
+. . . .
+. B . .
+B is in box 9 and (2, 1)
+Refused: there is no seat 4 in row 0

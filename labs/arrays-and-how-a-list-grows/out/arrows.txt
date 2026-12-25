@@ -1,0 +1,7 @@
+texts: 44 and 4041 bytes
+lists: 64 and 64 bytes
+0 arrows: 56 bytes, 0 more than an empty list
+1 arrows: 64 bytes, 8 more than an empty list
+2 arrows: 72 bytes, 16 more than an empty list
+3 arrows: 80 bytes, 24 more than an empty list
+[21, 'tea', [1, 2, 3]] [[1, 2, 3], [1, 2, 3]] True

@@ -1,0 +1,11 @@
+start:            Lamp -> Home -> end
+Rain in front:    Rain -> Lamp -> Home -> end
+Coast put behind: Rain -> Coast -> Lamp -> Home -> end
+Kite at the end:  Rain -> Coast -> Lamp -> Home -> Kite -> end
+place 2 holds     Lamp
+Lamp removed:     True Rain -> Coast -> Home -> Kite -> end
+Rain removed:     True Coast -> Home -> Kite -> end
+Moon removed:     False Coast -> Home -> Kite -> end
+reversed:         Kite -> Home -> Coast -> end
+Moon found:       None
+Refused:          there is no item 3

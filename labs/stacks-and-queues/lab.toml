@@ -1,0 +1,67 @@
+[[run]]
+name = "stack-steps"
+file = "stack_steps.py"
+
+[[run]]
+name = "brackets"
+file = "brackets.py"
+
+[[run]]
+name = "only-counted"
+file = "only_counted.py"
+
+[[run]]
+name = "queue-steps"
+file = "queue_steps.py"
+
+[[run]]
+name = "slow-queue"
+file = "slow_queue.py"
+
+[[run]]
+name = "deque-ready"
+file = "deque_ready.py"
+
+[[run]]
+name = "print-queue"
+file = "print_queue.py"
+
+[[run]]
+name = "empty-stack"
+file = "empty_stack.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "empty-queue"
+file = "empty_queue.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "empty-stack-repaired"
+file = "empty_stack_repaired.py"
+
+[[run]]
+name = "own-call-stack"
+file = "own_call_stack.py"
+
+[[run]]
+name = "undo"
+file = "solutions/undo.py"
+
+[[run]]
+name = "postfix"
+file = "solutions/postfix.py"
+
+[[run]]
+name = "two-lines"
+file = "solutions/two_lines.py"
+
+[[run]]
+name = "two-stacks"
+file = "solutions/two_stacks.py"
+
+[[run]]
+name = "last-three"
+file = "solutions/last_three.py"

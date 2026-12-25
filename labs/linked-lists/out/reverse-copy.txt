@@ -1,0 +1,3 @@
+Home -> Lamp -> Rain -> end
+Rain -> Lamp -> Home -> end
+Rain -> Lamp -> Home -> end

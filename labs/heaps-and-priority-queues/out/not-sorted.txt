@@ -1,0 +1,7 @@
+the list:              [3, 7, 5, 9, 15, 12]
+cheapest:              3 3
+three cheapest, wrong: [3, 7, 5]
+most expensive, wrong: 12
+three cheapest:        [3, 5, 7]
+most expensive:        15
+in order:              [3, 5, 7, 9, 12, 15]

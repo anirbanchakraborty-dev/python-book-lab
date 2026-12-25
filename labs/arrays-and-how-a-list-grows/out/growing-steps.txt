@@ -1,0 +1,9 @@
+[   ]
+[ tea ]
+[ tea | salt ]  after copying 1
+[ tea | salt | rice |   ]  after copying 2
+[ tea | salt | rice | oil ]
+[ tea | salt | rice | oil | flour |   |   |   ]  after copying 4
+[ tea | sugar | rice | oil | flour |   |   |   ]
+Boxes: 8 used: 5 copied in all: 7
+Same as the list: True

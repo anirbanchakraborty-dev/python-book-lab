@@ -1,0 +1,7 @@
+new ['Anna', 'Omar', 'Leo'] old []
+Anna leaves, new [] old ['Leo', 'Omar']
+Maya joins, new ['Maya'] old ['Leo', 'Omar']
+Omar leaves, new ['Maya'] old ['Leo']
+Leo leaves, new ['Maya'] old []
+Maya leaves, new [] old []
+moved 4 times for 4 people

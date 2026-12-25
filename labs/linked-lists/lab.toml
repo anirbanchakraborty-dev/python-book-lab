@@ -1,0 +1,47 @@
+[[run]]
+name = "three-songs"
+file = "three_songs.py"
+
+[[run]]
+name = "in-memory"
+file = "in_memory.py"
+
+[[run]]
+name = "playlist"
+file = "playlist.py"
+
+[[run]]
+name = "arrow-steps"
+file = "arrow_steps.py"
+
+[[run]]
+name = "reverse-steps"
+file = "reverse_steps.py"
+
+[[run]]
+name = "lost-rest"
+file = "lost_rest.py"
+
+[[run]]
+name = "against-array"
+file = "against_array.py"
+
+[[run]]
+name = "count-songs"
+command = ["-m", "solutions.count_songs"]
+
+[[run]]
+name = "reverse-copy"
+command = ["-m", "solutions.reverse_copy"]
+
+[[run]]
+name = "join-lists"
+command = ["-m", "solutions.join_lists"]
+
+[[run]]
+name = "find-loop"
+command = ["-m", "solutions.find_loop"]
+
+[[run]]
+name = "keep-in-order"
+command = ["-m", "solutions.keep_in_order"]

@@ -1,0 +1,4 @@
+one_at_a_time ['A', 'B', 'C'] moved 7
+in_one_pass ['A', 'B', 'C'] moved 3
+100 2500 50
+1000 250000 500

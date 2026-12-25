@@ -1,0 +1,7 @@
+['tea', 'salt', 'rice', 'oil', None, None]
+['tea', 'rice', 'rice', 'oil', None, None]  box 2 copied to box 1
+['tea', 'rice', 'oil', 'oil', None, None]  box 3 copied to box 2
+['tea', 'rice', 'oil', None, None, None]  box 3 emptied
+removed salt and 3 are left
+['tea', 'rice', None, None, None, None]  box 2 emptied
+removed oil and 2 are left

@@ -1,0 +1,6 @@
+Anna
+Traceback (most recent call last):
+  File "/Users/reader/programming/empty_queue.py", line 7, in <module>
+    print(waiting.popleft())
+          ~~~~~~~~~~~~~~~^^
+IndexError: pop from an empty deque

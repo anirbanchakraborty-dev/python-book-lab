@@ -1,0 +1,6 @@
+A    8     16 O(n), twice as many
+B   64    256 O(n^2), four times as many
+C    3      4 O(log n), one step more
+D  256  65536 O(2^n), the number times itself
+E    5      5 O(1), nothing changes
+F   24     64 O(n log n), a little more than twice as many

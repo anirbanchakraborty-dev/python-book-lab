@@ -1,0 +1,10 @@
+10
+push 4 [4]
+push 3 [4, 3]
+push 2 [4, 3, 2]
+push 1 [4, 3, 2, 1]
+pop, result 1 [4, 3, 2]
+pop, result 3 [4, 3]
+pop, result 6 [4]
+pop, result 10 []
+10

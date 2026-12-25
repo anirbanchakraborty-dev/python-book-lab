@@ -1,0 +1,2 @@
+Rain -> Lamp -> Home -> end
+Rain -> Coast -> Lamp -> Home -> end

@@ -1,0 +1,8 @@
+0:Ida 1: 2: 3: 4: 5: 6:Leo 7:Omar
+0:Ida 1: 2: 3: 4: 5: 6:Leo 7:
+box 7 emptied, Ida found: False
+
+0:Ida 1: 2: 3: 4: 5: 6:Leo 7:(removed)
+Omar found: False Ida found: True
+pairs: 2
+Not here: 'Omar'

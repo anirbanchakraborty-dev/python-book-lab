@@ -1,0 +1,8 @@
+16 names
+  16 boxes: 6 collisions
+  32 boxes: 2 collisions
+  64 boxes: 2 collisions
+ 128 boxes: 2 collisions
+same letters, 128 boxes
+  text_hash:   1
+  add_letters: 5

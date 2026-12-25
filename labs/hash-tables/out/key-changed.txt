@@ -1,0 +1,4 @@
+{Seat(1, 2): 'Anna'} hash 102 found: True
+{Seat(1, 5): 'Anna'} hash 105 found: False
+Seat(1, 2) found: False
+in the list of keys: True

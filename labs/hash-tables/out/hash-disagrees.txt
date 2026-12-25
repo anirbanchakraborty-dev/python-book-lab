@@ -1,0 +1,5 @@
+equal: True
+same hash: False
+found in a list: True
+found in the dictionary: False
+entries for one tag: 2

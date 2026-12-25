@@ -1,0 +1,8 @@
+Anna leaves, 3 moved, ['Omar', 'Leo', 'Maya']
+Omar leaves, 2 moved, ['Leo', 'Maya']
+Leo leaves, 1 moved, ['Maya']
+Maya leaves, 0 moved, []
+
+   10 served,      45 moved
+  100 served,   4,950 moved
+1,000 served, 499,500 moved

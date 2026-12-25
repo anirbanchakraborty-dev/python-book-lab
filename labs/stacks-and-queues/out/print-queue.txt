@@ -1,0 +1,6 @@
+minute 0: letter, pages: 2, waited 0
+minute 2: tickets, pages: 3, waited 1
+minute 5: recipe, pages: 1, waited 3
+minute 6: nothing to print
+minute 9: map, pages: 2, waited 0
+minute 11: done

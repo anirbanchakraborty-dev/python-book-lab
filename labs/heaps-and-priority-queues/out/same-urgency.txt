@@ -1,0 +1,6 @@
+2 patients wait
+Traceback (most recent call last):
+  File "/Users/reader/programming/same_urgency.py", line 17, in <module>
+    heapq.heappush(waiting, (1, Patient("Maya")))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'Patient' and 'Patient'

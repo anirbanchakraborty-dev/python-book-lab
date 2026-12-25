@@ -1,0 +1,9 @@
+at 340: Rain, next at 580
+at 580: Lamp, next at 120
+at 120: Home, next at 0
+
+Coast is written at 260, and one address in Rain is changed
+at 340: Rain, next at 260
+at 260: Coast, next at 580
+at 580: Lamp, next at 120
+at 120: Home, next at 0

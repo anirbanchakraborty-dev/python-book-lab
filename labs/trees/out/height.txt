@@ -1,0 +1,12 @@
+no items
+height -1 same as the loop: True
+50
+height 0 same as the loop: True
+   50
+30    70
+height 1 same as the loop: True
+         50
+      30    70
+20
+   25
+height 3 same as the loop: True
