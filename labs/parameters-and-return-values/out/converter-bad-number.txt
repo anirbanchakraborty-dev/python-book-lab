@@ -1,0 +1,9 @@
+1  Distance, km to miles
+2  Weight, kg to pounds
+3  Temperature, Celsius to Fahrenheit
+Choice: 1
+Distance in km: far
+Traceback (most recent call last):
+  File "/Users/reader/programming/solutions/converter.py", line 31, in <module>
+    km = float(input("Distance in km: "))
+ValueError: could not convert string to float: 'far'

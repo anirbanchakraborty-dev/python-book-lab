@@ -1,0 +1,72 @@
+[[run]]
+name = "rooms"
+file = "rooms.py"
+
+[[run]]
+name = "ways"
+file = "ways.py"
+
+[[run]]
+name = "walk"
+file = "walk.py"
+talk = [["Which way? ", "east"], ["Which way? ", "west"], ["Which way? ", "north"], ["Which way? ", "north"]]
+
+[[run]]
+name = "walk-lost"
+file = "walk.py"
+talk = [["Which way? ", "west"]]
+
+[[run]]
+name = "win"
+file = "adventure.py"
+talk = [["Which way? ", "east"], ["Which way? ", "south"], ["Which way? ", "north"], ["Which way? ", "west"], ["Which way? ", "north"], ["Which way? ", "north"]]
+
+[[run]]
+name = "locked"
+file = "adventure.py"
+talk = [["Which way? ", "north"], ["Which way? ", "north"], ["Which way? ", "quit"]]
+
+[[run]]
+name = "no-way"
+file = "adventure.py"
+talk = [["Which way? ", "west"], ["Which way? ", "quit"]]
+
+[[run]]
+name = "unreadable"
+file = "adventure.py"
+talk = [["Which way? ", "up"], ["Which way? ", ""], ["Which way? ", " East "], ["Which way? ", "quit"]]
+
+[[run]]
+name = "library"
+file = "solutions/library.py"
+talk = [["Which way? ", "west"], ["Which way? ", "north"], ["Which way? ", "north"], ["Which way? ", "south"], ["Which way? ", "east"], ["Which way? ", "south"], ["Which way? ", "north"], ["Which way? ", "west"], ["Which way? ", "north"], ["Which way? ", "north"]]
+
+[[run]]
+name = "library-bad"
+file = "solutions/library.py"
+talk = [["Which way? ", "library"], ["Which way? ", "west"], ["Which way? ", "west"], ["Which way? ", "quit"]]
+
+[[run]]
+name = "locked-door"
+file = "solutions/locked_door.py"
+talk = [["Which way? ", "east"], ["Which way? ", "south"], ["Which way? ", "west"], ["Which way? ", "north"], ["Which way? ", "north"], ["Which way? ", "south"], ["Which way? ", "east"], ["Which way? ", "south"], ["Which way? ", "north"], ["Which way? ", "west"], ["Which way? ", "north"], ["Which way? ", "north"]]
+
+[[run]]
+name = "locked-door-bad"
+file = "solutions/locked_door.py"
+talk = [["Which way? ", "open"], ["Which way? ", "quit"]]
+
+[[run]]
+name = "move-limit-won"
+file = "solutions/move_limit.py"
+talk = [["8 left. Which way? ", "east"], ["7 left. Which way? ", "south"], ["6 left. Which way? ", "north"], ["5 left. Which way? ", "west"], ["4 left. Which way? ", "north"], ["3 left. Which way? ", "north"]]
+
+[[run]]
+name = "move-limit-lost"
+file = "solutions/move_limit.py"
+talk = [["8 left. Which way? ", "north"], ["7 left. Which way? ", "north"], ["7 left. Which way? ", "south"], ["6 left. Which way? ", "east"], ["5 left. Which way? ", "south"], ["4 left. Which way? ", "north"], ["3 left. Which way? ", "west"], ["2 left. Which way? ", "north"], ["1 left. Which way? ", "south"]]
+
+[[run]]
+name = "move-limit-bad"
+file = "solutions/move_limit.py"
+talk = [["8 left. Which way? ", "home"], ["8 left. Which way? ", "west"], ["8 left. Which way? ", "quit"]]

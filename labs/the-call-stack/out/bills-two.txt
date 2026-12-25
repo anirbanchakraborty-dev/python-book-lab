@@ -1,0 +1,11 @@
+People: 2
+Traceback (most recent call last):
+  File "/Users/reader/programming/bills.py", line 19, in <module>
+    print("Each pays", day_share(people))
+                       ~~~~~~~~~^^^^^^^^
+  File "/Users/reader/programming/bills.py", line 14, in day_share
+    dinner = share(90, people - 2)
+  File "/Users/reader/programming/bills.py", line 3, in share
+    return total // people
+           ~~~~~~^^~~~~~~~
+ZeroDivisionError: division by zero

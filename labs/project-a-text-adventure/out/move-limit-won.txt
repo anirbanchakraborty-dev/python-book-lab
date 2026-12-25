@@ -1,0 +1,14 @@
+You are in the hall. Ways lead north and east.
+8 left. Which way? east
+You are in the kitchen. Ways lead west and south.
+7 left. Which way? south
+You are in the cellar. A way leads north.
+You find a key and take it.
+6 left. Which way? north
+You are in the kitchen. Ways lead west and south.
+5 left. Which way? west
+You are in the hall. Ways lead north and east.
+4 left. Which way? north
+You are in the garden. A way leads south, and a gate north.
+3 left. Which way? north
+You are on the road, and free.

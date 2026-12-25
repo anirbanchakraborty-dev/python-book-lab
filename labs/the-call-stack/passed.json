@@ -1,0 +1,32 @@
+{
+  "files": {
+    "labs/the-call-stack/bills.py": "d74c4feeeab5e4f28509ae602e47b2882675cab53e4afc2c1065c31746b52c1e",
+    "labs/the-call-stack/entering.py": "dabf2caad8e4a43064c57fdd72fe5cff8b975d97ff01ede144ba5fc21645b09c",
+    "labs/the-call-stack/fails_deep.py": "f446e980c0c22a9bedcf204933e548bd257b57fed4cf2d4000e701b2ba0e2cc2",
+    "labs/the-call-stack/lab.toml": "28e1771e6f36cb5f2e2454abbb499cc5ec90e48e749045a88854975f75eeb051",
+    "labs/the-call-stack/marked.py": "e0104127155b698cfec60f70a706b9fb6036ed3ee622fe35469b7faa3a35f1a5",
+    "labs/the-call-stack/name_gone.py": "f7fe67079ee26b3f7a3195c0f21ca250014d50263fe4200d8e5dbaf56d727c40",
+    "labs/the-call-stack/one_after_another.py": "2b39ba21defc5cfe8850e1d3dad70468a23a3ec913f24dc95f7e5b20517dfee3",
+    "labs/the-call-stack/out/bills-none.txt": "56ac2953121ea0525ab964b39f88a1d5b9e280f7ff9d37ee891c717e6a6a369e",
+    "labs/the-call-stack/out/bills-two.txt": "1bfea63c4d69416ab49a61d80e9d86c18108301024529ac43ece405c487843a7",
+    "labs/the-call-stack/out/bills-word.txt": "a27810a4127bb0afb9c970fdc6ce1618b3e1385fc88e715badf897316df3776a",
+    "labs/the-call-stack/out/bills.txt": "656920ce47a26a8318a9559a436d18c255ed7635f32814e00e0f2856163caca3",
+    "labs/the-call-stack/out/entering.txt": "827e1be08a6646d961b14b1ff92d688617ab4b6ccad4960b25c7bc0ebf6d0590",
+    "labs/the-call-stack/out/fails-deep.txt": "db51983606eeff42955c2942a6171b4a24cdb93ed1e4f71ea688e3d96b669926",
+    "labs/the-call-stack/out/inside-out.txt": "c20725c37e5ecc701f85b539fb6457c83c4e863b5fd94c685a7798a3e188644c",
+    "labs/the-call-stack/out/last-in-first-out.txt": "668878267a0e34e7f0c0b524f95a933e1a381b356ccbbaec0b1fe20ff4f2f9cf",
+    "labs/the-call-stack/out/marked-shown.txt": "84c8b47255185fcb6a3768b3ef3e70904c0118d18cbdee7a48bf021b8a53cf7a",
+    "labs/the-call-stack/out/marked.txt": "e6c21e8d260fe71882debdb339d2402a2ca7648529bc2303f48649bce0380017",
+    "labs/the-call-stack/out/name-gone.txt": "da291a68d8bbd82a90e02c4a6faecac78fc909e2fd6a0d167de3913cc8987498",
+    "labs/the-call-stack/out/one-after-another.txt": "2fa323f25344d4d85c22c560c1bd38acad9e9656241c39a961f8e9f3758c62e9",
+    "labs/the-call-stack/out/parcel.txt": "f85a7f0186a98264f61cfc415d1b682296cb72baa10ceb9b95a307a77928830d",
+    "labs/the-call-stack/out/three-calls.txt": "cef9454c26d16759af63733a61ebf30c78497574099a324226a6d7e29be89406",
+    "labs/the-call-stack/out/value-kept.txt": "cfd9afc3130fc3e84bc879bee33b43b4e6013e7557d2ceff8353e8aafda37559",
+    "labs/the-call-stack/solutions/inside_out.py": "40682ed2c36873d73de5fc532f10e993cddbf03824fd05ad20243de19eb6aff7",
+    "labs/the-call-stack/solutions/last_in_first_out.py": "bccb84258fe1a733c67069a46b5636890c3b23003f19ca54428439627a0ac446",
+    "labs/the-call-stack/solutions/marked_shown.py": "d0268a1f17e725bc260d6c136cd975117b595397647a9affbc13b62a3a32e773",
+    "labs/the-call-stack/solutions/parcel.py": "b971c04981e67ba583ccedafd31e3c204e67859127f7dc6ccaf5785b7df67040",
+    "labs/the-call-stack/three_calls.py": "f734eed14543b7ed5e51dec6b949a69675b8d54d43ec2011505b1d0057a292ff",
+    "labs/the-call-stack/value_kept.py": "90d95d3044da586305dee4005b49a26b72fa4f2e58043d8280ee8c25fc30c96f"
+  }
+}

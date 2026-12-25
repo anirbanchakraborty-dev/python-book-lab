@@ -1,0 +1,3 @@
+Adults: 2
+Children: 3
+Seats: 5

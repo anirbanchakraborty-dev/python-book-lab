@@ -1,0 +1,2 @@
+first is 25
+Both orders: 60

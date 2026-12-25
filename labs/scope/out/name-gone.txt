@@ -1,0 +1,6 @@
+inside: 42
+Traceback (most recent call last):
+  File "/Users/reader/programming/name_gone.py", line 8, in <module>
+    print("outside:", order_total)
+                      ^^^^^^^^^^^
+NameError: name 'order_total' is not defined

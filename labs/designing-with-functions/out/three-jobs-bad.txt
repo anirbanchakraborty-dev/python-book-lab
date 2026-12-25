@@ -1,0 +1,8 @@
+Price: eighty
+Please type a whole number, 0 or more.
+Price: 80
+Tip in percent: 15
+People: 0
+Please type a whole number, 1 or more.
+People: 4
+Each pays 23.00

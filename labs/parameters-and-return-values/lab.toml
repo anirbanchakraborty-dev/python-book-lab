@@ -1,0 +1,104 @@
+[[run]]
+name = "temperatures"
+file = "temperatures.py"
+
+[[run]]
+name = "table"
+file = "table.py"
+
+[[run]]
+name = "by-name"
+file = "by_name.py"
+
+[[run]]
+name = "default-value"
+file = "default_value.py"
+
+[[run]]
+name = "must-be-named"
+file = "must_be_named.py"
+
+[[run]]
+name = "not-named"
+file = "not_named.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "must-not-be-named"
+file = "must_not_be_named.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "missing-argument"
+file = "missing_argument.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "return-ends"
+file = "return_ends.py"
+
+[[run]]
+name = "ask"
+file = "ask.py"
+talk = [["Adults: ", "2"], ["Children: ", "3"]]
+
+[[run]]
+name = "ask-bad"
+file = "ask.py"
+talk = [["Adults: ", "two"], ["Adults: ", "2"], ["Children: ", ""], ["Children: ", "3"]]
+
+[[run]]
+name = "print-not-return"
+file = "print_not_return.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "print-repaired"
+file = "print_repaired.py"
+
+[[run]]
+name = "tax"
+file = "solutions/tax.py"
+
+[[run]]
+name = "largest"
+file = "solutions/largest.py"
+
+[[run]]
+name = "mean"
+file = "solutions/mean.py"
+
+[[run]]
+name = "month"
+file = "solutions/month.py"
+
+[[run]]
+name = "converter-distance"
+file = "solutions/converter.py"
+talk = [["Choice: ", "1"], ["Distance in km: ", "42.195"]]
+
+[[run]]
+name = "converter-weight"
+file = "solutions/converter.py"
+talk = [["Choice: ", "2"], ["Weight in kg: ", "70"]]
+
+[[run]]
+name = "converter-temperature"
+file = "solutions/converter.py"
+talk = [["Choice: ", "3"], ["Temperature in degrees Celsius: ", "-40"]]
+
+[[run]]
+name = "converter-bad-choice"
+file = "solutions/converter.py"
+talk = [["Choice: ", "4"]]
+
+[[run]]
+name = "converter-bad-number"
+file = "solutions/converter.py"
+talk = [["Choice: ", "1"], ["Distance in km: ", "far"]]
+exit = 1
+match = "latest"

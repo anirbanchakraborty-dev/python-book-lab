@@ -1,0 +1,6 @@
+first line of the program
+after the definition
+inside greet
+between the calls
+inside greet
+last line of the program

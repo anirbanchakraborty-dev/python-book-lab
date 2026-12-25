@@ -1,0 +1,5 @@
+People: two
+Traceback (most recent call last):
+  File "/Users/reader/programming/bills.py", line 18, in <module>
+    people = int(input("People: "))
+ValueError: invalid literal for int() with base 10: 'two'

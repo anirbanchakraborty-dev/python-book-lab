@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/column_wrong.py", line 7, in <module>
+    assert column_of(3, 5) == 7
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError

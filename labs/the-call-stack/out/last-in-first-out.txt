@@ -1,0 +1,6 @@
+box open
+bag open
+purse open
+purse closed
+bag closed
+box closed

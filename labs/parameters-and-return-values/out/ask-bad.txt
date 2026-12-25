@@ -1,0 +1,7 @@
+Adults: two
+Please type a whole number.
+Adults: 2
+Children: 
+Please type a whole number.
+Children: 3
+Seats: 5

@@ -1,0 +1,8 @@
+25
+first is None
+35
+Traceback (most recent call last):
+  File "/Users/reader/programming/print_not_return.py", line 9, in <module>
+    print("Both orders:", first + second)
+                          ~~~~~~^~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'NoneType'

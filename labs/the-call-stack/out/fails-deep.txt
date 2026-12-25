@@ -1,0 +1,13 @@
+Window table 15.0
+Traceback (most recent call last):
+  File "/Users/reader/programming/fails_deep.py", line 19, in <module>
+    print_share("Corner table", 0)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/reader/programming/fails_deep.py", line 14, in print_share
+    each = table_share(54, 6, people)
+  File "/Users/reader/programming/fails_deep.py", line 9, in table_share
+    return share(bill, people)
+  File "/Users/reader/programming/fails_deep.py", line 3, in share
+    return total / people
+           ~~~~~~^~~~~~~~
+ZeroDivisionError: division by zero

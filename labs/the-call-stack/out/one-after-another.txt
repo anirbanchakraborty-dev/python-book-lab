@@ -1,0 +1,7 @@
+enter two_halves
+    enter half: number 6
+    leave half: returns 3
+    enter half: number 10
+    leave half: returns 5
+leave two_halves: left 3 right 5
+8

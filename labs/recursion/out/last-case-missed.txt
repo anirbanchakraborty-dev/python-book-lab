@@ -1,0 +1,13 @@
+True
+Traceback (most recent call last):
+  File "/Users/reader/programming/last_case_missed.py", line 9, in <module>
+    print(is_even(7))
+          ~~~~~~~^^^
+  File "/Users/reader/programming/last_case_missed.py", line 5, in is_even
+    return is_even(number - 2)
+  File "/Users/reader/programming/last_case_missed.py", line 5, in is_even
+    return is_even(number - 2)
+  File "/Users/reader/programming/last_case_missed.py", line 5, in is_even
+    return is_even(number - 2)
+  [Previous line repeated 996 more times]
+RecursionError: maximum recursion depth exceeded

@@ -1,0 +1,6 @@
+add_doubles: first 3 second 5
+    double: number 3 result 6
+add_doubles: left 6
+    double: number 5 result 10
+add_doubles: right 10
+16

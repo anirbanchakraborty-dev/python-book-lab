@@ -1,0 +1,73 @@
+[[run]]
+name = "three-calls"
+file = "three_calls.py"
+
+[[run]]
+name = "entering"
+file = "entering.py"
+
+[[run]]
+name = "one-after-another"
+file = "one_after_another.py"
+
+[[run]]
+name = "fails-deep"
+file = "fails_deep.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "name-gone"
+file = "name_gone.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "value-kept"
+file = "value_kept.py"
+
+[[run]]
+name = "marked"
+file = "marked.py"
+
+[[run]]
+name = "bills"
+file = "bills.py"
+talk = [["People: ", "5"]]
+
+[[run]]
+name = "bills-none"
+file = "bills.py"
+talk = [["People: ", "0"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "bills-two"
+file = "bills.py"
+talk = [["People: ", "2"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "bills-word"
+file = "bills.py"
+talk = [["People: ", "two"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "marked-shown"
+file = "solutions/marked_shown.py"
+
+[[run]]
+name = "last-in-first-out"
+file = "solutions/last_in_first_out.py"
+
+[[run]]
+name = "inside-out"
+file = "solutions/inside_out.py"
+
+[[run]]
+name = "parcel"
+file = "solutions/parcel.py"

@@ -1,0 +1,65 @@
+[[run]]
+name = "two-totals"
+file = "two_totals.py"
+
+[[run]]
+name = "name-gone"
+file = "name_gone.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "constant"
+file = "constant.py"
+
+[[run]]
+name = "fresh-each-call"
+file = "fresh_each_call.py"
+
+[[run]]
+name = "parameter-is-local"
+file = "parameter_is_local.py"
+
+[[run]]
+name = "no-new-scope"
+file = "no_new_scope.py"
+
+[[run]]
+name = "unbound"
+file = "unbound.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "with-global"
+file = "with_global.py"
+
+[[run]]
+name = "in-and-out"
+file = "in_and_out.py"
+
+[[run]]
+name = "predict-one"
+file = "solutions/predict_one.py"
+
+[[run]]
+name = "predict-two"
+file = "solutions/predict_two.py"
+
+[[run]]
+name = "repaired"
+file = "solutions/repaired.py"
+
+[[run]]
+name = "parking"
+file = "solutions/parking.py"
+
+[[run]]
+name = "bank"
+file = "solutions/bank.py"
+talk = [["in, out or stop: ", "in"], ["Amount: ", "80"], ["in, out or stop: ", "out"], ["Amount: ", "30"], ["in, out or stop: ", "out"], ["Amount: ", "60"], ["in, out or stop: ", "stop"]]
+
+[[run]]
+name = "bank-bad"
+file = "solutions/bank.py"
+talk = [["in, out or stop: ", "in"], ["Amount: ", "lots"], ["Amount: ", "80"], ["in, out or stop: ", "up"], ["in, out or stop: ", "stop"]]

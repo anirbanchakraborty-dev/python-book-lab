@@ -1,0 +1,14 @@
+Item, or Enter to finish: Bread
+Price in cents: 3.10
+Please type a whole number.
+Price in cents: 310
+How many: one
+Please type a whole number.
+How many: 1
+Item, or Enter to finish: 
+
+       Corner Shop        
+--------------------------
+Bread           1     3.10
+--------------------------
+Total                 3.10

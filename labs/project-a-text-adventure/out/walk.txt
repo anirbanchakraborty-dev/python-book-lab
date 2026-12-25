@@ -1,0 +1,9 @@
+You are in the hall. Ways lead north and east.
+Which way? east
+You are in the kitchen. Ways lead west and south.
+Which way? west
+You are in the hall. Ways lead north and east.
+Which way? north
+You are in the garden. A way leads south, and a gate north.
+Which way? north
+You are on the road, and free.

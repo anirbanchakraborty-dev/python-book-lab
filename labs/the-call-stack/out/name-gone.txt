@@ -1,0 +1,6 @@
+22
+Traceback (most recent call last):
+  File "/Users/reader/programming/name_gone.py", line 8, in <module>
+    print(before_tax)
+          ^^^^^^^^^^
+NameError: name 'before_tax' is not defined

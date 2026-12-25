@@ -1,0 +1,7 @@
+start
+walk to the door
+knock
+knock
+wait
+knock
+end

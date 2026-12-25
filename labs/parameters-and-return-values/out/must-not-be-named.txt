@@ -1,0 +1,6 @@
+144
+Traceback (most recent call last):
+  File "/Users/reader/programming/must_not_be_named.py", line 7, in <module>
+    print(square(number=12))
+          ~~~~~~^^^^^^^^^^^
+TypeError: square() got some positional-only arguments passed as keyword arguments: 'number'

@@ -1,0 +1,6 @@
+1  Distance, km to miles
+2  Weight, kg to pounds
+3  Temperature, Celsius to Fahrenheit
+Choice: 2
+Weight in kg: 70
+70.0 kg is 154.3 pounds

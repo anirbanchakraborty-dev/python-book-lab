@@ -1,0 +1,9 @@
+You are in the hall. Ways lead north, east and west.
+Which way? library
+Please type north, south, east, west or quit.
+Which way? west
+You are in the library. Ways lead east and north.
+Which way? west
+There is no way there.
+Which way? quit
+You sit down and wait for morning.

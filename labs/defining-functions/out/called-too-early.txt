@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/called_too_early.py", line 1, in <module>
+    print_heading()
+    ^^^^^^^^^^^^^
+NameError: name 'print_heading' is not defined

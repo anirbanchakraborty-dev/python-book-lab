@@ -1,0 +1,11 @@
+in, out or stop: in
+Amount: 80
+Balance: 80
+in, out or stop: out
+Amount: 30
+Balance: 50
+in, out or stop: out
+Amount: 60
+There is not enough money.
+Balance: 50
+in, out or stop: stop

@@ -1,0 +1,8 @@
+enter print_order: name Tea price 4 count 5
+    enter order_price: price 4 count 5
+        enter add_tax: price 20
+        leave add_tax: tax 2 returns 22
+    leave order_price: before_tax 20 returns 22
+Tea 22
+leave print_order: total 22
+done

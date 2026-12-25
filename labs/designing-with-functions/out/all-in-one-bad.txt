@@ -1,0 +1,11 @@
+Price: 80
+Tip in percent: 15
+People: 0
+Traceback (most recent call last):
+  File "/Users/reader/programming/all_in_one.py", line 10, in <module>
+    bill()
+    ~~~~^^
+  File "/Users/reader/programming/all_in_one.py", line 7, in bill
+    print(f"Each pays {total / people:.2f}")
+                       ~~~~~~^~~~~~~~
+ZeroDivisionError: division by zero

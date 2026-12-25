@@ -1,0 +1,4 @@
+True False False True
+29
+28
+Days in 2027: 365

@@ -1,0 +1,4 @@
+Price: 80
+Tip in percent: 15
+People: 4
+Each pays 23.00

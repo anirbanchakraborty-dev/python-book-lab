@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/missing_argument.py", line 6, in <module>
+    print(seconds(2))
+          ~~~~~~~^^^
+TypeError: seconds() missing 1 required positional argument: 'minutes'

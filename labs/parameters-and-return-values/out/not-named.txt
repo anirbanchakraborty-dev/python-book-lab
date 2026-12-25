@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/not_named.py", line 9, in <module>
+    print(ticket_price(30, True))
+          ~~~~~~~~~~~~^^^^^^^^^^
+TypeError: ticket_price() takes 1 positional argument but 2 were given

@@ -1,0 +1,5 @@
+You are in the hall. Ways lead north and east.
+Which way? open
+Please type north, south, east, west or quit.
+Which way? quit
+You sit down and wait for morning.

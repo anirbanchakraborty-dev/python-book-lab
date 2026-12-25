@@ -1,0 +1,27 @@
+You are in the hall. Ways lead north and east.
+Which way? east
+You are in the kitchen. A way leads west, and a door south.
+Which way? south
+The cellar door is locked. It needs a small key.
+Which way? west
+You are in the hall. Ways lead north and east.
+Which way? north
+You are in the garden. A way leads south, and a gate north.
+You find a small key and take it.
+Which way? north
+The gate is locked. It needs a large key.
+Which way? south
+You are in the hall. Ways lead north and east.
+Which way? east
+You are in the kitchen. A way leads west, and a door south.
+Which way? south
+You are in the cellar. A way leads north.
+You find a large key and take it.
+Which way? north
+You are in the kitchen. A way leads west, and a door south.
+Which way? west
+You are in the hall. Ways lead north and east.
+Which way? north
+You are in the garden. A way leads south, and a gate north.
+Which way? north
+You are on the road, and free.

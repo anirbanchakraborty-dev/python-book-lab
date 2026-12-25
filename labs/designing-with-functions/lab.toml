@@ -1,0 +1,91 @@
+[[run]]
+name = "page-plan"
+file = "page_plan.py"
+
+[[run]]
+name = "page-heading"
+file = "page_heading.py"
+
+[[run]]
+name = "column"
+file = "column.py"
+
+[[run]]
+name = "column-wrong"
+file = "column_wrong.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "page-31-friday"
+file = "month_page.py"
+talk = [["Month: ", "January 2027"], ["Number of days: ", "31"], ["First weekday, 1 for Monday: ", "5"]]
+
+[[run]]
+name = "page-28-monday"
+file = "month_page.py"
+talk = [["Month: ", "February 2027"], ["Number of days: ", "28"], ["First weekday, 1 for Monday: ", "1"]]
+
+[[run]]
+name = "page-30-sunday"
+file = "month_page.py"
+talk = [["Month: ", "November 2026"], ["Number of days: ", "30"], ["First weekday, 1 for Monday: ", "7"]]
+
+[[run]]
+name = "page-bad"
+file = "month_page.py"
+talk = [["Month: ", "February 2027"], ["Number of days: ", "27"], ["Number of days: ", "28"], ["First weekday, 1 for Monday: ", "Monday"], ["First weekday, 1 for Monday: ", "1"]]
+
+[[run]]
+name = "all-in-one"
+file = "all_in_one.py"
+talk = [["Price: ", "80"], ["Tip in percent: ", "15"], ["People: ", "4"]]
+
+[[run]]
+name = "all-in-one-bad"
+file = "all_in_one.py"
+talk = [["Price: ", "80"], ["Tip in percent: ", "15"], ["People: ", "0"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "three-jobs"
+file = "three_jobs.py"
+talk = [["Price: ", "80"], ["Tip in percent: ", "15"], ["People: ", "4"]]
+
+[[run]]
+name = "three-jobs-bad"
+file = "three_jobs.py"
+talk = [["Price: ", "eighty"], ["Price: ", "80"], ["Tip in percent: ", "15"], ["People: ", "0"], ["People: ", "4"]]
+
+[[run]]
+name = "sunday-first"
+file = "solutions/sunday_first.py"
+
+[[run]]
+name = "receipt-plan"
+file = "solutions/receipt_plan.py"
+
+[[run]]
+name = "receipt"
+file = "solutions/receipt.py"
+talk = [["Item, or Enter to finish: ", "Apples"], ["Price in cents: ", "240"], ["How many: ", "2"], ["Item, or Enter to finish: ", "Bread"], ["Price in cents: ", "310"], ["How many: ", "1"], ["Item, or Enter to finish: ", "Matches"], ["Price in cents: ", "5"], ["How many: ", "1"], ["Item, or Enter to finish: ", ""]]
+
+[[run]]
+name = "receipt-bad"
+file = "solutions/receipt.py"
+talk = [["Item, or Enter to finish: ", "Bread"], ["Price in cents: ", "3.10"], ["Price in cents: ", "310"], ["How many: ", "one"], ["How many: ", "1"], ["Item, or Enter to finish: ", ""]]
+
+[[run]]
+name = "seating"
+file = "solutions/seating.py"
+talk = [["Rows: ", "3"], ["Seats in a row: ", "4"], ["Taken seats, such as 1A 2C: ", "1a 2C 3D"]]
+
+[[run]]
+name = "seating-bad"
+file = "solutions/seating.py"
+talk = [["Rows: ", "0"], ["Rows: ", "2"], ["Seats in a row: ", "ten"], ["Seats in a row: ", "7"], ["Seats in a row: ", "3"], ["Taken seats, such as 1A 2C: ", "9Z"]]
+
+[[run]]
+name = "three-months"
+file = "solutions/three_months.py"

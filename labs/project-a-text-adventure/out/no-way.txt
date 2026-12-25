@@ -1,0 +1,5 @@
+You are in the hall. Ways lead north and east.
+Which way? west
+There is no way there.
+Which way? quit
+You sit down and wait for morning.

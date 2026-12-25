@@ -1,0 +1,7 @@
+You are in the hall. Ways lead north and east.
+8 left. Which way? home
+Please type north, south, east, west or quit.
+8 left. Which way? west
+There is no way there.
+8 left. Which way? quit
+You sit down and wait for morning.

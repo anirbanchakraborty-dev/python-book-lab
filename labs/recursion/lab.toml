@@ -1,0 +1,63 @@
+[[run]]
+name = "digits"
+file = "digits.py"
+
+[[run]]
+name = "digits-shown"
+file = "digits_shown.py"
+
+[[run]]
+name = "digits-loop"
+file = "digits_loop.py"
+
+[[run]]
+name = "countdown"
+file = "countdown.py"
+
+[[run]]
+name = "countdown-loop"
+file = "countdown_loop.py"
+
+[[run]]
+name = "no-last-case"
+file = "no_last_case.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "last-case-missed"
+file = "last_case_missed.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "fibonacci"
+file = "fibonacci.py"
+
+[[run]]
+name = "fibonacci-loop"
+file = "fibonacci_loop.py"
+
+[[run]]
+name = "factorial"
+file = "solutions/factorial.py"
+
+[[run]]
+name = "backwards"
+file = "solutions/backwards.py"
+
+[[run]]
+name = "palindrome"
+file = "solutions/palindrome.py"
+
+[[run]]
+name = "hanoi"
+file = "solutions/hanoi.py"
+
+[[run]]
+name = "hanoi-count"
+file = "solutions/hanoi_count.py"
+
+[[run]]
+name = "last-case-repaired"
+file = "last_case_repaired.py"

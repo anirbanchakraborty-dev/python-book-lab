@@ -1,0 +1,13 @@
+Rows: 0
+Please type a whole number from 1 to 20.
+Rows: 2
+Seats in a row: ten
+Please type a whole number from 1 to 6.
+Seats in a row: 7
+Please type a whole number from 1 to 6.
+Seats in a row: 3
+Taken seats, such as 1A 2C: 9Z
+
+  1A  1B  1C
+  2A  2B  2C
+Free seats: 6

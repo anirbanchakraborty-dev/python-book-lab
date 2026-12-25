@@ -1,0 +1,65 @@
+[[run]]
+name = "heading"
+file = "heading.py"
+
+[[run]]
+name = "order"
+file = "order.py"
+
+[[run]]
+name = "never-called"
+file = "never_called.py"
+
+[[run]]
+name = "docstring"
+file = "docstring.py"
+
+[[run]]
+name = "in-a-loop"
+file = "in_a_loop.py"
+
+[[run]]
+name = "calls-another"
+file = "calls_another.py"
+
+[[run]]
+name = "fails-inside"
+file = "fails_inside.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "no-parentheses"
+file = "no_parentheses.py"
+
+[[run]]
+name = "called-too-early"
+file = "called_too_early.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"
+
+[[run]]
+name = "repaired"
+file = "solutions/repaired.py"
+
+[[run]]
+name = "triangles"
+file = "solutions/triangles.py"
+
+[[run]]
+name = "receipt"
+file = "solutions/receipt.py"
+
+[[run]]
+name = "menu"
+file = "solutions/menu.py"
+talk = [["Choice: ", "2"]]
+
+[[run]]
+name = "menu-bad"
+file = "solutions/menu.py"
+talk = [["Choice: ", "weight"], ["Choice: ", "4"], ["Choice: ", "3"]]

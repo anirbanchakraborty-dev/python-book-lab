@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/unbound.py", line 9, in <module>
+    add_order(42)
+    ~~~~~~~~~^^^^
+  File "/Users/reader/programming/unbound.py", line 6, in add_order
+    total = total + price
+            ^^^^^
+UnboundLocalError: cannot access local variable 'total' where it is not associated with a value

@@ -1,0 +1,7 @@
+enter double: number 3
+leave double: returns 6
+enter double: number 6
+leave double: returns 12
+enter double: number 12
+leave double: returns 24
+24

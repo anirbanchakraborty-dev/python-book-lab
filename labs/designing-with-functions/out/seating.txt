@@ -1,0 +1,8 @@
+Rows: 3
+Seats in a row: 4
+Taken seats, such as 1A 2C: 1a 2C 3D
+
+  --  1B  1C  1D
+  2A  2B  --  2D
+  3A  3B  3C  --
+Free seats: 9

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/no_last_case.py", line 6, in <module>
+    print(digit_sum(4073))
+          ~~~~~~~~~^^^^^^
+  File "/Users/reader/programming/no_last_case.py", line 3, in digit_sum
+    return number % 10 + digit_sum(number // 10)
+                         ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/reader/programming/no_last_case.py", line 3, in digit_sum
+    return number % 10 + digit_sum(number // 10)
+                         ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/reader/programming/no_last_case.py", line 3, in digit_sum
+    return number % 10 + digit_sum(number // 10)
+                         ~~~~~~~~~^^^^^^^^^^^^^^
+  [Previous line repeated 996 more times]
+RecursionError: maximum recursion depth exceeded

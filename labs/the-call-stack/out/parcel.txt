@@ -1,0 +1,9 @@
+enter parcel_price: kg 1 express False
+    enter weight_price: kg 1
+    leave weight_price: returns 4
+leave parcel_price: returns 4
+enter parcel_price: kg 5 express True
+    enter weight_price: kg 5
+    leave weight_price: returns 9
+leave parcel_price: returns 18
+22

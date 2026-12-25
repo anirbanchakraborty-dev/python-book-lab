@@ -1,0 +1,9 @@
+Corner Shop
+Traceback (most recent call last):
+  File "/Users/reader/programming/fails_inside.py", line 8, in <module>
+    print_total()
+    ~~~~~~~~~~~^^
+  File "/Users/reader/programming/fails_inside.py", line 4, in print_total
+    print("Total:", prize * 3)
+                    ^^^^^
+NameError: name 'prize' is not defined. Did you mean: 'price'?

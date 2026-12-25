@@ -1,0 +1,3 @@
+Apples: 2.40 per kg
+Eggs: 3.60 per dozen
+Milk: 1.10 per liter

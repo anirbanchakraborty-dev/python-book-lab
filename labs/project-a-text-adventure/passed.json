@@ -1,0 +1,27 @@
+{
+  "files": {
+    "labs/project-a-text-adventure/adventure.py": "97c2fd87f9a45aecccd326ceaa573227c481c9afa558a0fdc4ce26641468a2f3",
+    "labs/project-a-text-adventure/lab.toml": "2f8a5fa76b66b33df82182b4b6b8113381a5197295f32f48a7d2a2aad93beed8",
+    "labs/project-a-text-adventure/out/library-bad.txt": "7268e49f3c6f541dde1ad2e744cc3d09678369f903eea4116d3f4e4bb7059d5e",
+    "labs/project-a-text-adventure/out/library.txt": "09c541c669e6237d12d1a0d2760095b9a93ba5e51a1b8f065d7dcf99837a6f07",
+    "labs/project-a-text-adventure/out/locked-door-bad.txt": "104e52628cc1990669ec7bdff0a3c14d04cb1cd5ab41493dd785e76812bf0535",
+    "labs/project-a-text-adventure/out/locked-door.txt": "217a51712a02eb85e33409a51a70be10e35d91565a31a2352f6881a49f80d617",
+    "labs/project-a-text-adventure/out/locked.txt": "c5250d4c00791713cd436dcb5a16d1e5d0012dde7bbf0c3717c9f8d326c19420",
+    "labs/project-a-text-adventure/out/move-limit-bad.txt": "09ec2201541ed8e8096f5cc0a0fb515b075d30965913fd75d0156e5405630905",
+    "labs/project-a-text-adventure/out/move-limit-lost.txt": "30d567dd300a4b98d7cf206838024b9cc7de43a6c67e6314bab6562f6d6f540a",
+    "labs/project-a-text-adventure/out/move-limit-won.txt": "60fbb8fae0bb345e6c3a12d7611c5575a6fcc79ea68cf14acc0f86c94290f9d0",
+    "labs/project-a-text-adventure/out/no-way.txt": "2961fb0cc246790a03fb815ffb51c92b3b4ae079de1554a83dac917bc3473ebf",
+    "labs/project-a-text-adventure/out/rooms.txt": "4ef293e374b428ea092954001d1af187d345ee21adb622b4be9bf773fd7da5fe",
+    "labs/project-a-text-adventure/out/unreadable.txt": "7e38346f126d7d631c22803fda173478431452df67d72290c15245955be4b71c",
+    "labs/project-a-text-adventure/out/walk-lost.txt": "2404843d148d27f43b80222915081a8d83525f38edb50e8b546ca0104574d7ef",
+    "labs/project-a-text-adventure/out/walk.txt": "044a07f4f6d89de552304f6537892097734683306f3fa47bc69574fdc533b5eb",
+    "labs/project-a-text-adventure/out/ways.txt": "b8c2f69e65e5c8b4af6588f28594f70b05bcea6345ccc6c97e4674d2ce4d3c5d",
+    "labs/project-a-text-adventure/out/win.txt": "82ee45d04bf354b6f48811523d360f924db5ca4cf219c14b47fdd35edb019c9f",
+    "labs/project-a-text-adventure/rooms.py": "fe4e8130a8b3afb752643ad987688127e00f8000ed36e81e3590b793bffef28e",
+    "labs/project-a-text-adventure/solutions/library.py": "23cf9b718bfcd13580298ddf5ecd8cdaad8cd3a9d40ee7dde3c5f434604b2aa9",
+    "labs/project-a-text-adventure/solutions/locked_door.py": "ad99f6ef7892a1c4ddf8887238c6ac3238c0002bdcde81c73f331b2d583e34d3",
+    "labs/project-a-text-adventure/solutions/move_limit.py": "9b9fb020fc1e9a777f4711d60073adf9a020ab7ce8af38c58ec4ef65884ef26e",
+    "labs/project-a-text-adventure/walk.py": "1a1df6bd1117698fa19a295d8066e32b6b66617f57203accaf5f3ec8a4fb0fd1",
+    "labs/project-a-text-adventure/ways.py": "788b32c031bafc28199515265b55691e894f46182a5df01a240828397af835cb"
+  }
+}

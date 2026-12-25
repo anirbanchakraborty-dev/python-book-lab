@@ -1,0 +1,6 @@
+1  Distance, km to miles
+2  Weight, kg to pounds
+3  Temperature, Celsius to Fahrenheit
+Choice: 3
+Temperature in degrees Celsius: -40
+-40.0 C is -40.0 F

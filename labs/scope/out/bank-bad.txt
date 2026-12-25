@@ -1,0 +1,9 @@
+in, out or stop: in
+Amount: lots
+Please type a whole number.
+Amount: 80
+Balance: 80
+in, out or stop: up
+Please type in, out or stop.
+Balance: 80
+in, out or stop: stop

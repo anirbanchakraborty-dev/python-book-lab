@@ -1,0 +1,7 @@
+disc 1: A to C
+disc 2: A to B
+disc 1: C to B
+disc 3: A to C
+disc 1: B to A
+disc 2: B to C
+disc 1: A to C
