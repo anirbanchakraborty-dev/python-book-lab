@@ -2,7 +2,7 @@ import math
 
 
 def area(width: float, height: float) -> float:
-    """Return the area of a room, in square metres."""
+    """Return the area of a room, in square meters."""
     return width * height
 
 

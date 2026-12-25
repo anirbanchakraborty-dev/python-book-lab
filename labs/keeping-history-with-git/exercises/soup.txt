@@ -2,7 +2,7 @@
 Soup for 4
 3 carrots
 1 onion
-1 litre of water
+1 liter of water
 Cook for 20 minutes.
 .
 = cd recipe

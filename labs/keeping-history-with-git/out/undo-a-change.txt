@@ -2,27 +2,27 @@ $ cat soup.txt
 Soup for 4
 5 carrots
 2 onions
-1 litre of water
+1 liter of water
 Cook for 35 minutes.
 $ git log --oneline
-5a0c4d0 Use two onions
-5a5581a Cook the soup longer
-cca7df7 Use more carrots
-4364337 Write down the soup
+a62a88b Use two onions
+72f3afa Cook the soup longer
+dc6019b Use more carrots
+a7657e6 Write down the soup
 $ git revert --no-edit HEAD~1
 Auto-merging soup.txt
-[main f4c72e4] Revert "Cook the soup longer"
+[main 7173f6e] Revert "Cook the soup longer"
  Date: Thu Mar 11 10:05:00 2027 +0000
  1 file changed, 1 insertion(+), 1 deletion(-)
 $ cat soup.txt
 Soup for 4
 5 carrots
 2 onions
-1 litre of water
+1 liter of water
 Cook for 20 minutes.
 $ git log --oneline
-f4c72e4 Revert "Cook the soup longer"
-5a0c4d0 Use two onions
-5a5581a Cook the soup longer
-cca7df7 Use more carrots
-4364337 Write down the soup
+7173f6e Revert "Cook the soup longer"
+a62a88b Use two onions
+72f3afa Cook the soup longer
+dc6019b Use more carrots
+a7657e6 Write down the soup
