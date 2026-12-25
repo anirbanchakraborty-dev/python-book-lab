@@ -1,0 +1,9 @@
+called, and nothing has run yet: generator
+    put the first egg in
+next() gives egg 1
+the function waits at its first yield
+    put the second egg in
+next() gives egg 2
+the function waits at its second yield
+    turn the water off
+next() gives nothing, the function has ended

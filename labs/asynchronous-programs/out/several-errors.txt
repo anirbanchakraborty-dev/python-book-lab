@@ -1,0 +1,3 @@
+the slow task is cancelled
+a wrong value: (ValueError("could not convert string to float: 'free'"),)
+a missing key: (KeyError('bank'),)

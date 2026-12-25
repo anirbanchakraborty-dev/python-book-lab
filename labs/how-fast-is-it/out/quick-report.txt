@@ -1,0 +1,3 @@
+same names, same order: True
+slow_customers: 52.03 ms
+quick_customers: 0.53 ms

@@ -1,0 +1,9 @@
+cup = Cup()                  1
+mug = cup                    2
+shelf = [cup, cup]           4
+shelf.pop()                  3
+del mug                      2
+shelf.clear()                1
+cup = None
+    the cup is freed
+the next line runs

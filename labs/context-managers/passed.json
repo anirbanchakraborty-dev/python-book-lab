@@ -1,0 +1,31 @@
+{
+  "files": {
+    "labs/context-managers/from_a_generator.py": "2fbf199443cc9d2eeaefe44cb126e441d2cb48152ef00c7e23585e205fd1abf2",
+    "labs/context-managers/hides_error.py": "7754277886623011eb4a2a9f950f9850b5b62121eaee979cfce04fad67c224dd",
+    "labs/context-managers/hides_error_repaired.py": "8cd6e47dce264d74e9bf3186844b0c9b5cbbe7c0db217faaeb469db5520c8b12",
+    "labs/context-managers/lab.toml": "5834ba75b4c6b8e53845d57a3f92cea44d794a67073fbd1f7f124617d1284ca8",
+    "labs/context-managers/out/complete-file.txt": "32333edcd73ae334e629b9b62fc29d1a9b8ee4783ebe12914b175419e882b994",
+    "labs/context-managers/out/from-a-generator.txt": "ba2f02d99fa61d1a94d38b93cb261a9cb354d32e4c1198bb7f9c55c87a55fafc",
+    "labs/context-managers/out/hides-error-repaired.txt": "e360ffd42514a9765a3dc22b20d412e25dd7a7925b0073f41031b947449cd2a1",
+    "labs/context-managers/out/hides-error.txt": "124b480c4ec36fa3769274fe7b47219ed10e711881da8c312bd3c831cfc5cb3f",
+    "labs/context-managers/out/indented.txt": "cdb7fb0f9d33fc31e3c83825a0665a43ad7ccd061a2d892d8e7edbcc72d08030",
+    "labs/context-managers/out/only-these.txt": "f7be56aaf1e5f7930f35d254d11148ea4ddcc7705dda52c76de56547683767c0",
+    "labs/context-managers/out/ready-made.txt": "4e65b58325fa2eb3db9a89466d8a6384c1cbcffd2679ff56418e5475f02224c2",
+    "labs/context-managers/out/setting.txt": "4dd7265a6e06c3251914c718df0b124cde4e50cec2e74bc5e7475f95d7f1adeb",
+    "labs/context-managers/out/several.txt": "c2396618631a962053dbe225901c03993d1c99db0940393b6fbcdcf91402aed7",
+    "labs/context-managers/out/timed-block.txt": "a2c8512c838e36dc5a65008e7d5f873d8c87e78f33659defa783a1ea5e052ea3",
+    "labs/context-managers/out/with-and-finally.txt": "396a08348e769151a2be0e4b6b9afaa5dc2745e2398f9977aec8cec997fcd3d1",
+    "labs/context-managers/out/without-finally.txt": "b9be81d5db7475dfdeb7d1b8e082e34becb54e91518b6e67678b1bbceac45165",
+    "labs/context-managers/out/work-folder.txt": "9de0a2890528bbfaf1d3fbf68d621b5b8923fc0595138c711fa6a400fd7abd0c",
+    "labs/context-managers/ready_made.py": "54fdd175d25f60cf0c7da4d870ec7ba697bda7f00871d3c3ebc103097689da92",
+    "labs/context-managers/setting.py": "e31c5a1bc9f4a6e3ea611422fcb6d5229eb1ff20fd8f8b75f991898f5419ad9b",
+    "labs/context-managers/several.py": "758dc9c7bbd57eaa553c523d27c6e053fc299acca23a402d303fab58e3ff8a7e",
+    "labs/context-managers/solutions/complete_file.py": "40bbcdb3e293f918650366a0e71d01032d4e477497d832f03039e8b31f3f56a7",
+    "labs/context-managers/solutions/indented.py": "0caeaa61d613d08e4d7f6cabed58814fc63196eafea5a3d44ac22dcfb092067c",
+    "labs/context-managers/solutions/only_these.py": "0d012d95cbb0bd8ebe6a9acb5726d5e85d13e895e70cccf8f3ae67e294ff1d75",
+    "labs/context-managers/solutions/timed_block.py": "8aeeb4354853f0edb6f256dbe12ab5cce93e1e27e0dbaa395a79059a09ff3cd7",
+    "labs/context-managers/solutions/work_folder.py": "0034c56ef80cb88e8594779c449c53fb86057d12d01f102befab054cda021f33",
+    "labs/context-managers/with_and_finally.py": "e1126c4c6758a64ed52647d1ec0dfa8d9cfdd26ba6c6758ce44097a8e1afc72a",
+    "labs/context-managers/without_finally.py": "a6081a038341f3117957fcf136171e6fa8745a5c18693fabad9473e714ae32ff"
+  }
+}

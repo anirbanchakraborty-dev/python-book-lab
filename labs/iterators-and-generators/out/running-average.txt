@@ -1,0 +1,5 @@
+after 18, the average is 18.0
+after 21, the average is 19.5
+after 24, the average is 21.0
+after 17, the average is 20.0
+no values: []

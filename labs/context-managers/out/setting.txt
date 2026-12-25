@@ -1,0 +1,11 @@
+before: English
+  enter: language is now Norwegian
+  inside: Norwegian in place of English
+  exit:  language is English again, no error
+after: English
+
+With an error inside
+  enter: size is now 20
+  exit:  size is 12 again, ZeroDivisionError
+caught outside: division by zero
+after: 12

@@ -1,0 +1,3 @@
+a function that makes it: [20, 30, 40]
+partial: [20, 30, 40]
+a default value: [20, 30, 40]

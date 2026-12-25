@@ -1,0 +1,75 @@
+# Bytecode has other instructions in each version of Python, so every run
+# that prints it is compared on 3.15 only.
+[[run]]
+name = "own-bytecode"
+file = "own_bytecode.py"
+match = "latest"
+
+[[run]]
+name = "stages"
+file = "stages.py"
+match = "latest"
+
+# The machine in stack_machine.py knows the instructions of 3.15.
+[[run]]
+name = "step-by-step"
+file = "step_by_step.py"
+since = "3.15"
+match = "latest"
+
+[[run]]
+name = "loop-bytecode"
+file = "loop_bytecode.py"
+match = "latest"
+
+[[run]]
+name = "warmed-up"
+file = "warmed_up.py"
+match = "latest"
+
+# What this prints depends on who built the Python that runs it.
+[[run]]
+name = "compiler-here"
+file = "compiler_here.py"
+since = "3.14"
+match = "pattern"
+pattern = 'Python 3\.\d+\.\d+\nthe compiler is in this build: (True|False)\nit is switched on: (True|False)'
+
+[[run]]
+name = "counted"
+file = "counted.py"
+
+[[run]]
+name = "cycle"
+file = "cycle.py"
+
+[[run]]
+name = "relies-on-freeing"
+file = "relies_on_freeing.py"
+
+[[run]]
+name = "relies-repaired"
+file = "relies_repaired.py"
+
+[[run]]
+name = "trace-larger"
+command = ["-m", "solutions.trace_larger"]
+since = "3.15"
+match = "latest"
+
+[[run]]
+name = "worked-out-early"
+file = "solutions/worked_out_early.py"
+match = "latest"
+
+[[run]]
+name = "draw-counts"
+file = "solutions/draw_counts.py"
+
+[[run]]
+name = "weak-parent"
+file = "solutions/weak_parent.py"
+
+[[run]]
+name = "weak-shelf"
+file = "solutions/weak_shelf.py"

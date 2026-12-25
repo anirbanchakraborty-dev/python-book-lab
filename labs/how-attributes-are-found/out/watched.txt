@@ -1,0 +1,5 @@
+Account.balance is a Watched
+  set balance to 50
+  read balance, 50
+  set balance to 70
+the object holds {'balance': 70}

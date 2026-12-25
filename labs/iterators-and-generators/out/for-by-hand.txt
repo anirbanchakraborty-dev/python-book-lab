@@ -1,0 +1,12 @@
+With for
+  tea
+  milk
+  bread
+By hand
+  iter() gives a list_iterator
+  next() gives tea
+  next() gives milk
+  next() gives bread
+  next() raises StopIteration, so the loop ends
+Two iterators keep two places
+  tea milk tea

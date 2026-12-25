@@ -1,0 +1,2 @@
+AttributeError: stopped after five questions
+['size', 'value', 'value', 'value', 'value']

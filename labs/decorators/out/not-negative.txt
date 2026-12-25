@@ -1,0 +1,3 @@
+12
+0
+ValueError: area was given -4

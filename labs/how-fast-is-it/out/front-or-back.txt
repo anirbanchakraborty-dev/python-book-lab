@@ -1,0 +1,5 @@
+prediction for twice the items: the end x 2, the front x 4
+  items    end, ms   front, ms
+ 10,000       0.17      17.63
+ 20,000       0.32      74.19
+ 40,000       0.64     290.40

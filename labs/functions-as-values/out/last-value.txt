@@ -1,0 +1,3 @@
+each times 10: [40, 40, 40]
+factor is now 4
+each times 10: [1000, 1000, 1000]

@@ -1,0 +1,4 @@
+3
+the missing price was expected
+not hidden: division by zero
+a KeyError is a kind of LookupError: True

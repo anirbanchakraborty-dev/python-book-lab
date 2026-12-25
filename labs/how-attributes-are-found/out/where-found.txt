@@ -1,0 +1,24 @@
+balance:
+  the object: found
+rate:
+  the object: no
+  SavingsAccount: found
+describe:
+  the object: no
+  SavingsAccount: no
+  Account: found
+__str__:
+  the object: no
+  SavingsAccount: no
+  Account: no
+  object: found
+color:
+  the object: no
+  SavingsAccount: no
+  Account: no
+  object: no
+  AttributeError
+After savings.rate = 3
+rate:
+  the object: found
+the class still has 2

@@ -1,0 +1,4 @@
+80 20
+ValueError: brightness must be from 0 to 100, not 120
+unchanged: 80
+ValueError: hours must be from 1 to 24, not 0

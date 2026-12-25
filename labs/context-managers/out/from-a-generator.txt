@@ -1,0 +1,8 @@
+  up to yield: language is now Norwegian
+  inside: Norwegian in place of English
+  after yield: language is English again
+after: English
+  up to yield: language is now Hindi
+  after yield: language is English again
+caught outside: a wrong word
+after: English

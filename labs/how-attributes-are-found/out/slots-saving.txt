@@ -1,0 +1,3 @@
+without __slots__: 96 bytes for each object
+with __slots__:    56 bytes for each object
+saved: 42%

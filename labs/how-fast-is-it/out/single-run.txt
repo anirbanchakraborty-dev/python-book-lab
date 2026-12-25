@@ -1,0 +1,5 @@
+try 1: plus 1667 ns, join 875 ns, quicker: join
+try 2: plus 916 ns, join 542 ns, quicker: join
+try 3: plus 416 ns, join 125 ns, quicker: join
+try 4: plus 250 ns, join 84 ns, quicker: join
+try 5: plus 167 ns, join 84 ns, quicker: join

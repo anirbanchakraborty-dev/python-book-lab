@@ -1,0 +1,55 @@
+[[run]]
+name = "first-coroutine"
+file = "first_coroutine.py"
+
+# The warning names a file of Python itself, whose place differs.
+[[run]]
+name = "never-awaited"
+file = "never_awaited.py"
+match = "pattern"
+pattern = '''(?s)the call gave a coroutine\n.+RuntimeWarning: coroutine 'boil' was never awaited\n.+'''
+
+# The charts round each moment to a fifth of a second.
+[[run]]
+name = "downloads"
+file = "downloads.py"
+
+[[run]]
+name = "blocked"
+file = "blocked.py"
+
+[[run]]
+name = "blocked-repaired"
+file = "blocked_repaired.py"
+
+[[run]]
+name = "time-limit"
+file = "time_limit.py"
+
+[[run]]
+name = "several-errors"
+file = "several_errors.py"
+
+[[run]]
+name = "for-and-with"
+file = "for_and_with.py"
+
+[[run]]
+name = "at-most-two"
+command = ["-m", "solutions.at_most_two"]
+
+[[run]]
+name = "cancel-slow"
+file = "solutions/cancel_slow.py"
+
+[[run]]
+name = "through-queue"
+file = "solutions/through_queue.py"
+
+[[run]]
+name = "try-again"
+file = "solutions/try_again.py"
+
+[[run]]
+name = "as-they-finish"
+command = ["-m", "solutions.as_they_finish"]

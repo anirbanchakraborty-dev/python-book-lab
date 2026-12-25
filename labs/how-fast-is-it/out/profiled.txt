@@ -1,0 +1,21 @@
+3000 customers, 266100 euros
+         21011 function calls in 0.055 seconds
+
+   Ordered by: internal time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.052    0.052    0.053    0.053 slow_report.py:8(customers)
+    12000    0.001    0.000    0.001    0.000 {method 'split' of 'str' objects}
+     6001    0.001    0.000    0.001    0.000 slow_report.py:19(<genexpr>)
+        1    0.001    0.001    0.001    0.001 slow_report.py:4(read_orders)
+        1    0.000    0.000    0.002    0.002 {built-in method builtins.sum}
+     3000    0.000    0.000    0.000    0.000 {method 'append' of 'list' objects}
+        1    0.000    0.000    0.055    0.055 slow_report.py:1(<module>)
+        1    0.000    0.000    0.055    0.055 slow_report.py:22(report)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.002    0.002 slow_report.py:18(total)
+        1    0.000    0.000    0.055    0.055 {built-in method builtins.exec}
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+
+

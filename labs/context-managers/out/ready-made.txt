@@ -1,0 +1,4 @@
+suppress: no file to remove, and no error
+redirect_stdout: 'this goes into the text\n'
+TemporaryDirectory: True 1
+after the block: False

@@ -1,0 +1,3 @@
+the file has 480,000 bytes
+whole_file: longest 23, at most 1,933,116 bytes
+line_by_line: longest 23, at most 149,197 bytes

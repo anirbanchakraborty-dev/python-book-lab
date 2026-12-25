@@ -1,0 +1,13 @@
+one after the other
+water: on the stove
+water: ready
+hot water
+milk: on the stove
+milk: ready
+hot milk
+together
+water: on the stove
+milk: on the stove
+milk: ready
+water: ready
+hot water and hot milk

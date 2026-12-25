@@ -1,0 +1,2 @@
+the block took 0.21 seconds
+stopped early, after 0.00 seconds

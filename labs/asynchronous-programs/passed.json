@@ -1,0 +1,32 @@
+{
+  "files": {
+    "labs/asynchronous-programs/blocked.py": "2bf1937908d59e8ccfe3afcca07cb6147e5e559cea365840b28ae0d897c0bbf8",
+    "labs/asynchronous-programs/blocked_repaired.py": "f20e61bd7baec5c65023f5e38c9c25211224cced8fe5fbf9d54cb632b04a9a46",
+    "labs/asynchronous-programs/downloads.py": "c5e37161b24ea8c353adc57a5ed7a097f7d43f45c71f0f7db91bd3593eaefc6c",
+    "labs/asynchronous-programs/first_coroutine.py": "50570d00dbb2ef2ef81cf5a81739dab06cfd0e4a4ac7104c1ff54a0e95d879cb",
+    "labs/asynchronous-programs/for_and_with.py": "83acc4efeda5c96a1c14c56c88fc29da7ab517c884321f076bdf7c6fb7b1879d",
+    "labs/asynchronous-programs/lab.toml": "7dec9731422675cc16169efb562fb0f4f1c20776741d972deb7e9e23c6e4b9af",
+    "labs/asynchronous-programs/never_awaited.py": "e37bd446bcfee34e111f6bde67e0512eecaa252cd203a2bdc55fd5516dd55076",
+    "labs/asynchronous-programs/out/as-they-finish.txt": "4868da5d0810ce45528c6487b9e1691be9ef2fd0af412433d372070fe9dd34c0",
+    "labs/asynchronous-programs/out/at-most-two.txt": "bd089cc376c0e235e2b2be5734a0afb4c0d9a006ef1b92d22a689ccff60b44e5",
+    "labs/asynchronous-programs/out/blocked-repaired.txt": "27673e798ffe20c1c572a50f674b984752b1519ae1d9f045f079feda13a8c017",
+    "labs/asynchronous-programs/out/blocked.txt": "a38c4fa9fb65dc408b66ab29dec4d4296688a9d0da7ee4cdc315c02fbcac05bb",
+    "labs/asynchronous-programs/out/cancel-slow.txt": "60bbd7b26cb4ea022b898a14a15615ce339f9b049760cb8218addc51c954ed9c",
+    "labs/asynchronous-programs/out/downloads.txt": "b46080e511c434a6df559776ecb073a9d06648f8550807b949625984cd903ade",
+    "labs/asynchronous-programs/out/first-coroutine.txt": "1799136d9085dc4c3c5b57473a0411cf318e93b0e6799f30045ad085515abd44",
+    "labs/asynchronous-programs/out/for-and-with.txt": "37fd9ddaf07b6e9b3c05a6f6beaf33950ef402e452d6ca273bc1efe2e7b056d2",
+    "labs/asynchronous-programs/out/never-awaited.txt": "1f15039ae55ba34a0903b6471bed9ccc0a1ab13cc6122c2bcceeab470591c8f4",
+    "labs/asynchronous-programs/out/several-errors.txt": "b9bf2d40e15a955cf4cffa1ed62bdd37dcfd3caca6dcec7790abec6e142f58bb",
+    "labs/asynchronous-programs/out/through-queue.txt": "6ef37c7086f8b7130889f454ed67dcd869fdef73ae1d09d0db4328eb231ecbe6",
+    "labs/asynchronous-programs/out/time-limit.txt": "d6bd07d696c8dc475c3f28eb6369b805972ff720c88ed694f1a6ec040c3103a6",
+    "labs/asynchronous-programs/out/try-again.txt": "3fddfa850fbc8f196bd3f9c0750d24f9b8310f3c9c2750ea69cbc627da4dc6f3",
+    "labs/asynchronous-programs/several_errors.py": "fa91475cfb9734048a6ce3d2b87865b66ac60e9e67ab4eaeae3c0826319dc1a3",
+    "labs/asynchronous-programs/solutions/as_they_finish.py": "28936ce4a0e10f516bce7dbff46c3e0d3ef6748f01a018dfb47c3e72b74e01dd",
+    "labs/asynchronous-programs/solutions/at_most_two.py": "42d008bf87ab93526c09dd5378c50df9ca7e5997c7366fffb2af57702fc5d895",
+    "labs/asynchronous-programs/solutions/cancel_slow.py": "54a83d00f01c8755d914c33e86fa3a5f6f640c6b6324ce02527c1986d846183e",
+    "labs/asynchronous-programs/solutions/through_queue.py": "430e50dd412b6bdaee1bfb2e361ac46710ddfc8e23ff0e4883fadabf02aa0201",
+    "labs/asynchronous-programs/solutions/try_again.py": "c08498ffb6310c6cbb52907b6f4cff829ce41f6ce09e26755060b33e7c442a2a",
+    "labs/asynchronous-programs/time_limit.py": "1dd872cb7d11bc4bc28cdcdb1974a4bc0da4b9d90f21d8428c2660ab6abf3b8d",
+    "labs/asynchronous-programs/waiting.py": "36c87570a715854af4b1dbf650ebb1f3303e31031a5b53f8023e7841884ffa87"
+  }
+}

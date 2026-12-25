@@ -1,0 +1,6 @@
+at the start             inner 3, outer 1
+other = outer            inner 3, outer 2
+pair = (inner, outer)    inner 4, outer 3
+outer.pop()              inner 3, outer 3
+del inner                inner 2, outer 3
+other = pair = None      inner 1, outer 1

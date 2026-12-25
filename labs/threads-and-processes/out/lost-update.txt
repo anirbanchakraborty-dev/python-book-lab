@@ -1,0 +1,5 @@
+Anna reads 100
+Omar reads 100
+Anna writes 100 + 30 = 130
+Omar writes 100 + 50 = 150
+the balance is 150 and should be 180

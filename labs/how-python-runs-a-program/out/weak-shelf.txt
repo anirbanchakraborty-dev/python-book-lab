@@ -1,0 +1,5 @@
+  reading beach from the disk
+the same picture: True - on the shelf: 1
+one name left - on the shelf: 1
+no name left - on the shelf: 0
+  reading beach from the disk

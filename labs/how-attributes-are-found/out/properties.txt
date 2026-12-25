@@ -1,0 +1,8 @@
+  (worked out now)
+reads 68.0
+  (turned into Celsius)
+celsius is 10.0
+the object holds only {'celsius': 10.0}
+the object now holds {'celsius': 10.0, 'fahrenheit': 'a note'}
+  (worked out now)
+the property still wins: 50.0

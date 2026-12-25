@@ -1,0 +1,64 @@
+[[run]]
+name = "where-found"
+file = "where_found.py"
+
+[[run]]
+name = "by-name"
+file = "by_name.py"
+
+[[run]]
+name = "last-chance"
+file = "last_chance.py"
+
+[[run]]
+name = "endless"
+file = "endless.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "endless-counted"
+file = "endless_counted.py"
+
+[[run]]
+name = "properties"
+file = "properties.py"
+
+[[run]]
+name = "watched"
+file = "watched.py"
+
+[[run]]
+name = "how-self-arrives"
+file = "how_self_arrives.py"
+
+[[run]]
+name = "with-slots"
+file = "with_slots.py"
+
+[[run]]
+name = "class-is-an-object"
+file = "class_is_an_object.py"
+
+[[run]]
+name = "between"
+file = "solutions/between.py"
+
+[[run]]
+name = "which-parent"
+file = "solutions/which_parent.py"
+
+# The size of an object differs between versions of Python and computers.
+[[run]]
+name = "slots-saving"
+file = "solutions/slots_saving.py"
+match = "pattern"
+pattern = 'without __slots__: \d+ bytes for each object\nwith __slots__:    \d+ bytes for each object\nsaved: \d+%'
+
+[[run]]
+name = "own-property"
+file = "solutions/own_property.py"
+
+[[run]]
+name = "shared-list"
+file = "solutions/shared_list.py"

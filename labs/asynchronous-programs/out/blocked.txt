@@ -1,0 +1,6 @@
+news    |###
+weather |   #
+map     |    ####
+photo   |        ##
+song    |          #####
+all done after 3.0 seconds

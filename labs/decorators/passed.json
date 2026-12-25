@@ -1,0 +1,31 @@
+{
+  "files": {
+    "labs/decorators/by_hand.py": "b203a37eb557617c10f88019986fd4addb336ba58dd5a4db13021334bedeff52",
+    "labs/decorators/for_a_class.py": "51d19c5a7a19fd5123c350a47bfff00bf6b4d7de7a0b51f9f4a4c904554b2951",
+    "labs/decorators/forgot_return.py": "80d23d4edf10de43513abca017e82ff1559ecc53879dcdc3225dbba700244557",
+    "labs/decorators/forgot_return_repaired.py": "bfbc9e67b87202bf173c8a6b718f892a8157e58ff8b1d240fd9ddef8cb70456e",
+    "labs/decorators/kept_name.py": "f79dca83bd3c4ee5afe3dc09ad5a3e43c0107ee46eaf0de6d414360cf2c6a009",
+    "labs/decorators/lab.toml": "9722ac758ba065f397e85a214fd87989c04a1c09cac86facf7ea4475b2c31093",
+    "labs/decorators/out/by-hand.txt": "c01156c03086d75fe45acf1c362d0feab94db9e2e7e1e1579bb4eb20a5bc343d",
+    "labs/decorators/out/commands.txt": "e8e6378c1761ae2a537b69d3601a0a4c687d78f49652f745237609628f5382b4",
+    "labs/decorators/out/for-a-class.txt": "a9bf859d0bc145146bed5dc1300c4a6f7f7059989ef858231e7c9078c4881c95",
+    "labs/decorators/out/forgot-return-repaired.txt": "fd7c23856f53901b421cae36d0858cce5685b1e7ccd9e5f8a916ea33842fb6d1",
+    "labs/decorators/out/forgot-return.txt": "04bf592e8b5236b72999f87231b6b73e6e87fe87f7aeb36de9a7a3249caaf8f1",
+    "labs/decorators/out/kept-name.txt": "4c9ea1b93ee32ccaeab5d57061fc90f2db205212526a6c3b4214cda3bbe12d2a",
+    "labs/decorators/out/not-negative.txt": "b90fa02c6057540ccca6ad97ba2069d509332f59ce50fa061d2d5c4afdc29976",
+    "labs/decorators/out/print-calls.txt": "6144ba5c0dec7f1e8a04a0154894c17e0d79a509201732311b53fc37c9857579",
+    "labs/decorators/out/retry.txt": "7b85215355f4632151f3908a9627f0e45aea67ef20226f2be424a9b1132c876c",
+    "labs/decorators/out/small-cache.txt": "c3b65a738b1817d49701124971fae79c15d7edfe3ac8aea808ff723f06bd6eb9",
+    "labs/decorators/out/timed.txt": "184e6d179af484f85c4512002542e9afb34aa8a9eaa04144cb125ffd23a4720b",
+    "labs/decorators/out/two-lines.txt": "cdd04351f4ee4ee3f523b0157cc7bc5c857e954e184a3a18ad4b9da7b84673c7",
+    "labs/decorators/out/with-settings.txt": "4cacf9132e9b93f462ffbbc046613a433c6b87cfd5574fe8daa993de194e2df4",
+    "labs/decorators/print_calls.py": "09191b31d42394466fdd4a4a821fca36044635078b0ec2c7103e62ffaf30fd44",
+    "labs/decorators/solutions/commands.py": "d30abd540cab10dc0c46ac73f7305da36f6318b80369610bc477b913a342b9c6",
+    "labs/decorators/solutions/not_negative.py": "2316279fda0947cbb88e9b86b7e1409a8fb87cafed27d4ab3d1c38d2b54e8759",
+    "labs/decorators/solutions/retry.py": "33d9583b1a18ed3992be4b230ce6745950c45a49572f436489ce0e2957cbf403",
+    "labs/decorators/solutions/small_cache.py": "5e95becd962d631b6a3c9db649198b4125efdbcb89c06bdbc8467075d59bfa33",
+    "labs/decorators/solutions/timed.py": "9625ad73b2008d00330dc738089b3bce614882ff7c8fa3a7cec61b7b1c3c7cfe",
+    "labs/decorators/two_lines.py": "4d3dd71a39f92135bc8e7ec0ea10422661a37ba4443f8655fe94315c32c033fb",
+    "labs/decorators/with_settings.py": "662f56681d475e1a5f559091b30f287f23954bf05594c8753366d44dd2b2f1e4"
+  }
+}

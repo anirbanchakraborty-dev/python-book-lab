@@ -1,0 +1,6 @@
+door.log has 200,000 lines
+lines read before the first next(): 0
+first error: 1250 ERROR door 4 did not close
+lines read: 1,250
+second error: 2500 ERROR door 1 did not close
+lines read: 2,500

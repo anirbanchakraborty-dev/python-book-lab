@@ -1,0 +1,3 @@
+Square(side=3) Circle(radius=2)
+['square', 'circle']
+Circle(radius=5)

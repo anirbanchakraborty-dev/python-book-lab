@@ -1,0 +1,5 @@
+food: 210.0
+books: 220.0
+two functions: True
+food remembers: 5
+books remembers: 10

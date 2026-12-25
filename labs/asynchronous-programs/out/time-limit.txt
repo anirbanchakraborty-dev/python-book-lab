@@ -1,0 +1,3 @@
+the weather is here
+  song is told to stop
+song took longer than 0.5 seconds

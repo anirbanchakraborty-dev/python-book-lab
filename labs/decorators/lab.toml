@@ -1,0 +1,56 @@
+[[run]]
+name = "by-hand"
+file = "by_hand.py"
+
+[[run]]
+name = "print-calls"
+file = "print_calls.py"
+
+[[run]]
+name = "kept-name"
+file = "kept_name.py"
+
+[[run]]
+name = "with-settings"
+file = "with_settings.py"
+
+[[run]]
+name = "two-lines"
+file = "two_lines.py"
+
+[[run]]
+name = "for-a-class"
+file = "for_a_class.py"
+
+[[run]]
+name = "forgot-return"
+file = "forgot_return.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "forgot-return-repaired"
+file = "forgot_return_repaired.py"
+
+# The measured time differs from run to run.
+[[run]]
+name = "timed"
+file = "solutions/timed.py"
+match = "pattern"
+pattern = 'make_tea took \d+\.\d\d seconds\n2 cups of tea'
+
+[[run]]
+name = "retry"
+file = "solutions/retry.py"
+
+[[run]]
+name = "small-cache"
+file = "solutions/small_cache.py"
+
+[[run]]
+name = "commands"
+file = "solutions/commands.py"
+
+[[run]]
+name = "not-negative"
+file = "solutions/not_negative.py"

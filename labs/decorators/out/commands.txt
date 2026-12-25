@@ -1,0 +1,4 @@
+add 2 3 = 5
+times 4 5 = 20
+divide 6 2 is unknown. There are add, times
+still an ordinary function: 4

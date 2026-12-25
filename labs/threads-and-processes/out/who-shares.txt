@@ -1,0 +1,2 @@
+thread:  in this process: True basket: ['tea']
+process: in this process: False basket: ['tea']

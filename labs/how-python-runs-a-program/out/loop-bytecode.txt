@@ -1,0 +1,16 @@
+  6           RESUME                   0
+
+  7   L1:     LOAD_FAST_BORROW         0 (number)
+              LOAD_SMALL_INT           0
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE       12 (to L2)
+              NOT_TAKEN
+
+  8           LOAD_FAST_BORROW         0 (number)
+              LOAD_SMALL_INT           1
+              BINARY_OP               10 (-)
+              STORE_FAST               0 (number)
+              JUMP_BACKWARD           18 (to L1)
+
+  9   L2:     LOAD_FAST_BORROW         0 (number)
+              RETURN_VALUE

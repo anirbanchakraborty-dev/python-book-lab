@@ -1,0 +1,7 @@
+in the class: function
+after the dot: method
+it keeps the object: True
+it keeps the function: True
+Hello, Anna
+Hello, Anna
+Hello, Anna

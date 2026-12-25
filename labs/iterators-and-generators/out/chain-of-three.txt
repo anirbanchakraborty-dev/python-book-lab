@@ -1,0 +1,13 @@
+read     '7'
+numbers  '7' becomes 7
+doubled  7 becomes 14
+for      gets 14
+
+read     'tea'
+numbers  'tea' is left out
+read     '12'
+numbers  '12' becomes 12
+doubled  12 becomes 24
+for      gets 24
+
+for      ends

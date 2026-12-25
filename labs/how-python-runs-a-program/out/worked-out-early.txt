@@ -1,0 +1,13 @@
+86400 86400
+in_numbers
+   RESUME             0
+   LOAD_CONST         86400
+   RETURN_VALUE
+with_names
+   RESUME             0
+   LOAD_SMALL_INT     60
+   LOAD_FAST_BORROW   minutes
+   BINARY_OP          *
+   LOAD_FAST_BORROW   hours
+   BINARY_OP          *
+   RETURN_VALUE

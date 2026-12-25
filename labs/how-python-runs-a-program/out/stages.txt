@@ -1,0 +1,23 @@
+The text: price * count + 2
+
+The tree
+BinOp(
+    left=BinOp(
+        left=Name(id='price'),
+        op=Mult(),
+        right=Name(id='count')),
+    op=Add(),
+    right=Constant(value=2))
+
+The bytecode, as numbers in memory: 36 bytes
+The bytecode, as names
+  0           RESUME                   0
+
+  1           LOAD_NAME                0 (price)
+              LOAD_NAME                1 (count)
+              BINARY_OP                5 (*)
+              LOAD_SMALL_INT           2
+              BINARY_OP                0 (+)
+              RETURN_VALUE
+
+The result: 17

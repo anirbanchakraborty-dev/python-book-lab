@@ -1,0 +1,5 @@
+while writing: ['menu.txt.part']
+afterward: ['menu.txt']
+error: the kitchen caught fire
+afterward: ['menu.txt']
+the menu: ['soup', 'bread']

@@ -1,0 +1,6 @@
+hello Anna
+loudly() is given greet
+HELLO ANNA!
+loudly() is given goodbye
+goodbye has not been called yet
+GOODBYE OMAR!

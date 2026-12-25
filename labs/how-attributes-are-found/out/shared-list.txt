@@ -1,0 +1,4 @@
+label: Anna's basket and basket
+items: ['tea'] and ['tea']
+items: ['bread'] and ['tea']
+the objects hold: {'label': "Anna's basket", 'items': ['bread']} and {}

@@ -1,0 +1,1 @@
+with a cycle: 10 characters in the file

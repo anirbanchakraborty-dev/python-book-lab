@@ -1,0 +1,3 @@
+after a good block: English
+caught outside: a wrong word
+after an error: Hindi

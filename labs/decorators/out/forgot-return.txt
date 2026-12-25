@@ -1,0 +1,7 @@
+working out total
+the bill: None
+Traceback (most recent call last):
+  File "/Users/reader/programming/forgot_return.py", line 22, in <module>
+    print("with a tip:", bill + 5)
+                         ~~~~~^~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'

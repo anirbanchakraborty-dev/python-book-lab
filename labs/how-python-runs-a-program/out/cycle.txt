@@ -1,0 +1,10 @@
+Without a cycle
+the weak reference gives Anna
+    Anna is freed
+the weak reference gives None
+With a cycle
+no name is left, but Omar is still in memory
+gc.collect()
+    Omar is freed
+    Maya is freed
+the weak reference gives None

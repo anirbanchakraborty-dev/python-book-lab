@@ -1,0 +1,8 @@
+size
+  __getattr__ is asked for size
+  12
+theme, which the class has
+  light
+color
+  __getattr__ is asked for color
+  AttributeError: there is no setting called color

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/endless.py", line 13, in <module>
+    print(settings.size)
+          ^^^^^^^^^^^^^
+  File "/Users/reader/programming/endless.py", line 9, in __getattr__
+    return self.value[name]  # the attribute is called values
+           ^^^^^^^^^^
+  File "/Users/reader/programming/endless.py", line 9, in __getattr__
+    return self.value[name]  # the attribute is called values
+           ^^^^^^^^^^
+  File "/Users/reader/programming/endless.py", line 9, in __getattr__
+    return self.value[name]  # the attribute is called values
+           ^^^^^^^^^^
+  [Previous line repeated 996 more times]
+RecursionError: maximum recursion depth exceeded

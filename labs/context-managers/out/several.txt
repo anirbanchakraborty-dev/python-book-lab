@@ -1,0 +1,13 @@
+open  outer
+open  inner
+      work
+close inner
+close outer
+
+open  first
+open  second
+open  third
+close third
+close second
+close first
+caught: something broke

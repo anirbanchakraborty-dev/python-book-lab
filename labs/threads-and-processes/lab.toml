@@ -1,0 +1,73 @@
+# Measured times differ from run to run and between computers, so the saved
+# output is one run on one computer, and a check looks at its form.
+[[run]]
+name = "downloads"
+file = "downloads.py"
+match = "pattern"
+pattern = '''in turn:  3\.\d seconds\ntogether: 1\.\d seconds\n\['the news', 'the weather', 'the map', 'the photo', 'the song'\]\nthe same results, in the same order: True'''
+
+[[run]]
+name = "lost-update"
+file = "lost_update.py"
+
+[[run]]
+name = "with-lock"
+file = "with_lock.py"
+
+[[run]]
+name = "work-queue"
+file = "work_queue.py"
+
+[[run]]
+name = "computing"
+file = "computing.py"
+match = "pattern"
+pattern = '(in_(turn|threads|processes) +\d+\.\d\d seconds, primes: \[22044, 19494, 18700, 18260\]\s*){3}'
+
+[[run]]
+name = "who-shares"
+file = "who_shares.py"
+
+# Linux starts a process in another way up to Python 3.13, and there this
+# program works. The files named in the traceback depend on the computer.
+[[run]]
+name = "no-guard"
+file = "no_guard.py"
+exit = 1
+systems = ["macos", "windows"]
+match = "pattern"
+pattern = '(?s)the program starts\nthe program starts\n.+RuntimeError: .+An attempt has been made to start a new process before the.+BrokenProcessPool: .+'
+
+[[run]]
+name = "which-build"
+file = "which_build.py"
+since = "3.13"
+
+[[run]]
+name = "own-interpreters"
+file = "own_interpreters.py"
+since = "3.14"
+match = "pattern"
+pattern = 'interpreters +\d+\.\d\d seconds, primes: \[22044, 19494, 18700, 18260\]'
+
+[[run]]
+name = "choose-method"
+file = "solutions/choose_method.py"
+match = "pattern"
+pattern = '(?s)ask 20 .+\n  in_turn +\d+\.\d\d seconds\n  in_threads +\d+\.\d\d seconds\n  in_processes +\d+\.\d\d seconds'
+
+[[run]]
+name = "safe-counter"
+file = "solutions/safe_counter.py"
+
+[[run]]
+name = "as-they-finish"
+file = "solutions/as_they_finish.py"
+
+[[run]]
+name = "one-fails"
+file = "solutions/one_fails.py"
+
+[[run]]
+name = "kitchen"
+file = "solutions/kitchen.py"

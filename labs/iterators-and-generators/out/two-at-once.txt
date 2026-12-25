@@ -1,0 +1,3 @@
+one iterator twice:  [('a', 'b'), ('c', 'd')]
+two iterators:       [('a', 'a'), ('b', 'b'), ('c', 'c'), ('d', 'd'), ('e', 'e')]
+left in the first:   []

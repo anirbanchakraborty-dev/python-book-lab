@@ -1,0 +1,15 @@
+in turn
+news    |###
+weather |   #
+map     |    ####
+photo   |        ##
+song    |          #####
+all done after 3.0 seconds
+together
+news    |###
+weather |#
+map     |####
+photo   |##
+song    |#####
+all done after 1.0 seconds
+['the news', 'the weather', 'the map', 'the photo', 'the song']

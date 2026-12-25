@@ -1,0 +1,10 @@
+args: ()  kwargs: {}
+args: ('tea', 2)  kwargs: {}
+args: ('tea', 2)  kwargs: {'milk': True, 'sugar': 0}
+The stars also open a tuple and a dictionary
+args: (('coffee', 1), {'milk': False})  kwargs: {}
+args: ('coffee', 1)  kwargs: {'milk': False}
+calling round
+2.72
+calling sorted
+[3, 2, 1]

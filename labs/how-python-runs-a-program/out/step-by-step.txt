@@ -1,0 +1,42 @@
+cost(5, 3)
+instruction                        works on         stack        names
+RESUME                                            0 []           price=5, count=3
+LOAD_FAST_BORROW_LOAD_FAST_BORROW  price, count     [5, 3]       price=5, count=3
+BINARY_OP                          *                [15]         price=5, count=3
+STORE_FAST                         total            []           price=5, count=3, total=15
+LOAD_FAST_BORROW                   total            [15]         price=5, count=3, total=15
+LOAD_SMALL_INT                                    2 [15, 2]      price=5, count=3, total=15
+BINARY_OP                          +                [17]         price=5, count=3, total=15
+RETURN_VALUE                                        [17]         price=5, count=3, total=15
+returns 17 as Python does: True
+
+countdown(2)
+instruction                        works on         stack        names
+RESUME                                            0 []           number=2
+LOAD_FAST_BORROW                   number           [2]          number=2
+LOAD_SMALL_INT                                    0 [2, 0]       number=2
+COMPARE_OP                         bool(>)          [True]       number=2
+POP_JUMP_IF_FALSE                  to L2            []           number=2
+NOT_TAKEN                                           []           number=2
+LOAD_FAST_BORROW                   number           [2]          number=2
+LOAD_SMALL_INT                                    1 [2, 1]       number=2
+BINARY_OP                          -                [1]          number=2
+STORE_FAST                         number           []           number=1
+JUMP_BACKWARD                      to L1            []           number=1
+LOAD_FAST_BORROW                   number           [1]          number=1
+LOAD_SMALL_INT                                    0 [1, 0]       number=1
+COMPARE_OP                         bool(>)          [True]       number=1
+POP_JUMP_IF_FALSE                  to L2            []           number=1
+NOT_TAKEN                                           []           number=1
+LOAD_FAST_BORROW                   number           [1]          number=1
+LOAD_SMALL_INT                                    1 [1, 1]       number=1
+BINARY_OP                          -                [0]          number=1
+STORE_FAST                         number           []           number=0
+JUMP_BACKWARD                      to L1            []           number=0
+LOAD_FAST_BORROW                   number           [0]          number=0
+LOAD_SMALL_INT                                    0 [0, 0]       number=0
+COMPARE_OP                         bool(>)          [False]      number=0
+POP_JUMP_IF_FALSE                  to L2            []           number=0
+LOAD_FAST_BORROW                   number           [0]          number=0
+RETURN_VALUE                                        [0]          number=0
+returns 0 as Python does: True

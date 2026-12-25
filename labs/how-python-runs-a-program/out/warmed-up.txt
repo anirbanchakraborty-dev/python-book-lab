@@ -1,0 +1,5 @@
+before the first call
+  RESUME, LOAD_FAST_BORROW_LOAD_FAST_BORROW, BINARY_OP, RETURN_VALUE
+after 1,000 calls with whole numbers
+  RESUME_CHECK, LOAD_FAST_BORROW_LOAD_FAST_BORROW, BINARY_OP_MULTIPLY_INT, RETURN_VALUE
+still right with other values: ababab

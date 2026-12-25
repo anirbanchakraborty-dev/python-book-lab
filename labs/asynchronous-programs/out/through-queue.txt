@@ -1,0 +1,2 @@
+Anna cooked ['soup', 'fish', 'cake']
+Omar cooked ['rice', 'tea']

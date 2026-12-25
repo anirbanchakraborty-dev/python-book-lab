@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/without_nonlocal.py", line 15, in <module>
+    print("bakery:", bakery())
+                     ~~~~~~^^
+  File "/Users/reader/programming/without_nonlocal.py", line 8, in next_ticket
+    last += 1
+    ^^^^
+UnboundLocalError: cannot access local variable 'last' where it is not associated with a value

@@ -1,0 +1,10 @@
+[8, 18, 50, 6, 60]
+generator
+8 18
+the rest: [50, 6, 60]
+sum: 142
+any() stops as soon as it knows
+  look at 4
+  look at 9
+  look at 25
+True

@@ -1,0 +1,5 @@
+832040 after working out 31 answers
+832040 after working out 31 answers
+kept for 5: 5
+13
+TypeError: a list cannot be a key

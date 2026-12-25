@@ -1,0 +1,7 @@
+report starts
+report ends
+Traceback (most recent call last):
+  File "/Users/reader/programming/hides_error_repaired.py", line 17, in <module>
+    total += amounts["fod"]
+             ~~~~~~~^^^^^^^
+KeyError: 'fod'

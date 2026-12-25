@@ -1,0 +1,19 @@
+larger(7, 4)
+instruction                        works on         stack        names
+RESUME                                            0 []           first=7, second=4
+LOAD_FAST_BORROW_LOAD_FAST_BORROW  first, second    [7, 4]       first=7, second=4
+COMPARE_OP                         bool(>)          [True]       first=7, second=4
+POP_JUMP_IF_FALSE                  to L1            []           first=7, second=4
+NOT_TAKEN                                           []           first=7, second=4
+LOAD_FAST_BORROW                   first            [7]          first=7, second=4
+RETURN_VALUE                                        [7]          first=7, second=4
+returns 7 as Python does: True
+larger(4, 7)
+instruction                        works on         stack        names
+RESUME                                            0 []           first=4, second=7
+LOAD_FAST_BORROW_LOAD_FAST_BORROW  first, second    [4, 7]       first=4, second=7
+COMPARE_OP                         bool(>)          [False]      first=4, second=7
+POP_JUMP_IF_FALSE                  to L1            []           first=4, second=7
+LOAD_FAST_BORROW                   second           [7]          first=4, second=7
+RETURN_VALUE                                        [7]          first=4, second=7
+returns 7 as Python does: True

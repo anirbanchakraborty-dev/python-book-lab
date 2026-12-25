@@ -1,0 +1,4 @@
+in turn:  3.0 seconds
+together: 1.0 seconds
+['the news', 'the weather', 'the map', 'the photo', 'the song']
+the same results, in the same order: True

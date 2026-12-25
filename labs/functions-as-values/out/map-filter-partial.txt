@@ -1,0 +1,7 @@
+filter: ['12', '7', '30']
+comprehension: ['12', '7', '30']
+map after filter: [12, 7, 30]
+map with two lists: [5, 9, 4]
+map waits, like a generator: map 1.5
+partial: 5 [2, 7]
+it keeps: int {'base': 2}

@@ -1,0 +1,4 @@
+3 4
+has a dictionary: False
+in the class, x is a member_descriptor
+AttributeError: there is no slot for z

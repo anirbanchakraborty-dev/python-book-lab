@@ -1,0 +1,3 @@
+inside: ['one.txt', 'two.txt']
+still there: False
+the work stopped, still there: False

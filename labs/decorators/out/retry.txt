@@ -1,0 +1,10 @@
+stuck 0 times
+  open after push 1
+stuck 2 times
+  try 1 failed: push 1, the door is stuck
+  try 2 failed: push 2, the door is stuck
+  open after push 3
+stuck 3 times
+  try 1 failed: push 1, the door is stuck
+  try 2 failed: push 2, the door is stuck
+  given up: push 3, the door is stuck

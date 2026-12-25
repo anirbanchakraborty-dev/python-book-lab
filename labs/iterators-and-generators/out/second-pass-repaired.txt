@@ -1,0 +1,7 @@
+Keep them in a list
+total: 60
+how many: 3
+largest: 30
+Or ask for a new generator each time
+total: 60
+largest: 30

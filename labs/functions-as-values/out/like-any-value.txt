@@ -1,0 +1,6 @@
+another name for it: 20 True
+its own name is still: double
+from a dictionary: 5.0
+passed to a function: 40
+without the call: function
+with the call: int

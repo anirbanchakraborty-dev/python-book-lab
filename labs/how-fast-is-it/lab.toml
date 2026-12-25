@@ -1,0 +1,79 @@
+# Measured times and memory differ from run to run and between computers, so
+# the saved output is one run on one computer, and a check looks at its form.
+[[run]]
+name = "list-and-set"
+file = "list_and_set.py"
+match = "pattern"
+pattern = '(?s)\d{4}-\d\d-\d\d Python 3\.\d+\.\S+\n.+  items   list, ms .+\n  8,000 .+'
+
+[[run]]
+name = "looks-and-time"
+file = "looks_and_time.py"
+match = "pattern"
+pattern = '(?s)items +looks .+\n  1,000 +499,500 .+\n  2,000 +1,999,000 .+\n  4,000 +7,998,000 .+\n  8,000 +31,996,000 .+'
+
+[[run]]
+name = "single-run"
+file = "single_run.py"
+match = "pattern"
+pattern = '(try \d: plus \d+ ns, join \d+ ns, quicker: (plus|join|neither)\s*){5}'
+
+[[run]]
+name = "many-runs"
+file = "many_runs.py"
+match = "pattern"
+pattern = 'plus: .+ ns, smallest \d+\.\d\njoin: .+ ns, smallest \d+\.\d'
+
+[[run]]
+name = "from-the-command-line"
+command = ["-m", "timeit", "-s", "from shopping_text import join", "join()"]
+match = "pattern"
+pattern = '\d+ loops, best of 5: .+ per loop'
+
+[[run]]
+name = "profiled"
+command = ["-m", "cProfile", "-s", "tottime", "slow_report.py"]
+match = "pattern"
+pattern = '(?s)3000 customers, 266100 euros\n.+ function calls .+slow_report\.py:8\(customers\).+'
+
+# The sampling profiler of 3.15 needs an administrator's rights on macOS. This
+# run was made by hand without them, and shows what Python says then.
+[[run]]
+name = "sampled-refused"
+command = ["-m", "profiling.sampling", "run", "slow_report.py"]
+since = "3.15"
+match = "manual"
+
+[[run]]
+name = "memory-saved"
+file = "memory_saved.py"
+match = "pattern"
+pattern = '(?s)numbers   list, bytes   generator, bytes\n.+\nthe same answer: True'
+
+[[run]]
+name = "front-or-back"
+file = "solutions/front_or_back.py"
+match = "pattern"
+pattern = '(?s)prediction .+\n 40,000 +\d+\.\d\d +\d+\.\d\d'
+
+[[run]]
+name = "same-growth"
+file = "solutions/same_growth.py"
+match = "pattern"
+pattern = '(?s)prediction .+\n800,000 +\d+\.\d\d +\d+\.\d\d'
+
+[[run]]
+name = "own-timer"
+file = "solutions/own_timer.py"
+
+[[run]]
+name = "quick-report"
+file = "solutions/quick_report.py"
+match = "pattern"
+pattern = 'same names, same order: True\nslow_customers: \d+\.\d\d ms\nquick_customers: \d+\.\d\d ms'
+
+[[run]]
+name = "longest-line"
+file = "solutions/longest_line.py"
+match = "pattern"
+pattern = 'the file has [\d,]+ bytes\nwhole_file: longest 23, at most [\d,]+ bytes\nline_by_line: longest 23, at most [\d,]+ bytes'

@@ -1,0 +1,31 @@
+{
+  "files": {
+    "labs/how-fast-is-it/lab.toml": "45a092ca49f308c706560d396fe8c29108e475729735e3c6c0c5e633ac1c4d29",
+    "labs/how-fast-is-it/list_and_set.py": "82309f5d05249035bafbedc1f74200ad9249b1adc8f5bff68a75f86baf5d3026",
+    "labs/how-fast-is-it/looks_and_time.py": "7d768c421df99be9c42d36b2740d7f3748704917846340f0ca74f7a122de42c4",
+    "labs/how-fast-is-it/many_runs.py": "6b009913fbc6de4b25b7bba7b3c96fc61384a265c8f5a4007ac26b590218eb46",
+    "labs/how-fast-is-it/memory_saved.py": "acbb8af4937913c5adfac7f97018a9196e6ecd78e0d79f356fb3b4a2d80591a5",
+    "labs/how-fast-is-it/out/from-the-command-line.txt": "31cf422782b6e4a13272634b1de1af6eb79103d5a4f150e6e50a106e2f00b8f5",
+    "labs/how-fast-is-it/out/front-or-back.txt": "bb9ec58bd9174bb989f9e8fce6b9548ab876ad37a3af940310fc759c1516b35e",
+    "labs/how-fast-is-it/out/list-and-set.txt": "9925a332ad8fe099650446ba4471dde33242dc675e9f67370a1d277b8e0e84e1",
+    "labs/how-fast-is-it/out/longest-line.txt": "b8ad062cf51f34b78869d021945259f7c1b5abfb060d65cb274ef10adb0e02ff",
+    "labs/how-fast-is-it/out/looks-and-time.txt": "25e9549e41a40def04a06c2279b5e00a5f009a4091fd938ff3a2ae9cccc0fb7f",
+    "labs/how-fast-is-it/out/many-runs.txt": "889732031d4ab70667474eaeed66a0689ebe42e7fb1035605b86de3889f33667",
+    "labs/how-fast-is-it/out/memory-saved.txt": "2130395a1a7619ddcbba7bd4e33d0456ff7f5eb11c9d0aa88f6a4a874eb4de5d",
+    "labs/how-fast-is-it/out/own-timer.txt": "4b0b38a076fd1a0b40ff6de42bd90c71291484aa5a0aee4b74c4211f9b685218",
+    "labs/how-fast-is-it/out/profiled.txt": "ea941f452006ff2c8d98513cf08d4ab2c96c63beaa5dce36bc7ce953ff7028e3",
+    "labs/how-fast-is-it/out/quick-report.txt": "648ef103b70059a132d92e1a29712c450dfdfd678a09c2707d8aea5f14a1bc1d",
+    "labs/how-fast-is-it/out/same-growth.txt": "966122e70bfa8c0916a4de041ac18825c93859b5f246e81091be9d3f9ef4d18f",
+    "labs/how-fast-is-it/out/sampled-refused.txt": "2155a310861ab3516afd79698d51e4f85b9b74891eac51e70f31d62218aa2cde",
+    "labs/how-fast-is-it/out/single-run.txt": "cf1918e63e8728a82ba5db052f52491c45b6dfe0d7ce39a745ed94f03303b8d9",
+    "labs/how-fast-is-it/repeats.py": "7ffd0afd651443dea202c797d6d703281ffc74b23f59d5eb501b7c86a5581da9",
+    "labs/how-fast-is-it/shopping_text.py": "88ed68422300cb6aaa582cadaf084f42b77521c3bffdc86fdafc4a45c52b9629",
+    "labs/how-fast-is-it/single_run.py": "39b473018e746d1d7eeee87bf57a5412efd88fe35a4cb9f268584df39c4f0809",
+    "labs/how-fast-is-it/slow_report.py": "bea35881633bbf9e01b8a8b93b89cd4c6829418eb63ed6a3259b6cf326e26fdc",
+    "labs/how-fast-is-it/solutions/front_or_back.py": "0019874c5bff757fb25925a7f6187421f4a30d48dd73274d133716bee2a22d70",
+    "labs/how-fast-is-it/solutions/longest_line.py": "9fee261fe09aa95fce66a9570cab751a2349200bba578b21abb57db3fd8937ef",
+    "labs/how-fast-is-it/solutions/own_timer.py": "9c0e476a211d7ea394b586b46eec529f23dc8d8d8fe69e4b697cda2d3304219b",
+    "labs/how-fast-is-it/solutions/quick_report.py": "ab294d58648323596607d72163a24c7976dfa7c52b89453a014e9e71537bf279",
+    "labs/how-fast-is-it/solutions/same_growth.py": "6b2bc12d1e6ded18713030c503e1aafa07979a2f187faedd865bd61cc60e8a62"
+  }
+}

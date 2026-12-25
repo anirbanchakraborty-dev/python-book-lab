@@ -1,0 +1,3 @@
+twofreeseats
+ValueError: map() argument 2 is shorter than argument 1
+without strict: [5, 9]

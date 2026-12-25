@@ -1,0 +1,12 @@
+try and finally, written at every use
+  the door opens
+  the cat walks in
+  the door shuts
+What with does, by hand
+  the door opens
+  the cat walks in
+  the door shuts
+with
+  the door opens
+  the cat walks in
+  the door shuts

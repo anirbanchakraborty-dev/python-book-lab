@@ -1,0 +1,3 @@
+without a cycle: 10 characters in the file
+with a cycle: 0 characters in the file
+after gc.collect(): 0 characters in the file

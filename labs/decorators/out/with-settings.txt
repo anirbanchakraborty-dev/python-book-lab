@@ -1,0 +1,7 @@
+repeat(3) makes a decorator
+the decorator is given ring
+The program starts
+the wrapper is called
+   front bell
+   front bell
+   front bell

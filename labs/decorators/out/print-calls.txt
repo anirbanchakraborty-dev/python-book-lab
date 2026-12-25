@@ -1,0 +1,15 @@
+call   ticket_price(15)
+return ticket_price(15) -> 6
+call   ticket_price(40, evening=True)
+return ticket_price(40, evening=True) -> 15
+21
+
+call   factorial(3)
+call   factorial(2)
+call   factorial(1)
+call   factorial(0)
+return factorial(0) -> 1
+return factorial(1) -> 1
+return factorial(2) -> 2
+return factorial(3) -> 6
+6

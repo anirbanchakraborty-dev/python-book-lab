@@ -1,0 +1,8 @@
+ClockRadio
+  order: ClockRadio, Clock, Radio, Device, object
+  sound: tick
+  power: cable
+RadioClock
+  order: RadioClock, Radio, Clock, Device, object
+  sound: music
+  power: cable

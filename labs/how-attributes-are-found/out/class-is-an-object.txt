@@ -1,0 +1,4 @@
+type of a cup: Cup
+type of the class: type
+made by a call to type: Mug 350 ml
+with a parent class: 350 ml True

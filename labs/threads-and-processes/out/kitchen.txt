@@ -1,0 +1,2 @@
+served: ['soup', 'rice', 'fish', 'cake']
+nothing lost, and in the same order: True

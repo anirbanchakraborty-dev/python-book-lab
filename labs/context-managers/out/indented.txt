@@ -1,0 +1,6 @@
+Trip
+    Monday
+        train at 9:00
+        museum
+    Tuesday
+Packing list

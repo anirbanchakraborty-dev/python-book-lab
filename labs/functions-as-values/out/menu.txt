@@ -1,0 +1,15 @@
+a  add an item
+s  show the list
+c  empty the list
+Choice, or q to stop: a
+Item: tea
+Choice, or q to stop: a
+Item: bread
+Choice, or q to stop: show
+There is no 'show'. Choose from a, s, c.
+Choice, or q to stop: s
+tea, bread
+Choice, or q to stop: c
+Choice, or q to stop: S
+The list is empty.
+Choice, or q to stop: q

@@ -1,0 +1,8 @@
+connected
+          tick 1
+18 degrees
+          tick 2
+21 degrees
+          tick 3
+19 degrees
+connection closed

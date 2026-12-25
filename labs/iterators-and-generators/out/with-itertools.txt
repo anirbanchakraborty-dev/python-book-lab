@@ -1,0 +1,11 @@
+count, without an end, cut short by islice
+  [10, 15, 20, 25]
+chain, one list after another
+  ['Mon', 'Tue', 'Sat', 'Sun']
+takewhile, up to the first that fails
+  [5, 12]
+pairwise, each value with the next
+  [(18, 21), (21, 20), (20, 25)]
+  changes: [3, -1, 5]
+batched, in groups
+  [('A', 'B', 'C'), ('D', 'E', 'F'), ('G',)]

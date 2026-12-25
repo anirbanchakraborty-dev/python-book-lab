@@ -1,0 +1,4 @@
+beach.jpg is in photos
+del photos
+    photos is freed
+beach.jpg is in None

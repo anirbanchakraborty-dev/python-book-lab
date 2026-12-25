@@ -1,0 +1,55 @@
+[[run]]
+name = "for-by-hand"
+file = "for_by_hand.py"
+
+[[run]]
+name = "pauses"
+file = "pauses.py"
+
+[[run]]
+name = "first-error"
+steps = ["write_log.py", "first_error.py"]
+
+[[run]]
+name = "tree-walk"
+file = "tree_walk.py"
+
+[[run]]
+name = "chain-of-three"
+file = "chain_of_three.py"
+
+[[run]]
+name = "in-parentheses"
+file = "in_parentheses.py"
+
+[[run]]
+name = "second-pass"
+file = "second_pass.py"
+
+[[run]]
+name = "second-pass-repaired"
+file = "second_pass_repaired.py"
+
+[[run]]
+name = "with-itertools"
+file = "with_itertools.py"
+
+[[run]]
+name = "running-average"
+file = "solutions/running_average.py"
+
+[[run]]
+name = "pages"
+file = "solutions/pages.py"
+
+[[run]]
+name = "playlist"
+file = "solutions/playlist.py"
+
+[[run]]
+name = "two-at-once"
+file = "solutions/two_at_once.py"
+
+[[run]]
+name = "nested-boxes"
+file = "solutions/nested_boxes.py"

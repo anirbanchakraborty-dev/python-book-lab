@@ -1,0 +1,8 @@
+call 1 of round
+4
+call 2 of round
+3.14
+call 1 of sorted
+['c', 'b', 'a']
+call 3 of round
+10.0

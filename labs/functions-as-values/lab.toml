@@ -1,0 +1,74 @@
+[[run]]
+name = "like-any-value"
+file = "like_any_value.py"
+
+[[run]]
+name = "clean-up"
+file = "clean_up.py"
+
+[[run]]
+name = "remembers"
+file = "remembers.py"
+
+[[run]]
+name = "queue-tickets"
+file = "queue_tickets.py"
+
+[[run]]
+name = "without-nonlocal"
+file = "without_nonlocal.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "any-arguments"
+file = "any_arguments.py"
+
+[[run]]
+name = "map-filter-partial"
+file = "map_filter_partial.py"
+
+# Placeholder and the strict setting of map were added in Python 3.14.
+[[run]]
+name = "newer-forms"
+file = "newer_forms.py"
+since = "3.14"
+
+[[run]]
+name = "last-value"
+file = "last_value.py"
+
+[[run]]
+name = "last-value-repaired"
+file = "last_value_repaired.py"
+
+[[run]]
+name = "call-counter"
+file = "solutions/call_counter.py"
+
+[[run]]
+name = "menu"
+file = "solutions/menu.py"
+talk = [
+  ["Choice, or q to stop: ", "a"],
+  ["Item: ", "tea"],
+  ["Choice, or q to stop: ", "a"],
+  ["Item: ", "bread"],
+  ["Choice, or q to stop: ", "show"],
+  ["Choice, or q to stop: ", "s"],
+  ["Choice, or q to stop: ", "c"],
+  ["Choice, or q to stop: ", "S"],
+  ["Choice, or q to stop: ", "q"],
+]
+
+[[run]]
+name = "join-two"
+file = "solutions/join_two.py"
+
+[[run]]
+name = "own-partial"
+file = "solutions/own_partial.py"
+
+[[run]]
+name = "late-or-early"
+file = "solutions/late_or_early.py"

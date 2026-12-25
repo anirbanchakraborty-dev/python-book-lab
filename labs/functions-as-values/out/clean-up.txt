@@ -1,0 +1,10 @@
+start        '  Two   Tickets to  OSLO!! '
+one_space    'Two Tickets to OSLO!!'
+no_end_mark  'Two Tickets to OSLO'
+lower        'two tickets to oslo'
+
+The end mark first, while a space still hides it
+start        '  Two   Tickets to  OSLO!! '
+no_end_mark  '  Two   Tickets to  OSLO!! '
+one_space    'Two Tickets to OSLO!!'
+lower        'two tickets to oslo!!'

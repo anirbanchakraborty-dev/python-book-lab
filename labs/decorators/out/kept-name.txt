@@ -1,0 +1,3 @@
+without wraps: wrapper None
+with wraps:    edge - Return the way around a rectangle.
+the function inside: 14 True

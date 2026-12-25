@@ -1,0 +1,3 @@
+10
+a later argument wins: 1010
+NOTICE: the shop closes at 6!

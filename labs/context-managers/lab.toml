@@ -1,0 +1,56 @@
+[[run]]
+name = "setting"
+file = "setting.py"
+
+[[run]]
+name = "with-and-finally"
+file = "with_and_finally.py"
+
+[[run]]
+name = "from-a-generator"
+file = "from_a_generator.py"
+
+[[run]]
+name = "without-finally"
+file = "without_finally.py"
+
+[[run]]
+name = "several"
+file = "several.py"
+
+[[run]]
+name = "ready-made"
+file = "ready_made.py"
+
+[[run]]
+name = "hides-error"
+file = "hides_error.py"
+
+[[run]]
+name = "hides-error-repaired"
+file = "hides_error_repaired.py"
+exit = 1
+match = "latest"
+
+# The measured times differ from run to run.
+[[run]]
+name = "timed-block"
+file = "solutions/timed_block.py"
+match = "pattern"
+pattern = 'the block took \d+\.\d\d seconds\nstopped early, after \d+\.\d\d seconds'
+
+[[run]]
+name = "work-folder"
+file = "solutions/work_folder.py"
+
+[[run]]
+name = "complete-file"
+file = "solutions/complete_file.py"
+
+[[run]]
+name = "indented"
+file = "solutions/indented.py"
+
+[[run]]
+name = "only-these"
+file = "solutions/only_these.py"
