@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/not_yet_defined.py", line 1, in <module>
+    class Duration:
+  File "/Users/reader/programming/not_yet_defined.py", line 7, in Duration
+    def __add__(self, other: Duration) -> Duration:
+                             ^^^^^^^^
+NameError: name 'Duration' is not defined

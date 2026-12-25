@@ -1,0 +1,99 @@
+[[run]]
+name = "commands-with-if"
+file = "commands_with_if.py"
+talk = [["> ", "move north"], ["> ", "move up"], ["> ", "take key"], ["> ", "take"], ["> ", "sing"], ["> ", ""], ["> ", "quit"]]
+
+[[run]]
+name = "commands-with-match"
+file = "commands_with_match.py"
+talk = [["> ", "move north"], ["> ", "move up"], ["> ", "take key"], ["> ", "take"], ["> ", "sing"], ["> ", ""], ["> ", "quit"]]
+
+[[run]]
+name = "text-typo"
+file = "text_typo.py"
+
+[[run]]
+name = "sizes"
+file = "sizes.py"
+
+[[run]]
+name = "sizes-checked"
+command = ["-m", "mypy", "--strict", "sizes.py"]
+exit = 1
+
+[[run]]
+name = "enum-typo"
+file = "enum_typo.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "size-from-text"
+file = "size_from_text.py"
+talk = [["Size: ", "huge"], ["Size: ", "Large"]]
+
+[[run]]
+name = "plain-values"
+file = "plain_values.py"
+
+[[run]]
+name = "match-enum"
+file = "match_enum.py"
+
+[[run]]
+name = "match-tuples"
+file = "match_tuples.py"
+
+[[run]]
+name = "match-lists"
+file = "match_lists.py"
+
+[[run]]
+name = "match-dictionaries"
+file = "match_dictionaries.py"
+
+[[run]]
+name = "match-objects"
+file = "match_objects.py"
+
+[[run]]
+name = "no-case-fits"
+file = "no_case_fits.py"
+
+[[run]]
+name = "bare-name"
+file = "bare_name.py"
+exit = 1
+
+[[run]]
+name = "bare-name-last"
+file = "bare_name_last.py"
+
+[[run]]
+name = "bare-name-repaired"
+file = "bare_name_repaired.py"
+
+[[run]]
+name = "traffic-light"
+file = "solutions/traffic_light.py"
+
+[[run]]
+name = "shapes"
+file = "solutions/shapes.py"
+
+[[run]]
+name = "records"
+file = "solutions/records.py"
+
+[[run]]
+name = "more-commands"
+file = "solutions/more_commands.py"
+talk = [["> ", "take lamp"], ["> ", "take rope map"], ["> ", "drop key"], ["> ", "drop lamp"], ["> ", "look"], ["> ", "drop"], ["> ", "quit"]]
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"
+
+[[run]]
+name = "checked"
+command = ["-m", "mypy", "--strict", "match_enum.py", "match_objects.py", "solutions/traffic_light.py", "solutions/shapes.py"]

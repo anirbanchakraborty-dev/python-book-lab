@@ -1,0 +1,4 @@
+  0 s  green
+ 30 s  yellow
+ 34 s  red
+ 60 s  green

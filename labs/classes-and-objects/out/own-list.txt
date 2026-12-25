@@ -1,0 +1,4 @@
+Anna ['bread']
+Omar ['nails']
+False
+{'owner': 'Anna', 'items': ['bread']}

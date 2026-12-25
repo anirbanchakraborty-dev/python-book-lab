@@ -1,0 +1,3 @@
+packed: Your parcel leaves today.
+on the way: Your parcel is on the road.
+delivered: Your parcel is at the door.

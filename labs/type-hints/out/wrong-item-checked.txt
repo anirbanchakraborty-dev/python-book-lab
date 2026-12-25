@@ -1,0 +1,2 @@
+wrong_item.py:7: error: Argument 1 to "append" of "list" has incompatible type "str"; expected "float"  [arg-type]
+Found 1 error in 1 file (checked 1 source file)

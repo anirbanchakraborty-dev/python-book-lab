@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/self_left_out.py", line 14, in <module>
+    anna.show()
+    ~~~~~~~~~^^
+  File "/Users/reader/programming/self_left_out.py", line 10, in show
+    print(self.owner, balance)
+                      ^^^^^^^
+NameError: name 'balance' is not defined. Did you mean: 'self.balance'?

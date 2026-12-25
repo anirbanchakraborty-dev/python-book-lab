@@ -1,0 +1,9 @@
+Usage: python3 main.py DATE COMMAND
+  import FILE.csv
+  book CODE TITLE AUTHOR
+  member CODE NAME
+  lend BOOK MEMBER
+  return BOOK
+  lost BOOK
+  list
+  overdue

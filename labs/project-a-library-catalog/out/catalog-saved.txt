@@ -1,0 +1,37 @@
+Books added: 3
+Member added: Anna Berg
+Lent to Anna Berg until 2027-03-22
+{
+  "members": [
+    {
+      "code": "M1",
+      "name": "Anna Berg"
+    }
+  ],
+  "books": [
+    {
+      "code": "B1",
+      "title": "The Harbor",
+      "author": "Mei Lin",
+      "status": "lent",
+      "loan": {
+        "member": "M1",
+        "due": "2027-03-22"
+      }
+    },
+    {
+      "code": "B2",
+      "title": "Winter Bread",
+      "author": "Leo Costa",
+      "status": "available",
+      "loan": null
+    },
+    {
+      "code": "B3",
+      "title": "Island Maps",
+      "author": "Mei Lin",
+      "status": "available",
+      "loan": null
+    }
+  ]
+}

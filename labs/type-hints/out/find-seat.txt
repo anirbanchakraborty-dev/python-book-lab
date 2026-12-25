@@ -1,0 +1,6 @@
+Row A, seat 14, next to seat 15
+Traceback (most recent call last):
+  File "/Users/reader/programming/find_seat.py", line 10, in <module>
+    print(f"Row {row}, seat {seat}, next to seat {seat + 1}")
+                                                  ~~~~~^~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'

@@ -1,0 +1,4 @@
+ANNA
+Refused: the box is full
+42
+Refused: the box is empty

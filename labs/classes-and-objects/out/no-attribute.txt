@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/no_attribute.py", line 10, in <module>
+    print(anna.balence)
+          ^^^^^^^^^^^^
+AttributeError: 'SavingsAccount' object has no attribute 'balence'. Did you mean '.balance' instead of '.balence'?

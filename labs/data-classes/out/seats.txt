@@ -1,0 +1,4 @@
+C12 is sold
+C13 is sold
+C12 is taken
+2

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/method_missing.py", line 19, in <module>
+    exporter = CsvExporter()
+TypeError: Can't instantiate abstract class CsvExporter without an implementation for abstract method 'line'

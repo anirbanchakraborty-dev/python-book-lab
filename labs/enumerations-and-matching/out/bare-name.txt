@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/bare_name.py", line 8
+    case RED:
+         ^^^
+SyntaxError: name capture 'RED' makes remaining patterns unreachable

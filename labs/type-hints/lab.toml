@@ -1,0 +1,195 @@
+[[run]]
+name = "phone-book"
+file = "phone_book.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "phone-book-checked"
+command = ["-m", "mypy", "phone_book.py"]
+exit = 1
+
+[[run]]
+name = "phone-book-repaired"
+file = "phone_book_repaired.py"
+
+[[run]]
+name = "phone-book-repaired-checked"
+command = ["-m", "mypy", "phone_book_repaired.py"]
+
+[[run]]
+name = "hints-kept"
+file = "hints_kept.py"
+
+[[run]]
+name = "hint-ignored"
+file = "hint_ignored.py"
+
+[[run]]
+name = "hint-ignored-checked"
+command = ["-m", "mypy", "hint_ignored.py"]
+exit = 1
+
+[[run]]
+name = "age-not-converted"
+file = "age_not_converted.py"
+exit = 1
+match = "latest"
+talk = [["Age: ", "30"]]
+
+[[run]]
+name = "age-not-converted-checked"
+command = ["-m", "mypy", "age_not_converted.py"]
+exit = 1
+
+[[run]]
+name = "age-converted"
+file = "age_converted.py"
+talk = [["Age: ", "thirty"], ["Age: ", "30"]]
+
+[[run]]
+name = "collections-hinted"
+file = "collections_hinted.py"
+
+[[run]]
+name = "collections-hinted-checked"
+command = ["-m", "mypy", "collections_hinted.py"]
+
+[[run]]
+name = "wrong-item"
+file = "wrong_item.py"
+
+[[run]]
+name = "wrong-item-checked"
+command = ["-m", "mypy", "wrong_item.py"]
+exit = 1
+
+[[run]]
+name = "empty-list"
+file = "empty_list.py"
+
+[[run]]
+name = "empty-list-checked"
+command = ["-m", "mypy", "empty_list.py"]
+exit = 1
+
+[[run]]
+name = "literal"
+file = "literal_size.py"
+
+[[run]]
+name = "literal-checked"
+command = ["-m", "mypy", "literal_size.py"]
+exit = 1
+
+[[run]]
+name = "typed-dict"
+file = "typed_dict.py"
+
+[[run]]
+name = "typed-dict-checked"
+command = ["-m", "mypy", "typed_dict.py"]
+exit = 1
+
+[[run]]
+name = "named-type"
+file = "named_type.py"
+
+[[run]]
+name = "named-type-checked"
+command = ["-m", "mypy", "named_type.py"]
+
+[[run]]
+name = "not-yet-defined"
+file = "not_yet_defined.py"
+since = "3.14"
+
+[[run]]
+name = "not-yet-defined-3-12"
+file = "not_yet_defined.py"
+match = "manual"
+exit = 1
+
+[[run]]
+name = "in-quotation-marks"
+file = "in_quotation_marks.py"
+
+[[run]]
+name = "future-import"
+file = "future_import.py"
+
+[[run]]
+name = "unhinted"
+file = "unhinted.py"
+
+[[run]]
+name = "unhinted-checked"
+command = ["-m", "mypy", "unhinted.py"]
+
+[[run]]
+name = "unhinted-strict"
+command = ["-m", "mypy", "--strict", "unhinted.py"]
+exit = 1
+
+[[run]]
+name = "report-first-hints"
+file = "report_first_hints.py"
+args = ["expenses.csv"]
+
+[[run]]
+name = "report-first-hints-checked"
+command = ["-m", "mypy", "report_first_hints.py"]
+exit = 1
+
+[[run]]
+name = "report-repaired"
+file = "solutions/report_repaired.py"
+args = ["expenses.csv"]
+
+[[run]]
+name = "report-repaired-checked"
+command = ["-m", "mypy", "--strict", "solutions/report_repaired.py"]
+
+[[run]]
+name = "add-hints"
+file = "solutions/add_hints.py"
+
+[[run]]
+name = "add-hints-checked"
+command = ["-m", "mypy", "--strict", "solutions/add_hints.py"]
+
+[[run]]
+name = "find-seat"
+file = "find_seat.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "find-seat-checked"
+command = ["-m", "mypy", "find_seat.py"]
+exit = 1
+
+[[run]]
+name = "find-seat-repaired"
+file = "solutions/find_seat_repaired.py"
+
+[[run]]
+name = "find-seat-repaired-checked"
+command = ["-m", "mypy", "--strict", "solutions/find_seat_repaired.py"]
+
+[[run]]
+name = "weather-record"
+file = "solutions/weather_record.py"
+
+[[run]]
+name = "weather-record-checked"
+command = ["-m", "mypy", "--strict", "solutions/weather_record.py"]
+
+[[run]]
+name = "predict"
+file = "predict.py"
+
+[[run]]
+name = "predict-checked"
+command = ["-m", "mypy", "predict.py"]
+exit = 1

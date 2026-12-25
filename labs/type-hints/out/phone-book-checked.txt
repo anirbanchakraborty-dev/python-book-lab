@@ -1,0 +1,5 @@
+phone_book.py:7: error: Unsupported operand types for + ("str" and "None")  [operator]
+phone_book.py:7: note: Right operand is of type "str | None"
+phone_book.py:8: error: Unsupported operand types for + ("str" and "None")  [operator]
+phone_book.py:8: note: Right operand is of type "str | None"
+Found 2 errors in 1 file (checked 1 source file)

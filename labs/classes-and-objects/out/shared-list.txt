@@ -1,0 +1,4 @@
+Anna ['bread', 'nails']
+Omar ['bread', 'nails']
+True
+{'owner': 'Anna'}

@@ -1,0 +1,2 @@
+Half a catalog is written.
+Refused: catalog.json cannot be read

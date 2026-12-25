@@ -1,0 +1,5 @@
+Song(title='Rain', seconds=185)
+True
+False
+Rain 190
+Song(title='Early Bus', seconds=240)

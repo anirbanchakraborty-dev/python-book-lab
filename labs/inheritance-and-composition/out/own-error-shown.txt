@@ -1,0 +1,8 @@
+Left: 8
+Traceback (most recent call last):
+  File "/Users/reader/programming/own_error_shown.py", line 13, in <module>
+    print("Left:", pay(20, 45))
+                   ~~~^^^^^^^^
+  File "/Users/reader/programming/own_error_shown.py", line 8, in pay
+    raise NotEnoughMoney(f"{price - balance} more is needed")
+NotEnoughMoney: 25 more is needed

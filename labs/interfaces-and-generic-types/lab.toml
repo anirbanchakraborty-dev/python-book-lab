@@ -1,0 +1,105 @@
+[[run]]
+name = "export-report"
+file = "export_report.py"
+
+[[run]]
+name = "export-report-checked"
+command = ["-m", "mypy", "--strict", "export_report.py"]
+
+[[run]]
+name = "no-write"
+file = "no_write.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "no-write-checked"
+command = ["-m", "mypy", "no_write.py"]
+exit = 1
+
+[[run]]
+name = "abstract-class"
+file = "abstract_class.py"
+
+[[run]]
+name = "abstract-used"
+file = "abstract_used.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "method-missing"
+file = "method_missing.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "method-missing-checked"
+command = ["-m", "mypy", "method_missing.py"]
+exit = 1
+
+[[run]]
+name = "first-object"
+file = "first_object.py"
+
+[[run]]
+name = "first-object-checked"
+command = ["-m", "mypy", "first_object.py"]
+exit = 1
+
+[[run]]
+name = "first-of-any-type"
+file = "first_of_any_type.py"
+
+[[run]]
+name = "first-of-any-type-checked"
+command = ["-m", "mypy", "--strict", "first_of_any_type.py"]
+
+[[run]]
+name = "waiting-line"
+file = "waiting_line.py"
+
+[[run]]
+name = "waiting-line-checked"
+command = ["-m", "mypy", "--strict", "waiting_line.py"]
+
+[[run]]
+name = "waiting-line-wrong"
+file = "waiting_line_wrong.py"
+
+[[run]]
+name = "waiting-line-wrong-checked"
+command = ["-m", "mypy", "waiting_line_wrong.py"]
+exit = 1
+
+[[run]]
+name = "longest"
+file = "longest.py"
+
+[[run]]
+name = "longest-checked"
+command = ["-m", "mypy", "--strict", "longest.py"]
+
+[[run]]
+name = "storage"
+file = "solutions/storage.py"
+
+[[run]]
+name = "typed-box"
+file = "solutions/typed_box.py"
+
+[[run]]
+name = "basket"
+file = "solutions/basket.py"
+
+[[run]]
+name = "without-repeats"
+file = "solutions/without_repeats.py"
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"
+
+[[run]]
+name = "solutions-checked"
+command = ["-m", "mypy", "--strict", "solutions/storage.py", "solutions/typed_box.py", "solutions/basket.py", "solutions/without_repeats.py"]

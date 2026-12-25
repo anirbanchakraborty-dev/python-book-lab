@@ -1,0 +1,3 @@
+The walk ends at Square(0, 2)
+Different squares: 5
+True False

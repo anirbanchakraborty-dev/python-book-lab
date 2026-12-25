@@ -1,0 +1,2 @@
+sizes.py:26: error: Non-overlapping equality check (left operand type: "Literal[Size.LARGE]", right operand type: "Literal['large']")  [comparison-overlap]
+Found 1 error in 1 file (checked 1 source file)

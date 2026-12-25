@@ -1,0 +1,6 @@
+2 2
+3 3
+3 5
+{'owner': 'Anna', 'balance': 100}
+{'owner': 'Omar', 'balance': 100, 'interest': 5}
+103.0 105.0

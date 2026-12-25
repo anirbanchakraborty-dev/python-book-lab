@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/no_hint_given.py", line 13, in <module>
+    print(Song("Rain", 185, stars=5))
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Song.__init__() got an unexpected keyword argument 'stars'

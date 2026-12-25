@@ -1,0 +1,6 @@
+0 h 10 min
+0 h 25 min
+2 h 50 min
+In all: 3 h 25 min
+Longest: 2 h 50 min
+[Duration(0, 25), Duration(2, 50), Duration(0, 10)]

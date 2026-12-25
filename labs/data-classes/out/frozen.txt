@@ -1,0 +1,5 @@
+FrozenInstanceError: cannot assign to field 'row'
+Place(name='Harbor', column=4, row=7)
+3
+Place(name='Harbor', column=4, row=8)
+Place(name='Harbor', column=4, row=7)

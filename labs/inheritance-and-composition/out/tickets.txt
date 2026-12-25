@@ -1,0 +1,5 @@
+Bus 4: 10 trips cost 30
+Bus 4: 10 trips cost 60
+Bus 4: 30 trips cost 90
+Bus 4: 30 trips cost 60
+{'line': 'Bus 4', 'fare': 3, 'monthly': 60}

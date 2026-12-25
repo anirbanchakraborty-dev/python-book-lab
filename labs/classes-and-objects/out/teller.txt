@@ -1,0 +1,12 @@
+What next? in 50
+Balance: 50
+What next? out ten
+Refused: ten is not a whole number
+What next? out 500
+Refused: there is only 50 in the account
+What next? give 5
+Refused: type in or out and an amount, or stop
+What next? out 20
+Balance: 30
+What next? stop
+Anna has 30.

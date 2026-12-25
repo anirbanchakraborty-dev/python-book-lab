@@ -1,0 +1,5 @@
+{'owner': 'Anna', 'balance': 50}
+{'owner': 'Omar', 'balance': 20}
+<class '__main__.SavingsAccount'>
+True
+False

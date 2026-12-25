@@ -1,0 +1,11 @@
+Books added: 3
+Member added: Anna Berg
+Member added: Omar Haddad
+Lent to Anna Berg until 2027-03-22
+Lent to Omar Haddad until 2027-03-31
+Nothing is late on 2027-03-22.
+The Harbor: Anna Berg, 1 day late
+The Harbor: Anna Berg, 11 days late
+Winter Bread: Omar Haddad, 2 days late
+Returned: The Harbor
+Winter Bread: Omar Haddad, 2 days late

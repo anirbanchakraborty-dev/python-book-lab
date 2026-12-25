@@ -1,0 +1,6 @@
+kitchen at 16: on
+kitchen at 18: on
+bedroom at 16: on
+bedroom at 18: off
+Refused: choose from 5 to 30
+20

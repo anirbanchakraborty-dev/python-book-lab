@@ -1,0 +1,4 @@
+B1 until 2027-03-22
+B2 until 2027-03-22
+B3 refused: Anna Berg already has 2 books
+B3 until 2027-03-22

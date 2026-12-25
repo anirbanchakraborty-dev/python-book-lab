@@ -1,0 +1,14 @@
+> move north
+You walk north.
+> move up
+There is no way up.
+> take key
+You take the key.
+> take
+Take what?
+> sing
+You cannot sing.
+> 
+Please type something.
+> quit
+Goodbye.

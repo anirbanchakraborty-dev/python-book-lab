@@ -1,0 +1,5 @@
+Ticket 90
+SeasonTicket 60
+Bicycle 15
+Cheapest: Bicycle
+Cheapest: Ticket

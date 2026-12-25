@@ -1,0 +1,5 @@
+circle     12.57
+square      9.00
+rectangle  10.00
+Refused: ('rectangle', 4, -1) is not a shape
+Refused: ('star', 5) is not a shape

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/abstract_used.py", line 12, in <module>
+    exporter = Exporter()
+TypeError: Can't instantiate abstract class Exporter without an implementation for abstract method 'line'

@@ -1,0 +1,98 @@
+[[run]]
+name = "song-by-hand"
+file = "song_by_hand.py"
+
+[[run]]
+name = "song"
+file = "song.py"
+
+[[run]]
+name = "with-defaults"
+file = "with_defaults.py"
+
+[[run]]
+name = "default-first"
+file = "default_first.py"
+match = "latest"
+
+[[run]]
+name = "no-hint"
+file = "no_hint.py"
+
+[[run]]
+name = "no-hint-repaired"
+file = "no_hint_repaired.py"
+
+[[run]]
+name = "no-hint-given"
+file = "no_hint_given.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "list-default"
+file = "list_default.py"
+
+[[run]]
+name = "list-factory"
+file = "list_factory.py"
+
+[[run]]
+name = "with-methods"
+file = "with_methods.py"
+
+[[run]]
+name = "frozen"
+file = "frozen.py"
+
+[[run]]
+name = "frozen-inside"
+file = "frozen_inside.py"
+match = "latest"
+
+[[run]]
+name = "as-dictionary"
+file = "as_dictionary.py"
+
+[[run]]
+name = "as-a-property"
+file = "as_a_property.py"
+
+[[run]]
+name = "property-set"
+file = "property_set.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "hints-not-checked"
+file = "hints_not_checked.py"
+
+[[run]]
+name = "hints-not-checked-checked"
+command = ["-m", "mypy", "hints_not_checked.py"]
+exit = 1
+
+[[run]]
+name = "recipe"
+file = "solutions/recipe.py"
+
+[[run]]
+name = "order"
+file = "solutions/order.py"
+
+[[run]]
+name = "seats"
+file = "solutions/seats.py"
+
+[[run]]
+name = "from-json"
+file = "solutions/from_json.py"
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"
+
+[[run]]
+name = "solutions-checked"
+command = ["-m", "mypy", "--strict", "solutions/recipe.py", "solutions/order.py", "solutions/seats.py", "solutions/from_json.py"]

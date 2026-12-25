@@ -1,0 +1,2 @@
+first_object.py:7: error: "object" has no attribute "upper"  [attr-defined]
+Found 1 error in 1 file (checked 1 source file)

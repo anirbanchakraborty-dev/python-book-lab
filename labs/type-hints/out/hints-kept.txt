@@ -1,0 +1,2 @@
+240.0
+{'price': <class 'float'>, 'percent': <class 'float'>, 'return': <class 'float'>}

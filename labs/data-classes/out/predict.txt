@@ -1,0 +1,3 @@
+True
+False
+Cup(drink='tea', spoons=0, extras=[])

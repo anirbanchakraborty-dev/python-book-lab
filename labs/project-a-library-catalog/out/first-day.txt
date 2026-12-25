@@ -1,0 +1,10 @@
+Books added: 3
+Book added: Night Trains
+Member added: Anna Berg
+Member added: Omar Haddad
+Lent to Anna Berg until 2027-03-22
+Lent to Omar Haddad until 2027-03-22
+B1  The Harbor    Mei Lin     lent, Anna Berg, due 2027-03-22
+B2  Winter Bread  Leo Costa   available
+B3  Island Maps   Mei Lin     available
+B5  Night Trains  Sofia Lind  lent, Omar Haddad, due 2027-03-22

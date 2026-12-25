@@ -1,0 +1,85 @@
+[[run]]
+name = "plain-object"
+file = "plain_object.py"
+match = "pattern"
+pattern = '<__main__\.Duration object at 0x[0-9A-Fa-f]+>\nFalse'
+
+[[run]]
+name = "printed"
+file = "printed.py"
+
+[[run]]
+name = "two-texts"
+file = "two_texts.py"
+
+[[run]]
+name = "printed-inside"
+file = "printed_inside.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "added"
+file = "added.py"
+
+[[run]]
+name = "added-to-a-number"
+file = "added_to_a_number.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "compared"
+file = "compared.py"
+
+[[run]]
+name = "not-ordered"
+file = "not_ordered.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "length-and-in"
+file = "length_and_in.py"
+
+[[run]]
+name = "empty-is-false"
+file = "empty_is_false.py"
+
+[[run]]
+name = "not-in-a-set"
+file = "not_in_a_set.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "in-a-set"
+file = "in_a_set.py"
+
+[[run]]
+name = "duration"
+file = "duration.py"
+
+[[run]]
+name = "song"
+file = "song.py"
+
+[[run]]
+name = "playlist"
+file = "solutions/playlist.py"
+
+[[run]]
+name = "hand-of-cards"
+file = "solutions/hand_of_cards.py"
+
+[[run]]
+name = "squares"
+file = "solutions/squares.py"
+
+[[run]]
+name = "money"
+file = "solutions/money.py"
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"

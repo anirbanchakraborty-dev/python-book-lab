@@ -1,0 +1,3 @@
+predict.py:7: error: Argument 1 to "repeat" has incompatible type "int"; expected "str"  [arg-type]
+predict.py:8: error: Incompatible types in assignment (expression has type "float", variable has type "int")  [assignment]
+Found 2 errors in 1 file (checked 1 source file)

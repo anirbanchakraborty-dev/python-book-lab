@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/account_refused.py", line 16, in <module>
+    anna.withdraw(30)
+    ~~~~~~~~~~~~~^^^^
+  File "/Users/reader/programming/account_refused.py", line 11, in withdraw
+    raise ValueError(f"there is only {self.balance} in the account")
+ValueError: there is only 0 in the account

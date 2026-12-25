@@ -1,0 +1,67 @@
+[[run]]
+name = "tickets"
+file = "tickets.py"
+
+[[run]]
+name = "same-method"
+file = "same_method.py"
+
+[[run]]
+name = "what-it-is"
+file = "what_it_is.py"
+
+[[run]]
+name = "add-to-a-method"
+file = "add_to_a_method.py"
+
+[[run]]
+name = "no-parent-init"
+file = "no_parent_init.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "own-error"
+file = "own_error.py"
+
+[[run]]
+name = "own-error-shown"
+file = "own_error_shown.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "error-family"
+file = "error_family.py"
+
+[[run]]
+name = "backpack-is-a-list"
+file = "backpack_is_a_list.py"
+
+[[run]]
+name = "backpack-has-a-list"
+file = "backpack_has_a_list.py"
+
+[[run]]
+name = "travel-card"
+file = "travel_card.py"
+
+[[run]]
+name = "delivery-extends"
+file = "solutions/delivery_extends.py"
+
+[[run]]
+name = "delivery-holds"
+file = "solutions/delivery_holds.py"
+
+[[run]]
+name = "shapes"
+file = "solutions/shapes.py"
+
+[[run]]
+name = "parking"
+file = "solutions/parking.py"
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"

@@ -1,0 +1,3 @@
+report_first_hints.py:44: error: Incompatible return value type (got "object", expected "str")  [return-value]
+report_first_hints.py:58: error: Unsupported operand types for + ("Decimal" and "object")  [operator]
+Found 2 errors in 1 file (checked 1 source file)

@@ -1,0 +1,2 @@
+hints_not_checked.py:12: error: Argument 2 to "Song" has incompatible type "str"; expected "int"  [arg-type]
+Found 1 error in 1 file (checked 1 source file)

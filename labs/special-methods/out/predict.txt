@@ -1,0 +1,5 @@
+3 apples
+[Box(3), Box(0)]
+3
+empty
+False

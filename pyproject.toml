@@ -8,6 +8,7 @@ requires-python = ">=3.12"
 
 [dependency-groups]
 dev = [
+    "mypy==2.5.0",
     "pytest>=8",
     "tabulate==0.10.0",
     "tzdata; sys_platform == 'win32'",

@@ -1,0 +1,6 @@
+True False
+Traceback (most recent call last):
+  File "/Users/reader/programming/added_to_a_number.py", line 16, in <module>
+    print(film + 5)
+          ~~~~~^~~
+TypeError: unsupported operand type(s) for +: 'Duration' and 'int'

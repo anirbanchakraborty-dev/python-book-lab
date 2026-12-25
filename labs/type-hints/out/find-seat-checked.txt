@@ -1,0 +1,4 @@
+find_seat.py:1: error: Missing return statement  [return]
+find_seat.py:10: error: Unsupported operand types for + ("None" and "int")  [operator]
+find_seat.py:10: note: Left operand is of type "int | None"
+Found 2 errors in 1 file (checked 1 source file)

@@ -1,0 +1,92 @@
+[[run]]
+name = "without-a-class"
+file = "without_a_class.py"
+
+[[run]]
+name = "savings-account"
+file = "savings_account.py"
+
+[[run]]
+name = "account-refused"
+file = "account_refused.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "two-objects"
+file = "two_objects.py"
+
+[[run]]
+name = "self-by-hand"
+file = "self_by_hand.py"
+
+[[run]]
+name = "two-names"
+file = "two_names.py"
+
+[[run]]
+name = "teller"
+file = "teller.py"
+talk = [["What next? ", "in 50"], ["What next? ", "out ten"], ["What next? ", "out 500"], ["What next? ", "give 5"], ["What next? ", "out 20"], ["What next? ", "stop"]]
+
+[[run]]
+name = "new-attribute"
+file = "new_attribute.py"
+
+[[run]]
+name = "no-attribute"
+file = "no_attribute.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "underscore"
+file = "underscore.py"
+
+[[run]]
+name = "class-data"
+file = "class_data.py"
+
+[[run]]
+name = "other-ways-in"
+file = "other_ways_in.py"
+
+[[run]]
+name = "no-self"
+file = "no_self.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "self-left-out"
+file = "self_left_out.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "shared-list"
+file = "shared_list.py"
+
+[[run]]
+name = "own-list"
+file = "own_list.py"
+
+[[run]]
+name = "stopwatch"
+file = "solutions/stopwatch.py"
+
+[[run]]
+name = "playlist"
+file = "solutions/playlist.py"
+
+[[run]]
+name = "thermostat"
+file = "solutions/thermostat.py"
+
+[[run]]
+name = "ticket-numbers"
+file = "solutions/ticket_numbers.py"
+
+[[run]]
+name = "predict"
+file = "solutions/predict.py"

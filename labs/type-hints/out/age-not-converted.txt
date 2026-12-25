@@ -1,0 +1,6 @@
+Age: 30
+Traceback (most recent call last):
+  File "/Users/reader/programming/age_not_converted.py", line 2, in <module>
+    print("Next year:", age + 1)
+                        ~~~~^~~
+TypeError: can only concatenate str (not "int") to str

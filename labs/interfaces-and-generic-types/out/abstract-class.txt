@@ -1,0 +1,4 @@
+food      100
+travel     60
+food,100
+travel,60

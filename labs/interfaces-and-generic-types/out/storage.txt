@@ -1,0 +1,5 @@
+MemoryStorage 2
+FileStorage 2
+{"Anna": 2, "Omar": 1}
+A new MemoryStorage: 0
+A new FileStorage: 2

@@ -1,0 +1,6 @@
+1 h 45 min
+Traceback (most recent call last):
+  File "/Users/reader/programming/printed_inside.py", line 13, in <module>
+    print(film)
+    ~~~~~^^^^^^
+TypeError: Duration.__str__() must return a str, not NoneType

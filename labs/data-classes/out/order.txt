@@ -1,0 +1,5 @@
+0
+3 x notebook    9.60
+1 x pencil      0.85
+Total: 10.45
+{'item': 'notebook', 'price': Decimal('3.20'), 'count': 3}

@@ -1,0 +1,4 @@
+Anna 50
+Omar 20
+True
+False

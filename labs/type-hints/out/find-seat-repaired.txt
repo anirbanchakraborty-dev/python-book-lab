@@ -1,0 +1,2 @@
+Row A, seat 14, next to seat 15
+Row B is full.

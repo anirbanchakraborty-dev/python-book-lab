@@ -1,0 +1,3 @@
+Song(title='Rain', seconds=180, stars=None)
+Song(title='Early Bus', seconds=240, stars=None)
+Song(title='Last Light', seconds=180, stars=5)

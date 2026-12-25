@@ -1,0 +1,4 @@
+Rectangle  10.00
+Square      9.00
+Circle      3.14
+In all     22.14

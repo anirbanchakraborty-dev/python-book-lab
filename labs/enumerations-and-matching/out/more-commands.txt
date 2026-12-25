@@ -1,0 +1,14 @@
+> take lamp
+Taken: lamp
+> take rope map
+Taken: rope, map
+> drop key
+You have no key.
+> drop lamp
+Dropped: lamp
+> look
+You carry: rope, map
+> drop
+Drop what?
+> quit
+Goodbye.

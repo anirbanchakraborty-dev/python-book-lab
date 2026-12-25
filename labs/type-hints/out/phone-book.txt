@@ -1,0 +1,6 @@
+Call 555 0142
+Traceback (most recent call last):
+  File "/Users/reader/programming/phone_book.py", line 8, in <module>
+    print("Call " + find_number(numbers, "Omar"))
+          ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: can only concatenate str (not "NoneType") to str

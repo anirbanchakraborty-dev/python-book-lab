@@ -1,0 +1,4 @@
+Anna 0
+Anna 50
+Refused: there is only 50 in the account
+Anna 50

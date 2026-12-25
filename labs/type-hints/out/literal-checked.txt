@@ -1,0 +1,2 @@
+literal_size.py:13: error: Argument 1 to "price" has incompatible type "Literal['smal']"; expected "Literal['small', 'large']"  [arg-type]
+Found 1 error in 1 file (checked 1 source file)

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/no_write.py", line 16, in <module>
+    export({"food": 100, "travel": 60}, "report.txt")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/reader/programming/no_write.py", line 13, in export
+    target.write(f"{name}: {amount}\n")
+    ^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'write'

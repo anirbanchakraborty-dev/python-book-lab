@@ -1,0 +1,2 @@
+Playlist(name='Morning', songs=['Rain'])
+Playlist(name='Evening', songs=[])

@@ -1,0 +1,2 @@
+<__main__.Duration object at 0x10760cad0>
+False

@@ -1,0 +1,4 @@
+Song(title='Rain', seconds=185)
+5 0
+True
+['title', 'seconds']

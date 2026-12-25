@@ -1,0 +1,4 @@
+Book(code='B1', title='The Harbor', author='Mei Lin', status=<Status.AVAILABLE: 'available'>, loan=None)
+The Harbor is lent
+Anna Berg
+2027-03-22

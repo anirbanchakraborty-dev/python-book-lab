@@ -1,0 +1,2 @@
+empty_list.py:1: error: Need type annotation for "guests" (hint: "guests: list[<type>] = ...")  [var-annotated]
+Found 1 error in 1 file (checked 1 source file)

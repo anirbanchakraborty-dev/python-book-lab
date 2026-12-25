@@ -1,0 +1,6 @@
+Done: KM 482
+Done: TR 119
+ParkFull: no place for LO 700
+NotParked: LO 700 is not here
+Done: TR 119
+Done: LO 700

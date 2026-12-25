@@ -1,0 +1,5 @@
+(0, 0) at the market
+(0, 3) 3 streets north
+(5, 0) 5 streets east
+(4, 4) 4 streets along the diagonal road
+(2, 7) 2 streets east and 7 north

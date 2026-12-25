@@ -1,0 +1,2 @@
+waiting_line_wrong.py:17: error: Argument 1 to "join" of "WaitingLine" has incompatible type "str"; expected "int"  [arg-type]
+Found 1 error in 1 file (checked 1 source file)

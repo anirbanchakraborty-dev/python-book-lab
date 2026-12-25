@@ -1,0 +1,7 @@
+True
+True
+False
+True
+False
+[Duration(0, 30), Duration(1, 5), Duration(1, 45)]
+Duration(1, 45)

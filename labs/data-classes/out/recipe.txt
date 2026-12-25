@@ -1,0 +1,6 @@
+Pancakes for 4
+  flour      250 g
+  milk       500 g
+Pancakes for 6
+  flour      375 g
+  milk       750 g

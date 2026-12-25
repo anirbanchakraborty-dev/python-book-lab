@@ -1,0 +1,6 @@
+1 h 45 min
+Duration(1, 45)
+[Duration(1, 45), Duration(0, 30)]
+Rain 'Rain'
+Rain 'Rain'
+1 h 45 min Duration(1, 45)

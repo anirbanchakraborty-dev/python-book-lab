@@ -1,0 +1,8 @@
+0 -> zero
+5 -> whole
+(0, 1) -> starts with zero, 1 more
+[0] -> starts with zero, 0 more
+['a', 'b'] -> pair of a and b
+{'name': 'Mei', 'age': 9} -> called Mei
+ab -> something
+[1] -> something

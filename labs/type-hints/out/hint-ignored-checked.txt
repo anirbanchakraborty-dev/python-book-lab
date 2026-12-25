@@ -1,0 +1,2 @@
+hint_ignored.py:7: error: Argument 1 to "double" has incompatible type "str"; expected "int"  [arg-type]
+Found 1 error in 1 file (checked 1 source file)

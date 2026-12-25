@@ -1,0 +1,9 @@
+{'monthly': 60}
+Traceback (most recent call last):
+  File "/Users/reader/programming/no_parent_init.py", line 22, in <module>
+    print(season.describe())
+          ~~~~~~~~~~~~~~~^^
+  File "/Users/reader/programming/no_parent_init.py", line 10, in describe
+    return f"{self.line}, fare {self.fare}"
+              ^^^^^^^^^
+AttributeError: 'SeasonTicket' object has no attribute 'line'

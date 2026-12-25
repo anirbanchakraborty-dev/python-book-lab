@@ -1,0 +1,6 @@
+True
+Traceback (most recent call last):
+  File "/Users/reader/programming/not_in_a_set.py", line 16, in <module>
+    print({film, Duration(0, 30)})
+          ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: cannot use 'Duration' as a set element (unhashable type: 'Duration')

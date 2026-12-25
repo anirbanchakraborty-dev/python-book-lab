@@ -1,0 +1,4 @@
+Age: thirty
+Please type a whole number.
+Age: 30
+Next year: 31

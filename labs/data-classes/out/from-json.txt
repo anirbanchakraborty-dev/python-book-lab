@@ -1,0 +1,4 @@
+[{"title": "Rain", "seconds": 185}, {"title": "Early Bus", "seconds": 240}]
+[Song(title='Rain', seconds=185), Song(title='Early Bus', seconds=240)]
+True
+False

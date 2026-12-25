@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/property_set.py", line 18, in <module>
+    card.area = 100
+    ^^^^^^^^^
+AttributeError: property 'area' of 'Rectangle' object has no setter

@@ -1,0 +1,100 @@
+[[run]]
+name = "one-book"
+file = "one_book.py"
+
+[[run]]
+name = "one-loan"
+file = "one_loan.py"
+
+[[run]]
+name = "first-day"
+steps = ["main.py 2027-03-01 import books.csv", 'main.py 2027-03-01 book B5 "Night Trains" "Sofia Lind"', 'main.py 2027-03-01 member M1 "Anna Berg"', 'main.py 2027-03-01 member M2 "Omar Haddad"', "main.py 2027-03-01 lend B1 M1", "main.py 2027-03-01 lend B5 M2", "main.py 2027-03-01 list"]
+
+[[run]]
+name = "already-lent"
+steps = ["main.py 2027-03-01 import books.csv", 'main.py 2027-03-01 member M1 "Anna Berg"', 'main.py 2027-03-01 member M2 "Omar Haddad"', "main.py 2027-03-01 lend B1 M1", "main.py 2027-03-04 lend B1 M2"]
+exit = 1
+
+[[run]]
+name = "overdue"
+steps = ["main.py 2027-03-01 import books.csv", 'main.py 2027-03-01 member M1 "Anna Berg"', 'main.py 2027-03-01 member M2 "Omar Haddad"', "main.py 2027-03-01 lend B1 M1", "main.py 2027-03-10 lend B2 M2", "main.py 2027-03-22 overdue", "main.py 2027-03-23 overdue", "main.py 2027-04-02 overdue", "main.py 2027-04-02 return B1", "main.py 2027-04-02 overdue"]
+
+[[run]]
+name = "lost"
+steps = ["main.py 2027-03-01 import books.csv", 'main.py 2027-03-01 member M1 "Anna Berg"', "main.py 2027-03-01 lend B2 M1", "main.py 2027-03-15 lost B2", "main.py 2027-03-15 list", "main.py 2027-04-20 overdue", "main.py 2027-04-20 return B2"]
+
+[[run]]
+name = "catalog-saved"
+steps = ["main.py 2027-03-01 import books.csv", 'main.py 2027-03-01 member M1 "Anna Berg"', "main.py 2027-03-01 lend B1 M1", "show_catalog.py"]
+
+[[run]]
+name = "no-arguments"
+file = "main.py"
+exit = 1
+
+[[run]]
+name = "bad-date"
+file = "main.py"
+args = ["2027-02-30", "list"]
+exit = 1
+
+[[run]]
+name = "unknown-command"
+file = "main.py"
+args = ["2027-03-01", "burn", "B1"]
+exit = 1
+
+[[run]]
+name = "no-such-book"
+file = "main.py"
+args = ["2027-03-01", "lend", "B9", "M1"]
+exit = 1
+
+[[run]]
+name = "no-such-file"
+file = "main.py"
+args = ["2027-03-01", "import", "bookz.csv"]
+exit = 1
+
+[[run]]
+name = "other-columns"
+file = "main.py"
+args = ["2027-03-01", "import", "other_columns.csv"]
+exit = 1
+
+[[run]]
+name = "short-row"
+file = "main.py"
+args = ["2027-03-01", "import", "short_row.csv"]
+exit = 1
+
+[[run]]
+name = "code-used-twice"
+steps = ["main.py 2027-03-01 import books.csv", "main.py 2027-03-01 import books.csv"]
+exit = 1
+
+[[run]]
+name = "damaged-catalog"
+steps = ["damage_catalog.py", "main.py 2027-03-01 list"]
+exit = 1
+
+[[run]]
+name = "empty-list"
+file = "main.py"
+args = ["2027-03-01", "list"]
+
+[[run]]
+name = "checked"
+command = ["-m", "mypy", "--strict", "main.py", "one_book.py", "one_loan.py", "solutions/search.py", "solutions/loan_limit.py", "solutions/reservations.py"]
+
+[[run]]
+name = "search"
+file = "solutions/search.py"
+
+[[run]]
+name = "loan-limit"
+file = "solutions/loan_limit.py"
+
+[[run]]
+name = "reservations"
+file = "solutions/reservations.py"
