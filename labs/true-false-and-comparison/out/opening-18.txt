@@ -1,0 +1,2 @@
+Hour, 0 to 23: 18
+Open: False

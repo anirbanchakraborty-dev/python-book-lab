@@ -1,0 +1,2 @@
+Temperature, or Enter to finish: 
+No temperatures were given.

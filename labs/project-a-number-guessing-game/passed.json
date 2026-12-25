@@ -1,0 +1,29 @@
+{
+  "files": {
+    "labs/project-a-number-guessing-game/game.py": "3b61efd6f57ad142e947c5061d1ffbfcdb8157e1aaa5305d016c147a99bebcb1",
+    "labs/project-a-number-guessing-game/halving.py": "1ddb850125f2cac3c192d710631bca4078614c3f6185471834e795b904af1d57",
+    "labs/project-a-number-guessing-game/lab.toml": "f8e408363cfbd53f4bc472378eaa3355ea65480b0581d41e2057e0e33e36fb15",
+    "labs/project-a-number-guessing-game/one_guess.py": "441dddd85eeff0de73417d5669bc49ee7c6641bd3d7c6e88a3a1e3b170c49e42",
+    "labs/project-a-number-guessing-game/out/bad-answer.txt": "358dc71ff8747f37919368764ff49ab36b75ddc471f5757b5355ab0bf06b79fc",
+    "labs/project-a-number-guessing-game/out/computer-bad.txt": "c3ebffbdbaad63c3edaf54b898a753800c03b0928be0b0e9b2437ff1742cace4",
+    "labs/project-a-number-guessing-game/out/computer-cheat.txt": "ed8aed838a194115ad43886b16f40559233afb8c2b2a0f94e4490a545117c061",
+    "labs/project-a-number-guessing-game/out/computer.txt": "244b4754af6eb54441a75e324ecec5d6e47ea630f0a742a7629d8915a012ef22",
+    "labs/project-a-number-guessing-game/out/game-checked.txt": "3a2bfe487a678bdf25e9fbcacbb1cee2b555f72f3fae82c43341a739a0b23bed",
+    "labs/project-a-number-guessing-game/out/game.txt": "931bc9aca339606f7b4b82e9c0708a43ea6c214300fed44a1409ce7fce60cc5f",
+    "labs/project-a-number-guessing-game/out/halving.txt": "7d4cdd27b76869efc859264ca4de86502d2a321939af2e6a525375245a8e2e63",
+    "labs/project-a-number-guessing-game/out/limit-lost.txt": "c0da90ce9bcde15df7bd8b5accec05860defd702daab8f8f09a302ec3d989614",
+    "labs/project-a-number-guessing-game/out/limit-won.txt": "46d6cd2ad8c8fd4c6fffccd966cc442042003dd7b09d6c6113a6e8edb9ad30f2",
+    "labs/project-a-number-guessing-game/out/one-guess-right.txt": "dcd1aca0d0f21cd3696677de069d4bdf5e6fda08320f2cf6290136dcb265c726",
+    "labs/project-a-number-guessing-game/out/one-guess.txt": "69a69228d2a48e002c5c0a632de1b86a64c53ded5068dc77a10bea669c8bf643",
+    "labs/project-a-number-guessing-game/out/own-range.txt": "81a0f78a9cd463c06a9f6ad2e550a9c48bcfbf0fc39f8b87414f7bd504b3d3d8",
+    "labs/project-a-number-guessing-game/out/play.txt": "9fef116386ad6c441dfce7fa1095ec1cb9874cdc3ac45628534f6a05ef79e678",
+    "labs/project-a-number-guessing-game/out/repeated.txt": "a4c989886e3e3f240186ebfc1acf7a65948bf3a380912aae05efc8708c92980d",
+    "labs/project-a-number-guessing-game/out/thousand.txt": "e2ec76e9d58251132dafc9e3ef49139b8dd17de412afa8cc2501e843a49516f0",
+    "labs/project-a-number-guessing-game/play.py": "11cb9d715c212a1d2eff52419b7cd500b4abaf047d6858f1883e8a1e4e8ace96",
+    "labs/project-a-number-guessing-game/repeated.py": "f01db12a06c7dfa8dd781de606720795a755843982750428b7bc967d22d7d072",
+    "labs/project-a-number-guessing-game/solutions/computer.py": "1184a29b2bf6ca36871b5ac167b1eb483d2cdf8dab62b1163f4398f459128148",
+    "labs/project-a-number-guessing-game/solutions/limit.py": "b0e05d2b331b499005df7a3b28d2918ca1fd13e33b474ef57181562e55990a59",
+    "labs/project-a-number-guessing-game/solutions/own_range.py": "8cc328c05ec6afecc0c3b44051341e2669ec4954ca3273e60ec0c519815428fe",
+    "labs/project-a-number-guessing-game/solutions/thousand.py": "209033089d29459003e18a4cc4a48ff354c8b52574959fd9d44a34490088403a"
+  }
+}

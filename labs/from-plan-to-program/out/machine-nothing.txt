@@ -1,0 +1,2 @@
+Coin, or cancel: cancel
+Handed back: nothing

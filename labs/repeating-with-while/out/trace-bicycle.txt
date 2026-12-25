@@ -1,0 +1,10 @@
+| Weeks | Saved | Is `saved < price`? |
+| --- | --- | --- |
+| 0 | 0 | True |
+| 1 | 35 | True |
+| 2 | 70 | True |
+| 3 | 105 | True |
+| 4 | 140 | True |
+| 5 | 175 | True |
+| 6 | 210 | True |
+| 7 | 245 | False |

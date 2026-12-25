@@ -1,0 +1,11 @@
+Guess 1 of 5: 50
+Too high.
+Guess 2 of 5: 25
+Too high.
+Guess 3 of 5: 12
+Too high.
+Guess 4 of 5: 6
+Too low.
+Guess 5 of 5: 9
+Too high.
+No guesses left. The number was 8

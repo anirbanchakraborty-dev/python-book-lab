@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/one_equals.py", line 3
+    if answer = "yes":
+       ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

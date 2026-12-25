@@ -1,0 +1,2 @@
+coin 50 change 20
+coin 20 change 0

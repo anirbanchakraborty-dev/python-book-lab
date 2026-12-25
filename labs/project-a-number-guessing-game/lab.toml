@@ -1,0 +1,74 @@
+[[run]]
+name = "one-guess"
+file = "one_guess.py"
+talk = [["Your guess: ", "50"]]
+
+[[run]]
+name = "one-guess-right"
+file = "one_guess.py"
+talk = [["Your guess: ", "8"]]
+
+[[run]]
+name = "bad-answer"
+file = "one_guess.py"
+talk = [["Your guess: ", "fifty"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "repeated"
+file = "repeated.py"
+talk = [["Your guess: ", "50"], ["Your guess: ", "25"], ["Your guess: ", "12"], ["Your guess: ", "8"]]
+
+[[run]]
+name = "game"
+file = "game.py"
+talk = [["Your guess: ", "50"], ["Your guess: ", "25"], ["Your guess: ", "12"], ["Your guess: ", "6"], ["Your guess: ", "9"], ["Your guess: ", "7"], ["Your guess: ", "8"]]
+
+[[run]]
+name = "game-checked"
+file = "game.py"
+talk = [["Your guess: ", "fifty"], ["Your guess: ", "0"], ["Your guess: ", ""], ["Your guess: ", "101"], ["Your guess: ", "50"], ["Your guess: ", "8"]]
+
+[[run]]
+name = "halving"
+file = "halving.py"
+
+[[run]]
+name = "limit-lost"
+file = "solutions/limit.py"
+talk = [["Guess 1 of 5: ", "50"], ["Guess 2 of 5: ", "25"], ["Guess 3 of 5: ", "12"], ["Guess 4 of 5: ", "6"], ["Guess 5 of 5: ", "9"]]
+
+[[run]]
+name = "limit-won"
+file = "solutions/limit.py"
+talk = [["Guess 1 of 5: ", "50"], ["Guess 2 of 5: ", "8"]]
+
+[[run]]
+name = "computer"
+file = "solutions/computer.py"
+talk = [["Is it 50? low, high or right: ", "high"], ["Is it 25? low, high or right: ", "low"], ["Is it 37? low, high or right: ", "right"]]
+
+[[run]]
+name = "computer-bad"
+file = "solutions/computer.py"
+talk = [["Is it 50? low, high or right: ", "maybe"], ["Is it 50? low, high or right: ", "right"]]
+
+[[run]]
+name = "own-range"
+file = "solutions/own_range.py"
+talk = [["Highest number: ", "ten"], ["Highest number: ", "1"], ["Highest number: ", "10"], ["Your guess, 1 to 10: ", "5"], ["Your guess, 1 to 10: ", "1"]]
+
+[[run]]
+name = "play"
+file = "play.py"
+match = "manual"
+
+[[run]]
+name = "computer-cheat"
+file = "solutions/computer.py"
+talk = [["Is it 50? low, high or right: ", "low"], ["Is it 75? low, high or right: ", "high"], ["Is it 62? low, high or right: ", "low"], ["Is it 68? low, high or right: ", "high"], ["Is it 65? low, high or right: ", "high"], ["Is it 63? low, high or right: ", "low"], ["Is it 64? low, high or right: ", "low"]]
+
+[[run]]
+name = "thousand"
+file = "solutions/thousand.py"

@@ -1,0 +1,5 @@
+Age: ten
+Traceback (most recent call last):
+  File "/Users/reader/programming/ticket.py", line 1, in <module>
+    age = int(input("Age: "))
+ValueError: invalid literal for int() with base 10: 'ten'

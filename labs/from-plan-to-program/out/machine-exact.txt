@@ -1,0 +1,7 @@
+Coin, or cancel: 100
+paid 100
+Coin, or cancel: 20
+paid 120
+Coin, or cancel: 10
+paid 130
+The drink drops.

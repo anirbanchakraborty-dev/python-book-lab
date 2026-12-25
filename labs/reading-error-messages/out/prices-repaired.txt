@@ -1,0 +1,7 @@
+Added 10
+Added 20
+Added 30
+Discount on 60
+Added 40
+Discount on 100
+Total: 100

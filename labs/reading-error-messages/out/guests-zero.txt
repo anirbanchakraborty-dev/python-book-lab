@@ -1,0 +1,6 @@
+Guests: 0
+Traceback (most recent call last):
+  File "/Users/reader/programming/guests.py", line 2, in <module>
+    print("Slices each:", 24 // guests)
+                          ~~~^^~~~~~~~
+ZeroDivisionError: division by zero

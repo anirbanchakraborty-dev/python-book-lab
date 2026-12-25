@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/solutions/broken_indent.py", line 3
+    print("Many cups")
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 2

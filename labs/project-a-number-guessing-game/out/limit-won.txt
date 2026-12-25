@@ -1,0 +1,4 @@
+Guess 1 of 5: 50
+Too high.
+Guess 2 of 5: 8
+Right.

@@ -1,0 +1,6 @@
+1  Distance, km to miles
+2  Weight, kg to pounds
+3  Temperature, Celsius to Fahrenheit
+Choice: 1
+Distance in km: 42.195
+42.2 km is 26.2 miles

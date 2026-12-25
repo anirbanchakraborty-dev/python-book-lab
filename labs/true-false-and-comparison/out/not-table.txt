@@ -1,0 +1,6 @@
+| `a` | `b` | `not (a and b)` | `not a or not b` |
+| --- | --- | --- | --- |
+| False | False | True | True |
+| False | True | True | True |
+| True | False | True | True |
+| True | True | False | False |

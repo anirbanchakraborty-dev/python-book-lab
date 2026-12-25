@@ -1,0 +1,82 @@
+[[run]]
+name = "seven"
+file = "seven.py"
+
+[[run]]
+name = "letters"
+file = "letters.py"
+
+[[run]]
+name = "ranges"
+file = "ranges.py"
+
+[[run]]
+name = "total"
+file = "total.py"
+
+[[run]]
+name = "seats"
+file = "seats.py"
+
+[[run]]
+name = "skip"
+file = "skip.py"
+
+[[run]]
+name = "find-digit-yes"
+file = "find_digit.py"
+talk = [["New password: ", "maple7tree"]]
+
+[[run]]
+name = "find-digit-no"
+file = "find_digit.py"
+talk = [["New password: ", "mapletree"]]
+
+[[run]]
+name = "find-digit-empty"
+file = "find_digit.py"
+talk = [["New password: ", ""]]
+
+[[run]]
+name = "while-seven"
+file = "while_seven.py"
+
+[[run]]
+name = "short-range"
+file = "short_range.py"
+
+[[run]]
+name = "number-not-range"
+file = "number_not_range.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "vowels"
+file = "solutions/vowels.py"
+talk = [["Text: ", "An Orange Umbrella"]]
+
+[[run]]
+name = "vowels-none"
+file = "solutions/vowels.py"
+talk = [["Text: ", ""]]
+
+[[run]]
+name = "triangle"
+file = "solutions/triangle.py"
+
+[[run]]
+name = "triangle-nested"
+file = "solutions/triangle_nested.py"
+
+[[run]]
+name = "square"
+file = "solutions/square.py"
+
+[[run]]
+name = "primes"
+file = "solutions/primes.py"
+
+[[run]]
+name = "every-third"
+file = "solutions/every_third.py"

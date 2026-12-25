@@ -1,0 +1,126 @@
+[[run]]
+name = "delivery"
+file = "delivery.py"
+talk = [["Order total: ", "62.50"]]
+
+[[run]]
+name = "delivery-word"
+file = "delivery.py"
+talk = [["Order total: ", "sixty"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "delivery-edge"
+file = "delivery.py"
+talk = [["Order total: ", "50"]]
+
+[[run]]
+name = "delivery-below"
+file = "delivery.py"
+talk = [["Order total: ", "49.99"]]
+
+[[run]]
+name = "kinds"
+file = "kinds.py"
+
+[[run]]
+name = "operators"
+file = "operators.py"
+
+[[run]]
+name = "texts"
+file = "texts.py"
+
+[[run]]
+name = "joined"
+file = "joined.py"
+
+[[run]]
+name = "words"
+file = "words.py"
+
+[[run]]
+name = "truth-table"
+file = "truth_table.py"
+
+[[run]]
+name = "inside"
+file = "inside.py"
+
+[[run]]
+name = "counts-as"
+file = "counts_as.py"
+
+[[run]]
+name = "either"
+file = "either.py"
+
+[[run]]
+name = "close"
+file = "close.py"
+
+[[run]]
+name = "typed-number"
+file = "typed_number.py"
+talk = [["Order total: ", "62.50"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "conditions"
+file = "solutions/conditions.py"
+
+[[run]]
+name = "opening-9"
+file = "solutions/opening.py"
+talk = [["Hour, 0 to 23: ", "9"]]
+
+[[run]]
+name = "opening-12"
+file = "solutions/opening.py"
+talk = [["Hour, 0 to 23: ", "12"]]
+
+[[run]]
+name = "opening-17"
+file = "solutions/opening.py"
+talk = [["Hour, 0 to 23: ", "17"]]
+
+[[run]]
+name = "opening-18"
+file = "solutions/opening.py"
+talk = [["Hour, 0 to 23: ", "18"]]
+
+[[run]]
+name = "leap-2028"
+file = "solutions/leap.py"
+talk = [["Year: ", "2028"]]
+
+[[run]]
+name = "leap-2027"
+file = "solutions/leap.py"
+talk = [["Year: ", "2027"]]
+
+[[run]]
+name = "leap-2100"
+file = "solutions/leap.py"
+talk = [["Year: ", "2100"]]
+
+[[run]]
+name = "leap-2000"
+file = "solutions/leap.py"
+talk = [["Year: ", "2000"]]
+
+[[run]]
+name = "not-table"
+file = "solutions/not_table.py"
+
+[[run]]
+name = "answer-yes"
+file = "solutions/answer.py"
+talk = [["Continue? ", " Yes"]]
+
+[[run]]
+name = "answer-later"
+file = "solutions/answer.py"
+talk = [["Continue? ", "later"]]

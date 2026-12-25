@@ -1,0 +1,2 @@
+Weight in kg: 2
+The parcel costs 5.

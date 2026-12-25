@@ -1,0 +1,12 @@
+Coin, or Enter when empty: 20
+total 20 large coins 0
+Coin, or Enter when empty: 50
+total 70 large coins 1
+Coin, or Enter when empty: 10
+total 80 large coins 1
+Coin, or Enter when empty: 100
+total 180 large coins 2
+Coin, or Enter when empty: 50
+total 230 large coins 3
+Coin, or Enter when empty: 
+The jar holds 230 with 3 large coins.

@@ -1,0 +1,2 @@
+New password: mapletree
+Please add a digit.

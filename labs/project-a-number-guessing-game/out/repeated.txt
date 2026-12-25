@@ -1,0 +1,8 @@
+Your guess: 50
+Too high.
+Your guess: 25
+Too high.
+Your guess: 12
+Too high.
+Your guess: 8
+Right.

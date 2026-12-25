@@ -1,0 +1,6 @@
+Order total: 62.50
+Traceback (most recent call last):
+  File "/Users/reader/programming/typed_number.py", line 2, in <module>
+    free_delivery = total >= 50
+                    ^^^^^^^^^^^
+TypeError: '>=' not supported between instances of 'str' and 'int'

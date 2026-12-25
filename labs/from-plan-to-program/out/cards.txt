@@ -1,0 +1,9 @@
+First card: 4
+Next card, or Enter: 9
+card 9 largest 9 smallest 4
+Next card, or Enter: 2
+card 2 largest 9 smallest 2
+Next card, or Enter: 7
+card 7 largest 9 smallest 2
+Next card, or Enter: 
+Largest 9 and smallest 2

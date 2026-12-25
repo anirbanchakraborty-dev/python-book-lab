@@ -1,0 +1,86 @@
+[[run]]
+name = "prices"
+file = "prices.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "prices-repaired"
+file = "prices_repaired.py"
+
+[[run]]
+name = "unreadable"
+file = "unreadable.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "average-wrong"
+file = "average_wrong.py"
+
+[[run]]
+name = "average-looked-at"
+file = "average_looked_at.py"
+
+[[run]]
+name = "average-repaired"
+file = "average_repaired.py"
+
+[[run]]
+name = "guests"
+file = "guests.py"
+talk = [["Guests: ", "5"]]
+
+[[run]]
+name = "guests-zero"
+file = "guests.py"
+talk = [["Guests: ", "0"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "guests-word"
+file = "guests.py"
+talk = [["Guests: ", "five"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "broken-colon"
+file = "solutions/broken_colon.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "broken-indent"
+file = "solutions/broken_indent.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "broken-join"
+file = "solutions/broken_join.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "broken-index"
+file = "solutions/broken_index.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "broken-value"
+file = "solutions/broken_value.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "broken-module"
+file = "solutions/broken_module.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "repaired"
+file = "solutions/repaired.py"

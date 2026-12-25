@@ -1,0 +1,2 @@
+Mark, 0 to 100: 101
+A mark is from 0 to 100.

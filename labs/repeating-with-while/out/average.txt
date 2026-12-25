@@ -1,0 +1,5 @@
+Temperature, or Enter to finish: 18.5
+Temperature, or Enter to finish: 21
+Temperature, or Enter to finish: -2
+Temperature, or Enter to finish: 
+The average is 12.5

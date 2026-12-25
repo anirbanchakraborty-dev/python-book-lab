@@ -1,0 +1,2 @@
+Order total: 20
+To pay: 24.50

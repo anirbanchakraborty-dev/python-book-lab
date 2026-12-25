@@ -1,0 +1,5 @@
+First card: ace
+Traceback (most recent call last):
+  File "/Users/reader/programming/solutions/cards.py", line 1, in <module>
+    card = int(input("First card: "))
+ValueError: invalid literal for int() with base 10: 'ace'

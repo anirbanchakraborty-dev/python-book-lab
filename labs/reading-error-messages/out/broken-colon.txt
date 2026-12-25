@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/solutions/broken_colon.py", line 1
+    for cup in range(3)
+                       ^
+SyntaxError: expected ':'

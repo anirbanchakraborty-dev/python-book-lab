@@ -1,0 +1,8 @@
+Added 10
+Added 20
+Added 30
+Traceback (most recent call last):
+  File "/Users/reader/programming/prices.py", line 7, in <module>
+    print("Discount on", totl)
+                         ^^^^
+NameError: name 'totl' is not defined. Did you mean: 'total'?

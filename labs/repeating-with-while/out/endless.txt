@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/endless.py", line 6, in <module>
+    weeks = weeks + 1
+    ^^^^^
+KeyboardInterrupt

@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/missing_indent.py", line 4
+    price = 0
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 3

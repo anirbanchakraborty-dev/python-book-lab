@@ -1,0 +1,4 @@
+Photographs: nine
+Please type a whole number, such as 9.
+Photographs: 9
+Sheets: 2

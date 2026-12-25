@@ -1,0 +1,2 @@
+Order total: 49.99
+Free delivery: False

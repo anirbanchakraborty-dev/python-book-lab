@@ -1,0 +1,5 @@
+Price, or Enter to finish: 3.20
+Price, or Enter to finish: 1.75
+Price, or Enter to finish: 12
+Price, or Enter to finish: 
+3 prices, 16.95 in total

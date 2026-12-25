@@ -1,0 +1,6 @@
+Coin, or Enter when empty: 30
+No such coin: 30
+Coin, or Enter when empty: 20
+total 20 large coins 0
+Coin, or Enter when empty: 
+The jar holds 20 with 0 large coins.

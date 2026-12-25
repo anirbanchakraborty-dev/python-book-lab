@@ -1,0 +1,135 @@
+[[run]]
+name = "take-coins"
+file = "take_coins.py"
+talk = [["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "100"]]
+
+[[run]]
+name = "take-coins-cancel"
+file = "take_coins.py"
+talk = [["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "cancel"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "take-checked"
+file = "take_checked.py"
+talk = [["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "5"], ["Coin, or cancel: ", "fifty"], ["Coin, or cancel: ", "50"]]
+
+[[run]]
+name = "take-checked-cancel"
+file = "take_checked.py"
+talk = [["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "cancel"]]
+
+[[run]]
+name = "give-change"
+file = "give_change.py"
+
+[[run]]
+name = "machine"
+file = "machine.py"
+talk = [["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "100"]]
+
+[[run]]
+name = "machine-exact"
+file = "machine.py"
+talk = [["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "20"], ["Coin, or cancel: ", "10"]]
+
+[[run]]
+name = "machine-fifties"
+file = "machine.py"
+talk = [["Coin, or cancel: ", "50"], ["Coin, or cancel: ", "50"], ["Coin, or cancel: ", "50"]]
+
+[[run]]
+name = "machine-tray"
+file = "machine.py"
+talk = [["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "5"], ["Coin, or cancel: ", "50"]]
+
+[[run]]
+name = "machine-cancel"
+file = "machine.py"
+talk = [["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "cancel"]]
+
+[[run]]
+name = "machine-nothing"
+file = "machine.py"
+talk = [["Coin, or cancel: ", "cancel"]]
+
+[[run]]
+name = "bad-answer"
+file = "machine.py"
+talk = [["Coin, or cancel: ", "fifty"], ["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "50"]]
+
+[[run]]
+name = "all-change"
+file = "all_change.py"
+
+[[run]]
+name = "written-at-once"
+file = "written_at_once.py"
+talk = [["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "50"]]
+
+[[run]]
+name = "sheets-0"
+file = "solutions/sheets.py"
+talk = [["Photographs: ", "0"]]
+
+[[run]]
+name = "sheets-1"
+file = "solutions/sheets.py"
+talk = [["Photographs: ", "1"]]
+
+[[run]]
+name = "sheets-8"
+file = "solutions/sheets.py"
+talk = [["Photographs: ", "8"]]
+
+[[run]]
+name = "sheets-9"
+file = "solutions/sheets.py"
+talk = [["Photographs: ", "9"]]
+
+[[run]]
+name = "sheets-100"
+file = "solutions/sheets.py"
+talk = [["Photographs: ", "100"]]
+
+[[run]]
+name = "sheets-bad"
+file = "solutions/sheets.py"
+talk = [["Photographs: ", "nine"], ["Photographs: ", "9"]]
+
+[[run]]
+name = "jar"
+file = "solutions/jar.py"
+talk = [["Coin, or Enter when empty: ", "20"], ["Coin, or Enter when empty: ", "50"], ["Coin, or Enter when empty: ", "10"], ["Coin, or Enter when empty: ", "100"], ["Coin, or Enter when empty: ", "50"], ["Coin, or Enter when empty: ", ""]]
+
+[[run]]
+name = "jar-bad"
+file = "solutions/jar.py"
+talk = [["Coin, or Enter when empty: ", "30"], ["Coin, or Enter when empty: ", "20"], ["Coin, or Enter when empty: ", ""]]
+
+[[run]]
+name = "cards"
+file = "solutions/cards.py"
+talk = [["First card: ", "4"], ["Next card, or Enter: ", "9"], ["Next card, or Enter: ", "2"], ["Next card, or Enter: ", "7"], ["Next card, or Enter: ", ""]]
+
+[[run]]
+name = "cards-one"
+file = "solutions/cards.py"
+talk = [["First card: ", "4"], ["Next card, or Enter: ", ""]]
+
+[[run]]
+name = "cards-bad"
+file = "solutions/cards.py"
+talk = [["First card: ", "ace"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "odd-change"
+file = "solutions/odd_change.py"
+
+[[run]]
+name = "no-question"
+file = "solutions/no_question.py"
+talk = [["Coin, or cancel: ", "100"], ["Coin, or cancel: ", "cancel"]]

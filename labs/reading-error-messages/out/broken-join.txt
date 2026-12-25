@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/solutions/broken_join.py", line 2, in <module>
+    print("Cups: " + cups)
+          ~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "int") to str

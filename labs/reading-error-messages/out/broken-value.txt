@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/solutions/broken_value.py", line 1, in <module>
+    price = int("3.50")
+ValueError: invalid literal for int() with base 10: '3.50'

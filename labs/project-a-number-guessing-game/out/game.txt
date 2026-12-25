@@ -1,0 +1,15 @@
+I have picked a number from 1 to 100.
+Your guess: 50
+Too high.
+Your guess: 25
+Too high.
+Your guess: 12
+Too high.
+Your guess: 6
+Too low.
+Your guess: 9
+Too high.
+Your guess: 7
+Too low.
+Your guess: 8
+Right. Tries: 7

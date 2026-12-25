@@ -1,0 +1,79 @@
+[[run]]
+name = "bicycle"
+file = "bicycle.py"
+
+[[run]]
+name = "trace-bicycle"
+file = "trace_bicycle.py"
+
+[[run]]
+name = "already"
+file = "already.py"
+
+[[run]]
+name = "receipt"
+file = "receipt.py"
+talk = [["Price, or Enter to finish: ", "3.20"], ["Price, or Enter to finish: ", "1.75"], ["Price, or Enter to finish: ", "12"], ["Price, or Enter to finish: ", ""]]
+
+[[run]]
+name = "receipt-none"
+file = "receipt.py"
+talk = [["Price, or Enter to finish: ", ""]]
+
+[[run]]
+name = "receipt-named"
+file = "receipt_named.py"
+talk = [["Price, or Enter to finish: ", "3.20"], ["Price, or Enter to finish: ", "1.75"], ["Price, or Enter to finish: ", "12"], ["Price, or Enter to finish: ", ""]]
+
+[[run]]
+name = "ask-again"
+file = "ask_again.py"
+talk = [["How many guests? ", "six"], ["How many guests? ", "6.5"], ["How many guests? ", ""], ["How many guests? ", "6"]]
+
+[[run]]
+name = "decimal-check"
+file = "decimal_check.py"
+
+[[run]]
+name = "dice"
+file = "dice.py"
+
+[[run]]
+name = "until-six"
+file = "until_six.py"
+
+[[run]]
+name = "endless-seen"
+file = "endless_seen.py"
+
+[[run]]
+name = "countdown"
+file = "solutions/countdown.py"
+
+[[run]]
+name = "double"
+file = "solutions/double.py"
+
+[[run]]
+name = "dice-total"
+file = "solutions/dice_total.py"
+
+[[run]]
+name = "range-check"
+file = "solutions/range_check.py"
+talk = [["A number from 1 to 10: ", "0"], ["A number from 1 to 10: ", "ten"], ["A number from 1 to 10: ", "11"], ["A number from 1 to 10: ", "10"]]
+
+[[run]]
+name = "average"
+file = "solutions/average.py"
+talk = [["Temperature, or Enter to finish: ", "18.5"], ["Temperature, or Enter to finish: ", "21"], ["Temperature, or Enter to finish: ", "-2"], ["Temperature, or Enter to finish: ", ""]]
+
+[[run]]
+name = "average-none"
+file = "solutions/average.py"
+talk = [["Temperature, or Enter to finish: ", ""]]
+
+[[run]]
+name = "endless"
+file = "endless.py"
+match = "manual"

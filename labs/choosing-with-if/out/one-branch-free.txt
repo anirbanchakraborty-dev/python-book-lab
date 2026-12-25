@@ -1,0 +1,3 @@
+Order total: 62.50
+Delivery is free.
+To pay: 62.50

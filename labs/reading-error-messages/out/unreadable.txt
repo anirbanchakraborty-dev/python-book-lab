@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/unreadable.py", line 2
+    total = (3 + 4
+            ^
+SyntaxError: '(' was never closed

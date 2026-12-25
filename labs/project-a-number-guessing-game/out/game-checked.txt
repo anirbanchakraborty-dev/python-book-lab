@@ -1,0 +1,13 @@
+I have picked a number from 1 to 100.
+Your guess: fifty
+Please type a whole number from 1 to 100.
+Your guess: 0
+Please type a whole number from 1 to 100.
+Your guess: 
+Please type a whole number from 1 to 100.
+Your guess: 101
+Please type a whole number from 1 to 100.
+Your guess: 50
+Too high.
+Your guess: 8
+Right. Tries: 2

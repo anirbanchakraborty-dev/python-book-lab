@@ -1,0 +1,4 @@
+Coin, or cancel: 100
+paid 100
+Coin, or cancel: cancel
+Handed back: 100 

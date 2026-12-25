@@ -1,0 +1,5 @@
+print("6".isdecimal())
+print("six".isdecimal())
+print("6.5".isdecimal())
+print("-6".isdecimal())
+print("".isdecimal())

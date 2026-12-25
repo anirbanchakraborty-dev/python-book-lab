@@ -1,0 +1,5 @@
+Your guess: fifty
+Traceback (most recent call last):
+  File "/Users/reader/programming/one_guess.py", line 6, in <module>
+    guess = int(input("Your guess: "))
+ValueError: invalid literal for int() with base 10: 'fifty'

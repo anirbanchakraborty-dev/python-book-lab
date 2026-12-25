@@ -1,0 +1,2 @@
+New password: 
+Please add a digit.

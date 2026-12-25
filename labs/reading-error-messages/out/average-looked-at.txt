@@ -1,0 +1,3 @@
+half of second: 4.0
+first + second: 12
+Average: 8.0

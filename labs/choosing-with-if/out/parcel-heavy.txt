@@ -1,0 +1,2 @@
+Weight in kg: 10.5
+The parcel is too heavy.

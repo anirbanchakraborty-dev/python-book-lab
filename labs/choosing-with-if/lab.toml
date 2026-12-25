@@ -1,0 +1,171 @@
+[[run]]
+name = "ticket-4"
+file = "ticket.py"
+talk = [["Age: ", "4"]]
+
+[[run]]
+name = "ticket-6"
+file = "ticket.py"
+talk = [["Age: ", "6"]]
+
+[[run]]
+name = "ticket-17"
+file = "ticket.py"
+talk = [["Age: ", "17"]]
+
+[[run]]
+name = "ticket-18"
+file = "ticket.py"
+talk = [["Age: ", "18"]]
+
+[[run]]
+name = "ticket-65"
+file = "ticket.py"
+talk = [["Age: ", "65"]]
+
+[[run]]
+name = "bad-answer"
+file = "ticket.py"
+talk = [["Age: ", "ten"]]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "one-branch-free"
+file = "one_branch.py"
+talk = [["Order total: ", "62.50"]]
+
+[[run]]
+name = "one-branch-paid"
+file = "one_branch.py"
+talk = [["Order total: ", "20"]]
+
+[[run]]
+name = "two-branches-even"
+file = "two_branches.py"
+talk = [["Number: ", "14"]]
+
+[[run]]
+name = "two-branches-odd"
+file = "two_branches.py"
+talk = [["Number: ", "7"]]
+
+[[run]]
+name = "inside-with"
+file = "inside.py"
+talk = [["Age: ", "12"], ["Is an adult with you? ", "yes"]]
+
+[[run]]
+name = "inside-alone"
+file = "inside.py"
+talk = [["Age: ", "12"], ["Is an adult with you? ", "no"]]
+
+[[run]]
+name = "inside-adult"
+file = "inside.py"
+talk = [["Age: ", "30"]]
+
+[[run]]
+name = "short-form"
+file = "short_form.py"
+
+[[run]]
+name = "missing-indent"
+file = "missing_indent.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "wrong-order"
+file = "wrong_order.py"
+talk = [["Age: ", "4"]]
+
+[[run]]
+name = "one-equals"
+file = "one_equals.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "separate-ifs"
+file = "separate_ifs.py"
+
+[[run]]
+name = "grade-90"
+file = "solutions/grade.py"
+talk = [["Mark, 0 to 100: ", "90"]]
+
+[[run]]
+name = "grade-89"
+file = "solutions/grade.py"
+talk = [["Mark, 0 to 100: ", "89"]]
+
+[[run]]
+name = "grade-59"
+file = "solutions/grade.py"
+talk = [["Mark, 0 to 100: ", "59"]]
+
+[[run]]
+name = "grade-101"
+file = "solutions/grade.py"
+talk = [["Mark, 0 to 100: ", "101"]]
+
+[[run]]
+name = "largest"
+file = "solutions/largest.py"
+talk = [["First: ", "4"], ["Second: ", "9"], ["Third: ", "7"]]
+
+[[run]]
+name = "largest-equal"
+file = "solutions/largest.py"
+talk = [["First: ", "5"], ["Second: ", "5"], ["Third: ", "2"]]
+
+[[run]]
+name = "largest-below-zero"
+file = "solutions/largest.py"
+talk = [["First: ", "-8"], ["Second: ", "-3"], ["Third: ", "-5"]]
+
+[[run]]
+name = "parcel-2"
+file = "solutions/parcel.py"
+talk = [["Weight in kg: ", "2"]]
+
+[[run]]
+name = "parcel-over-2"
+file = "solutions/parcel.py"
+talk = [["Weight in kg: ", "2.1"]]
+
+[[run]]
+name = "parcel-10"
+file = "solutions/parcel.py"
+talk = [["Weight in kg: ", "10"]]
+
+[[run]]
+name = "parcel-heavy"
+file = "solutions/parcel.py"
+talk = [["Weight in kg: ", "10.5"]]
+
+[[run]]
+name = "parcel-zero"
+file = "solutions/parcel.py"
+talk = [["Weight in kg: ", "0"]]
+
+[[run]]
+name = "converter-1"
+file = "solutions/converter.py"
+talk = [["Choice: ", "1"], ["Distance in km: ", "42.195"]]
+
+[[run]]
+name = "converter-2"
+file = "solutions/converter.py"
+talk = [["Choice: ", "2"], ["Weight in kg: ", "70"]]
+
+[[run]]
+name = "converter-3"
+file = "solutions/converter.py"
+talk = [["Choice: ", "3"], ["Temperature in degrees Celsius: ", "100"]]
+
+[[run]]
+name = "converter-4"
+file = "solutions/converter.py"
+talk = [["Choice: ", "4"]]

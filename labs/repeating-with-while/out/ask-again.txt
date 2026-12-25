@@ -1,0 +1,8 @@
+How many guests? six
+Please type a whole number, such as 6.
+How many guests? 6.5
+Please type a whole number, such as 6.
+How many guests? 
+Please type a whole number, such as 6.
+How many guests? 6
+Setting the table for 6.

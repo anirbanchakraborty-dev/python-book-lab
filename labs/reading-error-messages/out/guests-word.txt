@@ -1,0 +1,5 @@
+Guests: five
+Traceback (most recent call last):
+  File "/Users/reader/programming/guests.py", line 1, in <module>
+    guests = int(input("Guests: "))
+ValueError: invalid literal for int() with base 10: 'five'

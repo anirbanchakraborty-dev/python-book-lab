@@ -1,0 +1,6 @@
+print("tea" == "tea")
+print("tea" == "Tea")
+print("tea".lower() == "Tea".lower())
+print("apple" < "banana")
+print("Zebra" < "apple")
+print("10" < "9")

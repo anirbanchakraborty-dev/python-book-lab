@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/solutions/broken_module.py", line 1, in <module>
+    import maths
+ModuleNotFoundError: No module named 'maths'. Did you mean: 'math'?

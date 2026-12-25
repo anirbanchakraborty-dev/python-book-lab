@@ -1,0 +1,5 @@
+1  Distance, km to miles
+2  Weight, kg to pounds
+3  Temperature, Celsius to Fahrenheit
+Choice: 4
+Please choose 1, 2 or 3.

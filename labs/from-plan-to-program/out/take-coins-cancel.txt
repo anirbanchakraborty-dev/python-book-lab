@@ -1,0 +1,8 @@
+Coin, or cancel: 100
+paid 100
+Coin, or cancel: cancel
+Traceback (most recent call last):
+  File "/Users/reader/programming/take_coins.py", line 10, in <module>
+    paid = paid + int(answer)
+                  ~~~^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'cancel'

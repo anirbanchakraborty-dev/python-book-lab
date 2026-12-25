@@ -1,0 +1,2 @@
+coin 10 change 5
+coin 10 change -5

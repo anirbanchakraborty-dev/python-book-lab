@@ -1,0 +1,8 @@
+Coin, or cancel: fifty
+In the tray: fifty
+Coin, or cancel: 100
+paid 100
+Coin, or cancel: 50
+paid 150
+The drink drops.
+coin 20 change 0

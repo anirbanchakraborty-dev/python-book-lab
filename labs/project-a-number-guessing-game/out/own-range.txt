@@ -1,0 +1,9 @@
+Highest number: ten
+Please type a whole number, 2 or more.
+Highest number: 1
+Please type a whole number, 2 or more.
+Highest number: 10
+Your guess, 1 to 10: 5
+Too high.
+Your guess, 1 to 10: 1
+Right.
