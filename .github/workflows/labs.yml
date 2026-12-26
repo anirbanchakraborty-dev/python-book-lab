@@ -19,6 +19,8 @@ jobs:
         python: ["3.12", "3.13", "3.14", "3.15"]
     env:
       UV_PYTHON: ${{ matrix.python }}
+      # GitHub's Macs take 35 seconds to find their own name, at every server start.
+      PYTHONPATH: ${{ github.workspace }}/.github/quick-name
     steps:
       - uses: actions/checkout@v7
 
