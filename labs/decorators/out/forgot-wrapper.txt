@@ -1,0 +1,6 @@
+the name total leads to None
+Traceback (most recent call last):
+  File "/Users/reader/programming/forgot_wrapper.py", line 19, in <module>
+    print("the bill:", total([4, 9, 25]))
+                       ~~~~~^^^^^^^^^^^^
+TypeError: 'NoneType' object is not callable

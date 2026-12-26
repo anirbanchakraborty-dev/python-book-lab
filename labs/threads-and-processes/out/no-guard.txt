@@ -1,64 +1,5 @@
 the program starts
 the program starts
-Traceback (most recent call last):
-  File "<string>", line 1, in <module>
-    from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=9, pipe_handle=17)
-                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/spawn.py", line 122, in spawn_main
-    exitcode = _main(fd, parent_sentinel)
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/spawn.py", line 131, in _main
-    prepare(preparation_data)
-    ~~~~~~~^^^^^^^^^^^^^^^^^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/spawn.py", line 246, in prepare
-    _fixup_main_from_path(data['init_main_from_path'])
-    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
-    main_content = runpy.run_path(main_path,
-                                  run_name="__mp_main__")
-  File "<frozen runpy>", line 292, in run_path
-  File "<frozen runpy>", line 97, in _run_module_code
-  File "<frozen runpy>", line 87, in _run_code
-  File "/Users/reader/programming/no_guard.py", line 9, in <module>
-    print(pool.submit(count_primes, (0, 100)).result())
-          ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/process.py", line 928, in submit
-    self._adjust_process_count()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/process.py", line 892, in _adjust_process_count
-    self._spawn_process()
-    ~~~~~~~~~~~~~~~~~~~^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/process.py", line 903, in _spawn_process
-    _spawn_worker(self._mp_context, self._call_queue,
-    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-                  self._result_queue, self._initializer,
-                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-                  self._initargs, self._max_tasks_per_child,
-                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-                  self._processes)
-                  ^^^^^^^^^^^^^^^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/process.py", line 283, in _spawn_worker
-    p.start()
-    ~~~~~~~^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/process.py", line 121, in start
-    self._popen = self._Popen(self)
-                  ~~~~~~~~~~~^^^^^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/context.py", line 307, in _Popen
-    return Popen(process_obj)
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/popen_spawn_posix.py", line 32, in __init__
-    super().__init__(process_obj)
-    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/popen_fork.py", line 20, in __init__
-    self._launch(process_obj)
-    ~~~~~~~~~~~~^^^^^^^^^^^^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/popen_spawn_posix.py", line 42, in _launch
-    prep_data = spawn.get_preparation_data(process_obj._name)
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/spawn.py", line 164, in get_preparation_data
-    _check_not_importing_main()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/spawn.py", line 140, in _check_not_importing_main
-    raise RuntimeError('''
-    ...<16 lines>...
-    ''')
 RuntimeError: 
         An attempt has been made to start a new process before the
         current process has finished its bootstrapping phase.
@@ -79,17 +20,8 @@ RuntimeError:
         
 concurrent.futures.process._RemoteTraceback: 
 '''
-Process 63442 terminated abruptly with exit code 1'''
+Process 65749 terminated abruptly with exit code 1'''
 
 The above exception was the direct cause of the following exception:
 
-Traceback (most recent call last):
-  File "/Users/reader/programming/no_guard.py", line 9, in <module>
-    print(pool.submit(count_primes, (0, 100)).result())
-          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 454, in result
-    return self.__get_result()
-           ~~~~~~~~~~~~~~~~~^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 396, in __get_result
-    raise self._exception
 concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.

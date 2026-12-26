@@ -32,6 +32,16 @@ match = "latest"
 name = "forgot-return-repaired"
 file = "forgot_return_repaired.py"
 
+[[run]]
+name = "forgot-wrapper"
+file = "forgot_wrapper.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "no-parentheses"
+file = "no_parentheses.py"
+
 # The measured time differs from run to run.
 [[run]]
 name = "timed"

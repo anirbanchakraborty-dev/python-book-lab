@@ -14,8 +14,8 @@
     "labs/how-python-runs-a-program/out/relies-on-freeing.txt": "e51bc98e06c0c20831e9d1e43db2197977af1ec7d5365373ca909a3a8a60716a",
     "labs/how-python-runs-a-program/out/relies-repaired.txt": "24c096a404fb2a79e3145eef09cde66f9e9d52d2c4c091623ab1383a5403744f",
     "labs/how-python-runs-a-program/out/stages.txt": "245fe54a99052142b67bd9282be31368976d7cc29a6fc75b3ac65dec54d5c358",
-    "labs/how-python-runs-a-program/out/step-by-step.txt": "752835e52378ff9ddc4c6d73a82b666a57d56d8c1d0c06991921694eaa769373",
-    "labs/how-python-runs-a-program/out/trace-larger.txt": "314c8c71564b48d6705229f67a5fc0ca17b4201234c214402fa3b51ffa8664fb",
+    "labs/how-python-runs-a-program/out/step-by-step.txt": "4d36ed18ee4151e5d0f33d31c2a0d227e1ac4ac2e5ecb93c2aec4495666b1b3c",
+    "labs/how-python-runs-a-program/out/trace-larger.txt": "d87634af04a00d6dbb78f04c621b67633a82de6e5406426515b97310568f9cbf",
     "labs/how-python-runs-a-program/out/warmed-up.txt": "1e2d634465bdbdef0dbd7b89ca6994efbc3a42e30800374bb9346347db6a55b5",
     "labs/how-python-runs-a-program/out/weak-parent.txt": "401cd865996942b5688409983257471a5921b741f9149fcd5e1da74f3b53ef72",
     "labs/how-python-runs-a-program/out/weak-shelf.txt": "15e5b2aa63dcd4cc32d9944fe792402384c10eae6e342495811b446d287e1aad",
@@ -28,8 +28,8 @@
     "labs/how-python-runs-a-program/solutions/weak_parent.py": "4afdefb46b9d8615c431a96c16c23a444c937f3402c287263db278e096c7b8c9",
     "labs/how-python-runs-a-program/solutions/weak_shelf.py": "e809b58f17f6c4571b1e6260e97418c384dc0e9d46430dd5939bd940b5a1123f",
     "labs/how-python-runs-a-program/solutions/worked_out_early.py": "0da22fdd175274438e61e4b9ff09644bcbec6f661a7d79920b2ad6cfa294339b",
-    "labs/how-python-runs-a-program/stack_machine.py": "867bd9f398d3370460581096fdc0dbbce27e50ae3a2841ecbdad4151e8cde4b1",
-    "labs/how-python-runs-a-program/stages.py": "22415f5022ffd6b7434a95d2369d873f1e0cd237c1aa91de6a5e263406d61d75",
+    "labs/how-python-runs-a-program/stack_machine.py": "1d09e18e59ae37c0f01948aa6134b8748bbb69e378a067fea15f5d8620d75a43",
+    "labs/how-python-runs-a-program/stages.py": "3d239016869bfd5057d4cf4cd94a2ecc02cde9a8c1085ef40e9514f71294d5f0",
     "labs/how-python-runs-a-program/step_by_step.py": "d4c196748561350b35cd9197be3ebd9e6a591ab3169c2ed01e2fab5662a289bd",
     "labs/how-python-runs-a-program/warmed_up.py": "596cddb1dc161e98365645486834a25eafaff125af96a776206dd0d5fd50837b"
   }

@@ -9,8 +9,8 @@ async def boil():
 
 
 async def main():
-    result = boil()
-    print("the call gave a", type(result).__name__)
+    boil()
+    print("the kitchen closes")
 
 
 asyncio.run(main())

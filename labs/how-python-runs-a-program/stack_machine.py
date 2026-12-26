@@ -49,6 +49,6 @@ def run(function, *args):
             raise ValueError(f"this machine does not know {name}")
         about = step.argrepr or ("" if step.argval is None else step.argval)
         kept = ", ".join(f"{key}={value}" for key, value in names.items())
-        print(f"{name:34} {about:16} {str(stack):12} {kept}")
+        print(f"{name:34} {str(about):16} {str(stack):12} {kept}")
         if name == "RETURN_VALUE":
             return stack.pop()

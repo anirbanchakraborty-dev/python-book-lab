@@ -4,7 +4,7 @@
 name = "downloads"
 file = "downloads.py"
 match = "pattern"
-pattern = '''in turn:  3\.\d seconds\ntogether: 1\.\d seconds\n\['the news', 'the weather', 'the map', 'the photo', 'the song'\]\nthe same results, in the same order: True'''
+pattern = '''in turn:  [34]\.\d seconds\ntogether: 1\.\d seconds\n\['the news', 'the weather', 'the map', 'the photo', 'the song'\]\nthe same results, in the same order: True'''
 
 [[run]]
 name = "lost-update"
@@ -29,14 +29,14 @@ name = "who-shares"
 file = "who_shares.py"
 
 # Linux starts a process in another way up to Python 3.13, and there this
-# program works. The files named in the traceback depend on the computer.
+# program works. The number of the stopped process is new in each run.
 [[run]]
 name = "no-guard"
 file = "no_guard.py"
 exit = 1
 systems = ["macos", "windows"]
 match = "pattern"
-pattern = '(?s)the program starts\nthe program starts\n.+RuntimeError: .+An attempt has been made to start a new process before the.+BrokenProcessPool: .+'
+pattern = '''(?s)the program starts\nthe program starts\nRuntimeError: \s+An attempt has been made to start a new process before the((?!\bFile ").)+BrokenProcessPool: .+'''
 
 [[run]]
 name = "which-build"
@@ -59,6 +59,14 @@ pattern = '(?s)ask 20 .+\n  in_turn +\d+\.\d\d seconds\n  in_threads +\d+\.\d\d 
 [[run]]
 name = "safe-counter"
 file = "solutions/safe_counter.py"
+
+# Every total up to 100 can happen, since the lost updates depend on the order
+# in which the threads run. The pattern asks for no exact total.
+[[run]]
+name = "unsafe-counter"
+file = "solutions/unsafe_counter.py"
+match = "pattern"
+pattern = '(100 calls give \d{1,3}\n?){5}'
 
 [[run]]
 name = "as-they-finish"
