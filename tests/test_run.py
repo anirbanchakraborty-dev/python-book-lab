@@ -68,7 +68,7 @@ def test_a_longer_folder_name_is_left_alone():
     assert hide_folder(line, Path("/tmp/lab")) == line
 
 
-@pytest.mark.parametrize("path", ["/opt/python/bin/python3.15", "C:\\Py\\python.exe"])
+@pytest.mark.parametrize("path", ["/opt/python/bin/python3.15", "/usr/bin/python3"])
 def test_the_interpreter_is_named_as_the_reader_types_it(path):
     line = f"{path}: can't open file 'cup.py': [Errno 2] No such file or directory\n"
     assert hide_interpreter(line).startswith("python3: can't open file 'cup.py'")

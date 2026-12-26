@@ -10,7 +10,7 @@
     "labs/bytes-and-binary-files/lab.toml": "cf9809907a83ac2a1d52fd96256a1ccf4152a2ef19a447ceb4460c79c524731b",
     "labs/bytes-and-binary-files/line_ends.py": "3866fc661c2375233faf0f594c8b148eafce69b14b66a0215329b6c763c36673",
     "labs/bytes-and-binary-files/masks.py": "739300b9c838dc1584880672e5f639654e8e4571d320388331173362ff0f6caf",
-    "labs/bytes-and-binary-files/not_utf8.py": "23efa674d9269539dbcd3e4502882dbf0622f1ef7035a0f8e5b794ca0be96dbd",
+    "labs/bytes-and-binary-files/not_utf8.py": "6a6a1f0ce7e0f03c1b30f3de1b726bd5c52eb462573a50c9e0f4b790bd1f98e3",
     "labs/bytes-and-binary-files/number_to_bytes.py": "d701042342354dafd734e4e2bb96149cf608935f6fdffb69f5c2ecc681916f45",
     "labs/bytes-and-binary-files/operators.py": "14d9b4e15ee263c5111be1eda4507cb53313bfed64ef3924004cf7cfbb25f016",
     "labs/bytes-and-binary-files/out/as-bytes.txt": "69b7906bdc72b1e9bcf685a6d1873616865b0522163672d157cec60d51657745",
@@ -44,7 +44,7 @@
     "labs/bytes-and-binary-files/solutions/negative.py": "d8f17dfff956ecd8c387b3bd989b6840190a509eed4866f2e3a2588526044eb7",
     "labs/bytes-and-binary-files/solutions/picture_size.py": "b7c838c67df97d5c3715e8ba88df1387c618138eca40c633f21960efccb533a0",
     "labs/bytes-and-binary-files/solutions/predict.py": "446b28de198cbc0842de78c20496c686cc65f943eef4325824ba9ec3dc86845c",
-    "labs/bytes-and-binary-files/text_to_bytes.py": "90d3802a7acfe99ad9f0d1207dd732791ca9ce25b460aaa400ef937e1114ff5e",
+    "labs/bytes-and-binary-files/text_to_bytes.py": "86fb764f13d879a142a84660fc6c52e210e3e5cde0f1c24a9877a619f54d7033",
     "labs/bytes-and-binary-files/values.py": "6ff2268b1e2e1eaf4fce98d543cc916b3d2ee1e662a406a28b850f45d5a855e3"
   }
 }

@@ -1,2 +1,2 @@
-Read as utf-8:  Café crème: 3 €
-Read as cp1252: CafÃ© crÃ¨me: 3 â‚¬
+Read as utf-8:   Café crème: 3 £
+Read as latin-1: CafÃ© crÃ¨me: 3 Â£

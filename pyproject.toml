@@ -18,6 +18,7 @@ dev = [
 
 [tool.uv]
 package = false
+environments = ["sys_platform == 'darwin'"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

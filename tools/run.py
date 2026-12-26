@@ -252,7 +252,7 @@ def commands(run: Run, place: Path) -> list[list[str]]:
     found = []
     for words in steps:
         if words[0].endswith(".c"):
-            built = str((place / words[0]).with_suffix(".exe"))
+            built = str((place / words[0]).with_suffix(".out"))
             checks = CHECKS if run.checked else ()
             found.append([*COMPILE, *checks, words[0], "-o", built])
             found.append([built, *words[1:]])

@@ -1,4 +1,4 @@
-data = "café".encode("cp1252")
+data = "café".encode("latin-1")
 print(data)
 
 try:
@@ -6,5 +6,5 @@ try:
 except UnicodeDecodeError as error:
     print(error)
 
-print(data.decode("cp1252"))
+print(data.decode("latin-1"))
 print(data.decode("utf-8", errors="replace"))
