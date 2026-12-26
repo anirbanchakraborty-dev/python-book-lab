@@ -15,8 +15,8 @@ def from_first_day(temperatures):
 
 
 for work in [from_first_day_wrong, from_first_day]:
-    year = np.array([18, 25, 31, 22, 29, 16, 27])
-    week_end = year[4:]
+    week = np.array([18, 25, 31, 22, 29, 16, 27])
+    week_end = week[4:]
     print(work.__name__)
     print("   differences:", work(week_end))
-    print("   the year afterwards:", year)
+    print("   the week afterwards:", week)
