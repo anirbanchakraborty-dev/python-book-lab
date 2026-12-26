@@ -60,7 +60,6 @@ file = "past_the_end.js"
 name = "past-the-end-c"
 file = "past_the_end.c"
 checked = true
-systems = ["macos", "linux"]
 exit = 1
 match = "pattern"
 pattern = "(?s)asking for position 5\n.*past_the_end\\.c:11:\\d+: runtime error: index 5 out of bounds for type 'int ?\\[5\\]'.*"
@@ -69,7 +68,6 @@ pattern = "(?s)asking for position 5\n.*past_the_end\\.c:11:\\d+: runtime error:
 name = "wrong-count-c"
 file = "wrong_count.c"
 checked = true
-systems = ["macos", "linux"]
 exit = 1
 match = "pattern"
 pattern = "(?s).*ERROR: AddressSanitizer: stack-buffer-overflow.*READ of size 4.*in largest_card .*wrong_count\\.c:10.*in main .*wrong_count\\.c:20.*"
@@ -90,7 +88,6 @@ file = "word_for_number.js"
 [[run]]
 name = "word-for-number-c"
 file = "word_for_number.c"
-systems = ["macos"]
 exit = 1
 match = "pattern"
 pattern = "(?s)word_for_number\\.c:8:13: error: incompatible pointer to integer conversion assigning to 'int' from .*1 error generated\\."
@@ -111,7 +108,6 @@ file = "growing.c"
 name = "growing-c-checked"
 file = "growing.c"
 checked = true
-systems = ["macos", "linux"]
 
 [[run]]
 name = "answers-python"

@@ -801,7 +801,6 @@ dev = [
     { name = "pytest" },
     { name = "ruff" },
     { name = "tabulate" },
-    { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
 
 [package.metadata]
@@ -814,7 +813,6 @@ dev = [
     { name = "pytest", specifier = ">=8" },
     { name = "ruff", specifier = "==0.17.8" },
     { name = "tabulate", specifier = "==0.10.0" },
-    { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
 
 [[package]]

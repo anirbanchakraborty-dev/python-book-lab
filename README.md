@@ -24,7 +24,7 @@ labs/<chapter>/
 
 ## Run a listing
 
-A listing needs only Python 3.12 or later, and it is run from its own folder with `python name.py`, or `python3 name.py` on macOS and Linux. The output in the book comes from Python 3.15, so the wording of an error message may differ slightly on an earlier version.
+The programs are written for a Mac. A listing needs only Python 3.12 or later, and it is run from its own folder with `python3 name.py`. The output in the book comes from Python 3.15, so the wording of an error message may differ slightly on an earlier version.
 
 The checks use [uv](https://docs.astral.sh/uv/), which installs the six packages that the chapters use: tabulate, mypy, ruff, NumPy, Matplotlib and pytest, which also tests the runner.
 
@@ -69,7 +69,7 @@ flowchart LR
 
 The runner copies a lab to a temporary folder, runs each program there, types the answers listed in `lab.toml` and compares what is printed with the file in `out/`. The name of the temporary folder is replaced with `/Users/reader/programming`, and an answer is shown after its prompt as it would be in a terminal. With `--save`, which works only on Python 3.15, the output is written to `out/` instead and the hashes are recorded in `passed.json`.
 
-A workflow on GitHub runs the same comparison on Linux, macOS and Windows with Python 3.12, 3.13, 3.14 and 3.15.
+A workflow on GitHub runs the same comparison on a Mac with Python 3.12, 3.13, 3.14 and 3.15.
 
 ## License
 

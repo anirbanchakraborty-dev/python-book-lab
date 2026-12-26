@@ -26,14 +26,12 @@ import threading
 import tomllib
 from collections.abc import Iterator
 from dataclasses import dataclass, fields
-from pathlib import Path, PurePath, PureWindowsPath
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PAPER = Path(__file__).resolve().parent / "paper.py"
 VERSION = sys.version_info[:2]
 LATEST = (3, 15)
-SYSTEMS = {"darwin": "macos", "linux": "linux", "win32": "windows"}
-SYSTEM = SYSTEMS.get(sys.platform, sys.platform)
 MATCHES = ("exact", "latest", "pattern", "manual")
 LONGEST = 60  # seconds one program may take
 SERVER_START = 10  # seconds a server may take to print its first line
@@ -63,7 +61,6 @@ class Run:
     pattern: str = ""
     since: str = ""
     serve: str = ""
-    systems: tuple[str, ...] = ()
     steps: tuple[str, ...] = ()
     shadows: bool = False
     checked: bool = False
@@ -119,9 +116,6 @@ def read_run(folder: Path, table: dict) -> Run:
         raise LabError(f'{name}: match = "pattern" and a pattern go together')
     if run.since and not re.fullmatch(r"\d+\.\d+", run.since):
         raise LabError(f"{name}: since cannot be {run.since}")
-    for system in run.systems:
-        if system not in SYSTEMS.values():
-            raise LabError(f"{name}: there is no system called {system}")
     if run.checked and not run.file.endswith(".c"):
         raise LabError(f"{name}: checked is only for a file in C")
     for program_name in named_programs(run):
@@ -222,22 +216,9 @@ def hide_interpreter(text: str) -> str:
     return re.sub(r"(?m)^.+(?=: can't open file ')", "python3", text)
 
 
-def hide_folder(text: str, folder: PurePath) -> str:
+def hide_folder(text: str, folder: Path) -> str:
     """Replace the folder a run used with the reader's folder."""
-    windows = isinstance(folder, PureWindowsPath)
-    separator = r"[\\/]" if windows else "/"
-    spellings = {str(folder), folder.as_posix(), str(folder).replace("\\", "\\\\")}
-    longest_first = sorted(spellings, key=len, reverse=True)
-    pattern = (
-        f"(?:{'|'.join(map(re.escape, longest_first))})"
-        rf"(?![\w-])((?:{separator}+[\w.-]+)*)"
-    )
-
-    def reader_path(found: re.Match) -> str:
-        return READER_FOLDER + re.sub(f"{separator}+", "/", found[1])
-
-    # The debugger prints a Windows path in small letters.
-    return re.sub(pattern, reader_path, text, flags=re.IGNORECASE if windows else 0)
+    return re.sub(rf"{re.escape(str(folder))}(?![\w-])", READER_FOLDER, text)
 
 
 # Running
@@ -319,7 +300,7 @@ def start(
         stderr=subprocess.STDOUT,
         encoding="utf-8",
         errors="replace",
-        start_new_session=os.name == "posix",
+        start_new_session=True,
     )
     typed = "".join(f"{answer}\n" for _, answer in talk)
     try:
@@ -333,15 +314,8 @@ def start(
 
 def stop_all(process: subprocess.Popen) -> None:
     """Stop a program and every program that it has started."""
-    if os.name == "posix":
-        with contextlib.suppress(ProcessLookupError):
-            os.killpg(process.pid, signal.SIGKILL)
-    else:
-        subprocess.run(
-            ["taskkill", "/F", "/T", "/PID", str(process.pid)],
-            capture_output=True,
-            check=False,
-        )
+    with contextlib.suppress(ProcessLookupError):
+        os.killpg(process.pid, signal.SIGKILL)
     process.kill()
     process.wait()
 
@@ -386,8 +360,6 @@ def server(place: Path, run: Run) -> Iterator[None]:
 
 def skipped(run: Run) -> str:
     """Say why this computer does not try a run, or return an empty string."""
-    if run.systems and SYSTEM not in run.systems:
-        return f"only for {', '.join(run.systems)}"
     if run.since and VERSION < tuple(map(int, run.since.split("."))):
         return f"needs Python {run.since}"
     for name in named_programs(run):

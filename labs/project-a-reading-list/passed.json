@@ -10,7 +10,7 @@
     "labs/project-a-reading-list/one_book.py": "11d825a9ff9e25650c7c651ad70b8d1b59823482e7cf316f6e11afd5114b506f",
     "labs/project-a-reading-list/out/commands.txt": "22d86fb1d88e90e5d708fd9329bfdfe9360e7b661466218c3c6845b2da4db5a7",
     "labs/project-a-reading-list/out/empty-title.txt": "abf7b8e72998f6f80d482d8159950ad87e2082f43882fcd1226d363bf83cd05e",
-    "labs/project-a-reading-list/out/extension-tests.txt": "c69d5ec0f29035f4cfef5d06ce12afc718b4611928dc0014caeb57302943f0fb",
+    "labs/project-a-reading-list/out/extension-tests.txt": "8aedbb91c12c0a1ab5e242bc91d804d0a2816bdce643d47270f8aaaa80bf75a9",
     "labs/project-a-reading-list/out/first-visit.txt": "cfea0f4e9ee3286ad47156f26a6bdfe5e8286aad2b11d13bf22d0f0be34ba68f",
     "labs/project-a-reading-list/out/import-and-chart.txt": "eec5e82b2b4ea2fa0b9c461f2421701f7c80598de6e5da27a713bf299394b289",
     "labs/project-a-reading-list/out/import-no-file.txt": "d9e1b9e82205c9c7cbaddd249e6e6c8fd799691763cb631704b283d636142d10",
@@ -20,7 +20,7 @@
     "labs/project-a-reading-list/out/port-too-large.txt": "a103446cee990afa4add416c105f2e59337e621f72720c3cbb8ea15e041e80c4",
     "labs/project-a-reading-list/out/same-book.txt": "82d48ffc0f523355d5ceacd6e9987b9f94f3e3e841306d4e536c64e9ddc1ee68",
     "labs/project-a-reading-list/out/search.txt": "00a80501d19c91e33b35de6c27bc586f9f23ded52428140d7754ed6cb84a7fb5",
-    "labs/project-a-reading-list/out/tests.txt": "c017509283cbff6f0097f86907140d935d8262bf2c86942d1257995852d8fa18",
+    "labs/project-a-reading-list/out/tests.txt": "b46c21d294b17dd5029d9a799f61db061f07bc7671ccd56568f5fa198c5bdc78",
     "labs/project-a-reading-list/out/types-checked.txt": "050c52a2b0c61e8b681ef5c485e0bc03340b8d55148e0acef27d744c8be42033",
     "labs/project-a-reading-list/out/unknown-number.txt": "33cf72596c0a492736ba21d2b46a4df87a10726b89bf38358f04a36610a37ee5",
     "labs/project-a-reading-list/pages.py": "eec8bd34a18173f5e1b6c4827eaf240f24a27cf426bf01668e3e177d53302792",
@@ -32,7 +32,7 @@
     "labs/project-a-reading-list/storage.py": "abe5a759396264ae749404013c2ddb3beda287a82666cb73f911c1a954520ca2",
     "labs/project-a-reading-list/test_checks.py": "0e6dc74ab2b1deb0a3e51f6729e9bc718cb450ccdf2fb860428d1b5c159eb23b",
     "labs/project-a-reading-list/test_server.py": "fab557b2b57e7d2dd9b75f824a4446906d448c54d50f52e871db1f3c7b367ba1",
-    "labs/project-a-reading-list/test_storage.py": "ab2b62f8950dd3bc0b64d1f9290842dd97ced614a1fe6c774b821497360ee5a9",
+    "labs/project-a-reading-list/test_storage.py": "4c7e5721be3c2704af7553b7a6566a3e78cbae65ff329a2e158d7926c6b5e7a0",
     "labs/project-a-reading-list/trying.py": "ba0a313eb7c0dd13e57ead01618cd2cc575420db10cd47a47a140e30232101f2"
   }
 }

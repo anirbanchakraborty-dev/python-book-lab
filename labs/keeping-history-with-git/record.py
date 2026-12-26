@@ -90,10 +90,10 @@ class Recorder:
             raise SystemExit(f"{command}\n{done.stdout}")
 
     def write(self, name: str, text: str) -> None:
-        """Write a file of the project with the same line ends on every system."""
+        """Write a file of the project with one newline at the end of each line."""
         path = self.folder / name
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(text, encoding="utf-8", newline="\n")
+        path.write_text(text, encoding="utf-8")
 
     def copy(self, source: str, target: str) -> None:
         """Copy one file, or every file of a folder, from the lab."""
@@ -144,6 +144,5 @@ class Recorder:
 if __name__ == "__main__":
     if not shutil.which("git"):
         raise SystemExit("record.py needs Git, and there is none on this computer.")
-    # Windows ends a line with two characters. Git stores one, so a commit has the same name.
-    EMPTY.write_text("[core]\n\tautocrlf = input\n\tsafecrlf = false\n", encoding="utf-8")
+    EMPTY.write_text("", encoding="utf-8")
     Recorder().play(LAB / sys.argv[1])

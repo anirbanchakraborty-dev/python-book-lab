@@ -5,7 +5,7 @@ import shutil
 import sys
 import textwrap
 import time
-from pathlib import PurePosixPath, PureWindowsPath
+from pathlib import Path
 
 import pytest
 
@@ -55,32 +55,17 @@ def test_a_prompt_that_never_appears_fails():
         transcript("Name: Asha\n", [("Name: ", "Asha"), ("Age: ", "31")])
 
 
-def test_folder_is_replaced_on_every_system():
-    for folder, sep in (
-        (PurePosixPath("/tmp/lab"), "/"),
-        (PureWindowsPath("C:\\lab"), "\\"),
-    ):
-        line = f'  File "{folder}{sep}ask.py", line 2\n'
-        assert hide_folder(line, folder) == (
-            '  File "/Users/reader/programming/ask.py", line 2\n'
-        )
-
-
-def test_a_folder_inside_the_lab_is_written_one_way():
-    line = "C:\\lab\\data\\names.txt and C:\\\\lab\\\\data\\\\names.txt\n"
-    path = "/Users/reader/programming/data/names.txt"
-    assert hide_folder(line, PureWindowsPath("C:\\lab")) == f"{path} and {path}\n"
-
-
-def test_the_debugger_may_print_a_windows_folder_in_small_letters():
-    line = "> c:\\lab\\ask.py(4)average()\n"
-    path = "/Users/reader/programming/ask.py"
-    assert hide_folder(line, PureWindowsPath("C:\\Lab")) == f"> {path}(4)average()\n"
+def test_the_folder_of_a_run_becomes_the_readers_folder():
+    line = '  File "/tmp/lab/data/ask.py", line 2, in /tmp/lab\n'
+    assert hide_folder(line, Path("/tmp/lab")) == (
+        '  File "/Users/reader/programming/data/ask.py", line 2, '
+        "in /Users/reader/programming\n"
+    )
 
 
 def test_a_longer_folder_name_is_left_alone():
     line = "/tmp/labour/ask.py\n"
-    assert hide_folder(line, PurePosixPath("/tmp/lab")) == line
+    assert hide_folder(line, Path("/tmp/lab")) == line
 
 
 @pytest.mark.parametrize("path", ["/opt/python/bin/python3.15", "C:\\Py\\python.exe"])
@@ -101,7 +86,6 @@ def test_the_interpreter_is_named_as_the_reader_types_it(path):
         ('[[run]]\nname = "a"\nfile = "a.py"\nspeed = 3\n', "speed"),
         ('[[run]]\nname = "a"\nfile = "a.py"\nmatch = "near"\n', "near"),
         ('[[run]]\nname = "a"\nfile = "a.py"\nmatch = "pattern"\n', "pattern"),
-        ('[[run]]\nname = "a"\nfile = "a.py"\nsystems = ["mac"]\n', "mac"),
         ('[[run]]\nname = "a"\nfile = "a.py"\n' * 2, "twice"),
         ("", "no runs"),
     ],
@@ -226,7 +210,6 @@ def test_a_c_program_that_does_not_compile_is_not_run(lab):
 
 
 @needs_cc
-@pytest.mark.skipif(sys.platform == "win32", reason="the checkers are not there")
 def test_a_checked_c_program_stops_past_the_end(lab):
     toml = '[[run]]\nname = "c"\nfile = "c.c"\nargs = ["a", "b"]\nchecked = true\n'
     folder = lab(toml)
@@ -434,15 +417,6 @@ def test_a_run_for_a_newer_version_is_skipped(lab, monkeypatch, capsys):
     monkeypatch.setattr(run, "run_one", None)
     assert main([str(folder)]) == 0
     assert "skipped" in capsys.readouterr().out
-
-
-def test_a_run_for_another_system_is_skipped(lab, monkeypatch):
-    other = "linux" if run.SYSTEM != "linux" else "windows"
-    folder = lab(ONE + f'systems = ["{other}"]\n', one="raise SystemExit(9)\n")
-    (folder / "out").mkdir()
-    (folder / "out" / "one.txt").write_text("1\n")
-    assert main([str(folder), "--save"]) == 0
-    assert saved(folder, "one") == "1\n"
 
 
 def test_save_is_refused_on_github(lab, monkeypatch, capsys):

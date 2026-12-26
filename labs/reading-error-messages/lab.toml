@@ -80,7 +80,6 @@ name = "broken-module"
 file = "solutions/broken_module.py"
 exit = 1
 match = "latest"
-systems = ["macos", "linux"]
 
 [[run]]
 name = "repaired"

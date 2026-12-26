@@ -46,5 +46,5 @@ def test_quotes_stay_text(tmp_path):
 def test_file_can_be_deleted_afterwards(tmp_path):
     path = tmp_path / "books.db"
     ReadingList(path).add(HARBOR)
-    path.unlink()  # Windows refuses this while a connection is open
+    path.unlink()
     assert not path.exists()

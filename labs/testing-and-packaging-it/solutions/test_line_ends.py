@@ -1,4 +1,4 @@
-"""Tests that a file saved on another system gives the same log."""
+"""Tests that other line ends and a mark at the start give the same log."""
 
 import pytest
 

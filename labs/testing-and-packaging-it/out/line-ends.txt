@@ -4,6 +4,6 @@ rootdir: /Users/reader/programming
 configfile: pyproject.toml
 collected 4 items
 
-solutions/test_other_systems.py ....                                     [100%]
+solutions/test_line_ends.py ....                                         [100%]
 
-============================== 4 passed in 0.07s ===============================
+============================== 4 passed in 0.18s ===============================

@@ -75,7 +75,7 @@ match = "pattern"
 pattern = '(?s).*collected 6 items.*6 passed in [\d.]+s =+'
 
 [[run]]
-name = "other-systems"
-command = ["-m", "pytest", "solutions/test_other_systems.py"]
+name = "line-ends"
+command = ["-m", "pytest", "solutions/test_line_ends.py"]
 match = "pattern"
 pattern = '(?s).*collected 4 items.*4 passed in [\d.]+s =+'

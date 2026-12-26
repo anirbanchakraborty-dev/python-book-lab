@@ -9,8 +9,8 @@ WHEEL = Path(__file__).parent / "dist" / "tempcheck-1.0.0-py3-none-any.whl"
 
 
 def find_command(environment: Path, name: str) -> str:
-    """Return the full path of a command of an environment, on any system."""
-    folder = environment / ("Scripts" if sys.platform == "win32" else "bin")
+    """Return the full path of a command of an environment."""
+    folder = environment / "bin"
     command = shutil.which(name, path=folder)
     if command is None:
         raise FileNotFoundError(f"{folder} holds no command {name}")

@@ -28,13 +28,11 @@ pattern = '(in_(turn|threads|processes) +\d+\.\d\d seconds, primes: \[22044, 194
 name = "who-shares"
 file = "who_shares.py"
 
-# Linux starts a process in another way up to Python 3.13, and there this
-# program works. The number of the stopped process is new in each run.
+# The number of the stopped process is new in each run.
 [[run]]
 name = "no-guard"
 file = "no_guard.py"
 exit = 1
-systems = ["macos", "windows"]
 match = "pattern"
 pattern = '''(?s)the program starts\nthe program starts\nRuntimeError: \s+An attempt has been made to start a new process before the((?!\bFile ").)+BrokenProcessPool: .+'''
 

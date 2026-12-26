@@ -3,6 +3,6 @@ look for primes in four ranges   computes  processes
 add up 10 prices                 is short  neither
 copy 50 files from a slow disk   waits     threads
 the 20 web sites, simulated
-  in_turn       2.09 seconds
-  in_threads    0.21 seconds
-  in_processes  0.32 seconds
+  in_turn       2.16 seconds
+  in_threads    0.22 seconds
+  in_processes  0.43 seconds

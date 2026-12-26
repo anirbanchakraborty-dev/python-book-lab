@@ -1,1 +1,1 @@
-interpreters  0.47 seconds, primes: [22044, 19494, 18700, 18260]
+interpreters  0.49 seconds, primes: [22044, 19494, 18700, 18260]
