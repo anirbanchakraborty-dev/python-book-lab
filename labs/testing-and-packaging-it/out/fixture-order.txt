@@ -1,0 +1,8 @@
+make the environment
+find the command in the environment
+first test starts tempcheck
+.find the command in the environment
+second test starts tempcheck
+.delete the environment
+
+2 passed in 0.01s

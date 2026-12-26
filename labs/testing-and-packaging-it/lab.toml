@@ -35,6 +35,12 @@ name = "which-copy"
 file = "which_copy.py"
 
 [[run]]
+name = "fixture-order"
+command = ["-m", "pytest", "-q", "-s", "fixture_order/test_order.py"]
+match = "pattern"
+pattern = '(?s)make the environment\nfind the command in the environment\nfirst test starts tempcheck\n\.find the command in the environment\nsecond test starts tempcheck\n\.delete the environment\n.*2 passed in [\d.]+s.*'
+
+[[run]]
 name = "all-tests"
 command = ["-m", "pytest"]
 match = "pattern"
