@@ -6,7 +6,7 @@
 
 </div>
 
-This repository holds the programs of *Programming in Python*, a free online book that starts with how a computer works and assumes no earlier programming. Every output printed in the book is saved here by the program that produced it, so a page never shows a result that was typed by hand. The book is still being written, and a lab is added with each chapter that needs one.
+This repository holds the programs of *Programming in Python*, a free online book that starts with how a computer works and assumes no earlier programming. Every output printed in the book is saved here by the program that produced it, so a page never shows a result that was typed by hand. The book is complete, and every chapter that runs a program has its lab here.
 
 ## What is here
 
