@@ -18,6 +18,7 @@ import os
 import re
 import shlex
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
@@ -307,22 +308,42 @@ def start(
     command: list[str], place: Path, talk: list[tuple[str, str]], name: str
 ) -> tuple[str, int]:
     """Run one command to its end and return its output and exit code."""
+    # A program can start others, and those would keep the output open after it
+    # is stopped, so it gets a group of its own and the whole group is stopped.
+    process = subprocess.Popen(
+        command,
+        cwd=place,
+        env=environment(),
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        encoding="utf-8",
+        errors="replace",
+        start_new_session=os.name == "posix",
+    )
+    typed = "".join(f"{answer}\n" for _, answer in talk)
     try:
-        done = subprocess.run(
-            command,
-            cwd=place,
-            env=environment(),
-            input="".join(f"{answer}\n" for _, answer in talk),
-            stdout=subprocess.PIPE,
-            stderr=subprocess.STDOUT,
-            encoding="utf-8",
-            errors="replace",
-            timeout=LONGEST,
-        )
+        printed, _ = process.communicate(typed, timeout=LONGEST)
     except subprocess.TimeoutExpired:
+        stop_all(process)
         seconds = "1 second" if LONGEST == 1 else f"{LONGEST} seconds"
         raise LabError(f"{name}: still running after {seconds}") from None
-    return done.stdout, done.returncode
+    return printed, process.returncode
+
+
+def stop_all(process: subprocess.Popen) -> None:
+    """Stop a program and every program that it has started."""
+    if os.name == "posix":
+        with contextlib.suppress(ProcessLookupError):
+            os.killpg(process.pid, signal.SIGKILL)
+    else:
+        subprocess.run(
+            ["taskkill", "/F", "/T", "/PID", str(process.pid)],
+            capture_output=True,
+            check=False,
+        )
+    process.kill()
+    process.wait()
 
 
 @contextlib.contextmanager
@@ -462,7 +483,7 @@ def check_lab(folder: Path, save: bool) -> bool:
         problems = stale(record, hashes | fingerprints(folder, out_files(folder)))
     if problems:
         record.unlink(missing_ok=True)
-    print(f"{folder.name}: {'failed' if problems else 'passed'}")
+    print(f"{folder.name}: {'failed' if problems else 'passed'}", flush=True)
     for problem in problems:
         print("  " + problem.rstrip().replace("\n", "\n  "))
     return not problems

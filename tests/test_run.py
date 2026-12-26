@@ -283,6 +283,21 @@ def test_a_program_that_never_ends_is_stopped(lab, monkeypatch):
         run_one(folder, load_lab(folder)[0])
 
 
+def test_a_program_left_running_by_another_is_stopped_too(lab, monkeypatch):
+    monkeypatch.setattr(run, "LONGEST", 1)
+    folder = lab(
+        '[[run]]\nname = "on"\nfile = "on.py"\n',
+        on="""
+            import subprocess, sys
+            subprocess.run([sys.executable, "-c", "import time; time.sleep(30)"])
+            """,
+    )
+    began = time.monotonic()
+    with pytest.raises(LabError, match="1 second"):
+        run_one(folder, load_lab(folder)[0])
+    assert time.monotonic() - began < 15
+
+
 def test_a_server_is_stopped_even_when_the_run_fails(lab, tmp_path):
     beats = tmp_path / "beats.txt"
     folder = lab(
