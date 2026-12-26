@@ -1,0 +1,24 @@
+Log: examples/good.csv
+Day         Lowest  Highest  Average  Readings
+2027-03-01    17.6     18.4     18.0         3
+
+Gaps: 0
+Outside 10.0 to 30.0: 0
+Bad lines: 0
+Exit code: 0
+
+Log: examples/gap.csv
+Day         Lowest  Highest  Average  Readings
+2027-03-01    18.0     18.4     18.2         2
+2027-03-02    16.8     17.0     16.9         2
+
+Gaps: 1
+  2027-03-01 22:00 to 2027-03-02 02:00, 3 missing
+Outside 10.0 to 30.0: 0
+Bad lines: 0
+Exit code: 1
+
+Log: examples/empty.csv
+tempcheck: examples/empty.csv: the file is empty
+Exit code: 2
+

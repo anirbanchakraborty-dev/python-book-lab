@@ -1,0 +1,3 @@
+Processing ./dist/tempcheck-1.0.0-py3-none-any.whl
+Installing collected packages: tempcheck
+Successfully installed tempcheck-1.0.0

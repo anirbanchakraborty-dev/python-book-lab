@@ -1,0 +1,4 @@
+log:   march.csv
+low:   -5.0
+high:  8.5
+every: 10 minutes

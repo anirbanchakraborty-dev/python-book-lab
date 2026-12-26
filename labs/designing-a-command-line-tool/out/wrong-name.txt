@@ -1,0 +1,2 @@
+usage: tempcheck [-h] [--low LOW] [--high HIGH] [--every MINUTES] log
+tempcheck: error: unrecognized arguments: --lwo 15

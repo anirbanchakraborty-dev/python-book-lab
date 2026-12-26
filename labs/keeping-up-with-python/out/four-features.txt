@@ -1,0 +1,4 @@
+3.9  str.removeprefix(): yes
+3.10  match: yes
+3.11  tomllib: yes
+3.12  itertools.batched(): yes

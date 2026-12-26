@@ -1,0 +1,7 @@
+[[run]]
+name = "make-month"
+file = "make_month.py"
+
+[[run]]
+name = "check-month"
+steps = ["make_month.py", "check_month.py"]

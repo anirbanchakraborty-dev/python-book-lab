@@ -1,0 +1,9 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+collected 0 items / 1 error
+
+=========================== short test summary info ============================
+ERROR old/test_pictures.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+=============================== 1 error in 0.15s ===============================

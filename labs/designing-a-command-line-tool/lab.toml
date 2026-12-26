@@ -1,0 +1,130 @@
+[[run]]
+name = "by-hand"
+file = "by_hand.py"
+args = ["march.csv", "--low", "15"]
+
+[[run]]
+name = "by-hand-no-value"
+file = "by_hand.py"
+args = ["march.csv", "--low"]
+match = "latest"
+exit = 1
+
+[[run]]
+name = "by-hand-wrong-name"
+file = "by_hand.py"
+args = ["march.csv", "--lwo", "15"]
+
+[[run]]
+name = "defaults"
+file = "tempcheck.py"
+args = ["march.csv"]
+
+[[run]]
+name = "all-options"
+file = "tempcheck.py"
+args = ["--low", "-5", "march.csv", "--high", "8.5", "--every", "10"]
+
+[[run]]
+name = "help"
+file = "tempcheck.py"
+args = ["--help"]
+
+[[run]]
+name = "no-log"
+file = "tempcheck.py"
+exit = 2
+
+[[run]]
+name = "not-a-number"
+file = "tempcheck.py"
+args = ["march.csv", "--low", "warm"]
+exit = 2
+
+[[run]]
+name = "zero-minutes"
+file = "tempcheck.py"
+args = ["march.csv", "--every", "0"]
+exit = 2
+
+[[run]]
+name = "wrong-name"
+file = "tempcheck.py"
+args = ["march.csv", "--lwo", "15"]
+exit = 2
+
+[[run]]
+name = "low-above-high"
+file = "tempcheck.py"
+args = ["march.csv", "--low", "40"]
+exit = 2
+
+[[run]]
+name = "exit-codes"
+file = "exit_codes.py"
+
+[[run]]
+name = "too-soon"
+file = "too_soon.py"
+args = ["examples/good.csv"]
+
+[[run]]
+name = "too-soon-empty"
+file = "too_soon.py"
+args = ["examples/empty.csv"]
+
+[[run]]
+name = "too-soon-average"
+file = "too_soon_average.py"
+args = ["examples/good.csv"]
+
+[[run]]
+name = "too-soon-average-empty"
+file = "too_soon_average.py"
+args = ["examples/empty.csv"]
+match = "latest"
+exit = 1
+
+[[run]]
+name = "decided-first"
+file = "decided_first.py"
+args = ["examples/good.csv"]
+
+[[run]]
+name = "decided-first-empty"
+file = "decided_first.py"
+args = ["examples/empty.csv"]
+exit = 2
+
+[[run]]
+name = "more-examples"
+file = "solutions/more_examples.py"
+
+[[run]]
+name = "missing-readings"
+file = "solutions/missing_readings.py"
+
+[[run]]
+name = "which-code"
+file = "solutions/which_code.py"
+
+[[run]]
+name = "one-day"
+file = "solutions/one_day.py"
+args = ["--day", "2027-03-05"]
+
+[[run]]
+name = "one-day-wrong"
+file = "solutions/one_day.py"
+args = ["--day", "2027-02-30"]
+exit = 2
+
+[[run]]
+name = "quiet"
+file = "solutions/quiet.py"
+args = ["march.csv", "--quiet"]
+
+[[run]]
+name = "not-quiet"
+file = "solutions/quiet.py"
+args = ["march.csv"]

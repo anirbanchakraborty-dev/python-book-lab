@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+collected 3 items
+
+old/test_pictures.py ...                                                 [100%]
+
+=============================== warnings summary ===============================
+old/pictures.py:3
+  /Users/reader/programming/old/pictures.py:3: DeprecationWarning: 'imghdr' is deprecated and slated for removal in Python 3.13
+    import imghdr
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 3 passed, 1 warning in 0.19s =========================

@@ -1,0 +1,15 @@
+$ tempcheck bad_line.csv
+Day         Lowest  Highest  Average  Readings
+2027-03-01    17.6     18.4     18.0         2
+
+Gaps: 1
+  2027-03-01 00:00 to 2027-03-01 02:00, 1 missing
+Outside 10.0 to 30.0: 0
+Bad lines: 1
+  line 3: 'warm' is not a temperature
+exit code 1
+
+$ tempcheck empty.csv
+tempcheck: empty.csv: the file is empty
+exit code 2
+

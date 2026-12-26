@@ -1,0 +1,75 @@
+# The three runs marked manual need the internet or an activated environment.
+# The wheels they made are kept here: dist/, mistake/ and solutions/with_version/.
+
+[[run]]
+name = "install-build-tool"
+command = ["-m", "pip", "install", "build"]
+match = "manual"
+
+[[run]]
+name = "build"
+command = ["-m", "build"]
+match = "manual"
+
+[[run]]
+name = "install-wheel"
+command = ["-m", "pip", "install", "dist/tempcheck-1.0.0-py3-none-any.whl"]
+match = "manual"
+
+[[run]]
+name = "folder-tests"
+command = ["-m", "pytest", "tests/test_reading.py", "tests/test_checking.py", "tests/test_reporting.py"]
+match = "pattern"
+pattern = '(?s).*configfile: pyproject\.toml.*collected 21 items.*21 passed in [\d.]+s =+'
+
+[[run]]
+name = "inside-wheel"
+file = "inside_wheel.py"
+
+[[run]]
+name = "first-install"
+file = "first_install.py"
+
+[[run]]
+name = "which-copy"
+file = "which_copy.py"
+
+[[run]]
+name = "all-tests"
+command = ["-m", "pytest"]
+match = "pattern"
+pattern = '(?s).*collected 26 items.*test_installed\.py \.{5}.*26 passed in [\d.]+s =+'
+
+[[run]]
+name = "wrong-command"
+file = "wrong_command.py"
+
+[[run]]
+name = "version"
+command = ["-m", "pytest", "solutions/test_version.py"]
+match = "pattern"
+pattern = '(?s).*collected 1 item.*1 passed in [\d.]+s =+'
+
+[[run]]
+name = "more-installed"
+command = ["-m", "pytest", "solutions/test_more_installed.py"]
+match = "pattern"
+pattern = '(?s).*collected 5 items.*5 passed in [\d.]+s =+'
+
+[[run]]
+name = "wheel-is-current"
+command = ["-m", "pytest", "solutions/test_wheel_is_current.py"]
+match = "pattern"
+pattern = '(?s).*collected 1 item.*1 passed in [\d.]+s =+'
+
+[[run]]
+name = "more-lines"
+command = ["-m", "pytest", "solutions/test_more_lines.py"]
+match = "pattern"
+pattern = '(?s).*collected 6 items.*6 passed in [\d.]+s =+'
+
+[[run]]
+name = "other-systems"
+command = ["-m", "pytest", "solutions/test_other_systems.py"]
+match = "pattern"
+pattern = '(?s).*collected 4 items.*4 passed in [\d.]+s =+'

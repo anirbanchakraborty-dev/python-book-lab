@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/old/check_picture.py", line 3, in <module>
+    from pictures import is_png
+  File "/Users/reader/programming/old/pictures.py", line 3, in <module>
+    import imghdr
+ModuleNotFoundError: No module named 'imghdr'

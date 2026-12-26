@@ -1,0 +1,4 @@
+good      as written by hand
+gap       as written by hand
+outside   as written by hand
+bad_line  as written by hand

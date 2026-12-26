@@ -1,0 +1,7 @@
+readings  gaps  outside  bad lines  exit code
+      24     0        0          0          0
+      21     1        0          0          1
+      24     0        2          0          1
+      23     1        0          1          1
+       0     0        0          0          2
+       0     0        0          5          2

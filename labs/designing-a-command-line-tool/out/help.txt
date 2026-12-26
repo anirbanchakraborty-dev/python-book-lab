@@ -1,0 +1,12 @@
+usage: tempcheck [-h] [--low LOW] [--high HIGH] [--every MINUTES] log
+
+Check the temperature log of one sensor.
+
+positional arguments:
+  log              the CSV file to check
+
+options:
+  -h, --help       show this help message and exit
+  --low LOW        lowest right temperature (10.0)
+  --high HIGH      highest right temperature (30.0)
+  --every MINUTES  time from one reading to the next (60)

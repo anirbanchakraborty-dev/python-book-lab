@@ -1,0 +1,100 @@
+[[run]]
+name = "greet"
+command = ["-m", "greet"]
+
+[[run]]
+name = "import-greet"
+file = "import_greet.py"
+
+[[run]]
+name = "one-line"
+file = "one_line.py"
+
+[[run]]
+name = "one-file"
+file = "one_file.py"
+
+[[run]]
+name = "one-check"
+file = "one_check.py"
+
+[[run]]
+name = "good"
+command = ["-m", "tempcheck", "examples/good.csv"]
+
+[[run]]
+name = "gap"
+command = ["-m", "tempcheck", "examples/gap.csv"]
+exit = 1
+
+[[run]]
+name = "outside"
+command = ["-m", "tempcheck", "examples/outside.csv"]
+exit = 1
+
+[[run]]
+name = "bad-line"
+command = ["-m", "tempcheck", "examples/bad_line.csv"]
+exit = 1
+
+[[run]]
+name = "wider-range"
+command = ["-m", "tempcheck", "examples/outside.csv", "--high", "35"]
+
+[[run]]
+name = "empty"
+command = ["-m", "tempcheck", "examples/empty.csv"]
+exit = 2
+
+[[run]]
+name = "only-first-line"
+command = ["-m", "tempcheck", "examples/only_first_line.csv"]
+exit = 2
+
+[[run]]
+name = "missing-file"
+command = ["-m", "tempcheck", "missing.csv"]
+exit = 2
+
+[[run]]
+name = "wrong-start"
+file = "tempcheck/__main__.py"
+args = ["examples/good.csv"]
+match = "latest"
+exit = 1
+
+[[run]]
+name = "compare-examples"
+file = "compare_examples.py"
+
+[[run]]
+name = "printing-reader"
+file = "printing_reader.py"
+
+[[run]]
+name = "printing-reader-tested"
+command = ["-m", "pytest", "test_printing_reader.py"]
+exit = 1
+match = "pattern"
+pattern = '(?s).*collected 2 items.*test_printing_reader\.py \.F.*line 3: .warm. is not a temperature.*FAILED test_printing_reader\.py::test_reader_that_prints.*1 failed, 1 passed in [\d.]+s =+'
+
+[[run]]
+name = "json-report"
+command = ["-m", "solutions.json_report"]
+
+[[run]]
+name = "two-units"
+command = ["-m", "solutions.two_units"]
+
+[[run]]
+name = "widest-day"
+command = ["-m", "solutions.widest_day"]
+
+[[run]]
+name = "stuck-sensor"
+command = ["-m", "solutions.stuck_sensor"]
+
+[[run]]
+name = "several-logs"
+command = ["-m", "solutions.several_logs", "examples/good.csv", "examples/gap.csv", "examples/empty.csv"]
+exit = 2

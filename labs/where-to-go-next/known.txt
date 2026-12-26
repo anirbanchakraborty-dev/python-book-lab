@@ -1,0 +1,18 @@
+Gaps: 8
+  2027-03-03 03:00 to 2027-03-03 07:00, 3 missing
+  2027-03-05 09:00 to 2027-03-05 11:00, 1 missing
+  2027-03-12 21:00 to 2027-03-13 01:00, 3 missing
+  2027-03-14 07:00 to 2027-03-14 09:00, 1 missing
+  2027-03-19 23:00 to 2027-03-21 00:00, 24 missing
+  2027-03-25 00:00 to 2027-03-25 02:00, 1 missing
+  2027-03-27 08:00 to 2027-03-27 10:00, 1 missing
+  2027-03-29 15:00 to 2027-03-29 17:00, 1 missing
+Outside 10.0 to 30.0: 2
+  2027-03-09 14:00, 31.2
+  2027-03-17 02:00, 9.4
+Bad lines: 5
+  line 105: 'warm' is not a temperature
+  line 316: 3 values instead of 2
+  line 488: the time is not after the reading before it
+  line 550: 1 value instead of 2
+  line 660: '' is not a temperature

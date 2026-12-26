@@ -1,0 +1,2 @@
+usage: tempcheck [-h] [--low LOW] [--high HIGH] [--every MINUTES] log
+tempcheck: error: argument --every: give a whole number from 1 to 1440

@@ -1,0 +1,13 @@
+tempcheck-1.0.0-py3-none-any.whl
+  tempcheck/__init__.py
+  tempcheck/__main__.py
+  tempcheck/checking.py
+  tempcheck/reading.py
+  tempcheck/reporting.py
+  tempcheck-1.0.0.dist-info/METADATA
+  tempcheck-1.0.0.dist-info/WHEEL
+  tempcheck-1.0.0.dist-info/entry_points.txt
+  tempcheck-1.0.0.dist-info/RECORD
+The commands it brings:
+[console_scripts]
+tempcheck = tempcheck.__main__:main

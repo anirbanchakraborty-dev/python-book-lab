@@ -1,0 +1,2 @@
+flat      import tempcheck gives the copy in the folder
+with_src  import tempcheck gives the installed copy

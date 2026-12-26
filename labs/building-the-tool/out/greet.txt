@@ -1,0 +1,4 @@
+__init__.py runs, and its name is greet
+words.py runs, and its name is greet.words
+__main__.py runs, and its name is __main__
+Good morning, Asha.

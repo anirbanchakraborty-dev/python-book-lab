@@ -1,0 +1,15 @@
+Reading(time=datetime.datetime(2027, 3, 1, 0, 0), celsius=18.4)
+BadLine(number=3, reason="'warm' is not a temperature")
+Reading(time=datetime.datetime(2027, 3, 1, 2, 0), celsius=17.6)
+
+bad_line.csv
+  good: 2  bad: 1
+
+empty.csv
+  LogError: the file is empty
+
+only_first_line.csv
+  LogError: the file has a first line and no readings
+
+missing.csv
+  LogError: the file cannot be read: No such file or directory

@@ -1,0 +1,2 @@
+usage: tempcheck [-h] [--low LOW] [--high HIGH] [--every MINUTES] log
+tempcheck: error: the following arguments are required: log

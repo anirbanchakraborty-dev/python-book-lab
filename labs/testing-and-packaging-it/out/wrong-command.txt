@@ -1,0 +1,6 @@
+The folder, with python3 -m tempcheck:
+  exit code 0
+  2027-03-01    17.6     18.4     18.0         3
+The installed command, tempcheck:
+  exit code 1
+  ImportError: cannot import name 'run' from 'tempcheck.__main__'

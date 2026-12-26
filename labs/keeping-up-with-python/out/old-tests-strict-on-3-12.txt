@@ -1,0 +1,9 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+collected 0 items / 1 error
+
+=========================== short test summary info ============================
+ERROR old/test_pictures.py - DeprecationWarning: 'imghdr' is deprecated and s...
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+=============================== 1 error in 0.08s ===============================

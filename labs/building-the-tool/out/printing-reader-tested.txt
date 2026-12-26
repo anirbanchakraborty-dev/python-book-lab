@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+collected 2 items
+
+test_printing_reader.py .F                                               [100%]
+
+=================================== FAILURES ===================================
+___________________________ test_reader_that_prints ____________________________
+
+    def test_reader_that_prints():
+>       assert WARM in read_and_print(PATH)
+E       assert BadLine(number=3, reason="'warm' is not a temperature") in [Reading(time=datetime.datetime(2027, 3, 1, 0, 0), celsius=18.4), Reading(time=datetime.datetime(2027, 3, 1, 2, 0), celsius=17.6)]
+E        +  where [Reading(time=datetime.datetime(2027, 3, 1, 0, 0), celsius=18.4), Reading(time=datetime.datetime(2027, 3, 1, 2, 0), celsius=17.6)] = read_and_print(PosixPath('examples/bad_line.csv'))
+
+test_printing_reader.py:17: AssertionError
+----------------------------- Captured stdout call -----------------------------
+line 3: 'warm' is not a temperature
+=========================== short test summary info ============================
+FAILED test_printing_reader.py::test_reader_that_prints - assert BadLine(numb...
+========================= 1 failed, 1 passed in 0.17s ==========================

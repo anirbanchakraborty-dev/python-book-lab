@@ -1,0 +1,1 @@
+tempcheck: examples/only_first_line.csv: the file has a first line and no readings

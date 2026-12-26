@@ -1,0 +1,1 @@
+tempcheck: examples/empty.csv: the file is empty

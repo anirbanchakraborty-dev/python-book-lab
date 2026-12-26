@@ -1,0 +1,42 @@
+tempcheck: checks the temperature log of one sensor
+
+What goes in
+  A text file with the values separated by commas. Its first line is
+  time,celsius and every other line holds one reading, oldest first,
+  such as 2027-03-01 06:00,18.4
+  The clock of the log is never changed for summer.
+  Three options: the lowest and the highest temperature that are
+  right (10 and 30 if not given), and the minutes from one reading
+  to the next (60 if not given).
+
+What comes out
+  For each day: the lowest, highest and average temperature and the
+  number of readings.
+  Then the gaps, the readings outside the range and the bad lines.
+
+What counts as a gap
+  Two neighboring good readings that are more than the given minutes
+  apart. The report says how many readings should have come between.
+  Nothing is known about the time before the first reading and after
+  the last one, so no gap is reported there.
+
+What happens to a bad line
+  It is left out of the numbers and listed with its line number and
+  the reason. A line is bad when it does not hold two values, when a
+  value is not a time or not a temperature, or when its time is not
+  after the good reading before it. The first of two equal times
+  counts. A bad line leaves a gap, because its reading is missing.
+  An empty line is passed over.
+
+The unusual cases
+  A reading of exactly the lowest or highest temperature is right.
+  A file that is empty, or has only its first line, is an error and
+  never a good log: the sensor may have been off for the whole time.
+  A file without one good reading is an error for the same reason.
+
+The exit code
+  0  the log was read, and there is nothing to report
+  1  the log was read, and there is a gap, a reading outside the range
+     or a bad line
+  2  the log could not be checked: a wrong option, no such file, an
+     empty file or no good reading

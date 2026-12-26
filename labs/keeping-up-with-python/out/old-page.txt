@@ -1,0 +1,4 @@
+  File "/Users/reader/programming/old_page.py", line 2
+    print "largest:", max(cards)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?

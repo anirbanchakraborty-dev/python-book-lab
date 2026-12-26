@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+configfile: pyproject.toml
+testpaths: tests
+collected 26 items
+
+tests/test_checking.py ........                                          [ 30%]
+tests/test_installed.py .....                                            [ 50%]
+tests/test_reading.py .........                                          [ 84%]
+tests/test_reporting.py ....                                             [100%]
+
+============================== 26 passed in 8.30s ==============================

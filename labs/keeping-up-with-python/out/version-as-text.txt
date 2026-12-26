@@ -1,0 +1,2 @@
+as text, 3.9 is newer than 3.12: True
+as numbers, 3.9 is newer than 3.12: False

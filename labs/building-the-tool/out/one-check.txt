@@ -1,0 +1,7 @@
+Day(date=datetime.date(2027, 3, 1), lowest=18.0, highest=18.4, average=18.2, readings=2)
+Day(date=datetime.date(2027, 3, 2), lowest=16.8, highest=17.0, average=16.9, readings=2)
+Gap(start=datetime.datetime(2027, 3, 1, 22, 0), end=datetime.datetime(2027, 3, 2, 2, 0), missing=3)
+outside 17 to 30:
+  Reading(time=datetime.datetime(2027, 3, 2, 3, 0), celsius=16.8)
+clean from 10 to 30: False
+clean with a reading every 240 minutes: True

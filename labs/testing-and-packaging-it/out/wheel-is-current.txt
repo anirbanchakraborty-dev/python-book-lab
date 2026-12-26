@@ -1,0 +1,9 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/reader/programming
+configfile: pyproject.toml
+collected 1 item
+
+solutions/test_wheel_is_current.py .                                     [100%]
+
+============================== 1 passed in 0.08s ===============================

@@ -1,0 +1,4 @@
+largest: 9
+/Users/reader/programming/solutions/old_name.py:20: DeprecationWarning: biggest() is now called largest_card()
+  print("largest:", biggest([5, 8, 2, 9, 4]))
+largest: 9

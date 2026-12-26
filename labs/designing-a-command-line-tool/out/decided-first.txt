@@ -1,0 +1,2 @@
+Readings outside the range: 0 of 3
+The log is fine.

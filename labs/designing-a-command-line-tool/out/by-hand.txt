@@ -1,0 +1,3 @@
+the words: ['march.csv', '--low', '15']
+log: march.csv
+low: 15.0

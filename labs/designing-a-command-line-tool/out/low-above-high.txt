@@ -1,0 +1,2 @@
+usage: tempcheck [-h] [--low LOW] [--high HIGH] [--every MINUTES] log
+tempcheck: error: --low must not be above --high

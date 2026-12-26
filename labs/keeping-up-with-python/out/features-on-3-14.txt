@@ -1,0 +1,11 @@
+Python 3.14
+3.12  a type alias               yes
+3.12  itertools.batched()        yes
+3.13  copy.replace()             yes
+3.13  warnings.deprecated()      yes
+3.14  a template string          yes
+3.14  date.strptime()            yes
+3.14  heapq.heappush_max()       yes
+3.15  a lazy import              no, SyntaxError
+3.15  a star in a comprehension  no, SyntaxError
+3.15  frozendict                 no, NameError

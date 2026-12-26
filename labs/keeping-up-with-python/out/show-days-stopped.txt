@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/show_days.py", line 5, in <module>
+    print("day:", day_of(0))
+                  ~~~~~~^^^
+  File "/Users/reader/programming/days.py", line 8, in day_of
+    return datetime.utcfromtimestamp(seconds).date()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).

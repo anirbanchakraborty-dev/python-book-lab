@@ -3,3 +3,4 @@
 *.gif binary
 *.wav binary
 *.zip binary
+*.whl binary

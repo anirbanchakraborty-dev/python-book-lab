@@ -1,0 +1,7 @@
+time,celsius
+  Reading(time=datetime.datetime(2027, 3, 1, 0, 0), celsius=18.5)
+  Reading(time=datetime.datetime(2027, 3, 1, 1, 0), celsius=30.0)
+time,fahrenheit
+  Reading(time=datetime.datetime(2027, 3, 1, 0, 0), celsius=18.5)
+  Reading(time=datetime.datetime(2027, 3, 1, 1, 0), celsius=30.0)
+  BadLine(number=4, reason="'warm' is not a temperature")

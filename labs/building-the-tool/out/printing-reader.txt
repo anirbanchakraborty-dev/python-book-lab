@@ -1,0 +1,5 @@
+The reader that prints:
+line 3: 'warm' is not a temperature
+  given back: 2 readings, and no word about a bad line
+The reader that returns:
+  given back: 2 readings and [BadLine(number=3, reason="'warm' is not a temperature")]

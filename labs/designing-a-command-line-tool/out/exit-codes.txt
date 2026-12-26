@@ -1,0 +1,12 @@
+tempcheck march.csv
+  exit code 0
+tempcheck march.csv --low 15
+  exit code 0
+tempcheck --help
+  exit code 0
+tempcheck
+  exit code 2
+  tempcheck: error: the following arguments are required: log
+tempcheck march.csv --every 0
+  exit code 2
+  tempcheck: error: argument --every: give a whole number from 1 to 1440

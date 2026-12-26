@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/too_soon_average.py", line 9, in <module>
+    print(f"Average: {sum(values) / len(values):.1f}")
+                      ~~~~~~~~~~~~^~~~~~~~~~~~~
+ZeroDivisionError: division by zero

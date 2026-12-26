@@ -1,0 +1,2 @@
+usage: one_day [-h] [--day DAY]
+one_day: error: argument --day: 2027-02-30 is not a day such as 2027-03-05

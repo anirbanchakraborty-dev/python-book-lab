@@ -1,0 +1,4 @@
+Reading(time=datetime.datetime(2027, 3, 1, 6, 0), celsius=18.4)
+2027-03-01 19.4
+ValueError: 'warm' is not a temperature
+ValueError: '2027-03-01 26:00' is not a time

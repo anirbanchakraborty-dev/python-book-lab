@@ -1,0 +1,127 @@
+[[run]]
+name = "features"
+file = "features.py"
+match = "latest"
+
+# The next three were run by hand on the version in their name.
+[[run]]
+name = "features-on-3-14"
+file = "features.py"
+match = "manual"
+
+[[run]]
+name = "features-on-3-13"
+file = "features.py"
+match = "manual"
+
+[[run]]
+name = "features-on-3-12"
+file = "features.py"
+match = "manual"
+
+[[run]]
+name = "version-as-text"
+file = "version_as_text.py"
+
+[[run]]
+name = "old-page"
+file = "old_page.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "first-day"
+file = "first_day.py"
+
+[[run]]
+name = "show-days"
+file = "show_days.py"
+
+[[run]]
+name = "show-days-warned"
+command = ["-W", "default", "show_days.py"]
+
+[[run]]
+name = "show-days-stopped"
+command = ["-W", "error::DeprecationWarning", "show_days.py"]
+exit = 1
+match = "latest"
+
+[[run]]
+name = "check-picture"
+file = "old/check_picture.py"
+since = "3.13"
+exit = 1
+match = "latest"
+
+# Run by hand on Python 3.12, which still has the module.
+[[run]]
+name = "check-picture-on-3-12"
+file = "old/check_picture.py"
+match = "manual"
+
+[[run]]
+name = "old-tests"
+command = ["-m", "pytest", "--tb=no", "old"]
+since = "3.13"
+exit = 2
+match = "pattern"
+pattern = '''(?s).*collected 0 items / 1 error.*ERROR old[/\\]test_pictures\.py.*1 error in [\d.]+s =+'''
+
+[[run]]
+name = "old-tests-on-3-12"
+command = ["-m", "pytest", "old"]
+match = "manual"
+
+[[run]]
+name = "old-tests-strict-on-3-12"
+command = ["-W", "error::DeprecationWarning", "-m", "pytest", "--tb=no", "old"]
+match = "manual"
+
+[[run]]
+name = "new-tests"
+command = ["-m", "pytest", "new"]
+match = "pattern"
+pattern = '(?s).*collected 3 items.*test_pictures\.py \.\.\. .*3 passed in [\d.]+s =+'
+
+[[run]]
+name = "new-tests-strict"
+command = ["-W", "error::DeprecationWarning", "-m", "pytest", "new"]
+match = "pattern"
+pattern = '(?s).*collected 3 items.*test_pictures\.py \.\.\. .*3 passed in [\d.]+s =+'
+
+[[run]]
+name = "day-and-month"
+file = "day_and_month.py"
+since = "3.15"
+
+# Run by hand: 3.13 and 3.14 warn, and 3.12 says nothing.
+[[run]]
+name = "day-and-month-on-3-14"
+file = "day_and_month.py"
+match = "manual"
+
+[[run]]
+name = "day-and-month-repaired"
+file = "solutions/day_and_month.py"
+
+[[run]]
+name = "first-day-repaired"
+command = ["-W", "error", "solutions/first_day.py"]
+
+[[run]]
+name = "old-loop"
+file = "solutions/old_loop.py"
+since = "3.14"
+
+[[run]]
+name = "old-loop-repaired"
+command = ["-W", "error", "solutions/old_loop_repaired.py"]
+
+[[run]]
+name = "four-features"
+file = "solutions/four_features.py"
+
+[[run]]
+name = "old-name"
+file = "solutions/old_name.py"
