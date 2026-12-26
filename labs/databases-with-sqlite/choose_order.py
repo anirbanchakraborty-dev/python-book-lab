@@ -2,7 +2,7 @@
 
 from contextlib import closing
 
-from library_db import open_library
+from move_catalog import fresh_library
 
 COLUMNS = {"title": "title", "writer": "author"}
 
@@ -15,7 +15,7 @@ def titles(db, order):
     return [title for (title,) in db.execute(query)]
 
 
-with closing(open_library()) as db:
+with closing(fresh_library()) as db:
     print(db.execute("SELECT title FROM books ORDER BY ?", ("title",)).fetchall())
     for order in ["title", "writer", "title; DROP TABLE books"]:
         try:

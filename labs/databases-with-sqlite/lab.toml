@@ -18,19 +18,19 @@ exit = 1
 
 [[run]]
 name = "ask-library"
-steps = ["move_catalog.py", "ask_library.py"]
+file = "ask_library.py"
 
 [[run]]
 name = "join"
-steps = ["move_catalog.py", "join.py"]
+file = "join.py"
 
 [[run]]
 name = "keys"
-steps = ["move_catalog.py", "keys.py"]
+file = "keys.py"
 
 [[run]]
 name = "change-rows"
-steps = ["move_catalog.py", "change_rows.py"]
+file = "change_rows.py"
 
 [[run]]
 name = "not-saved"
@@ -38,28 +38,23 @@ file = "not_saved.py"
 
 [[run]]
 name = "all-or-nothing"
-steps = ["move_catalog.py", "all_or_nothing.py"]
+file = "all_or_nothing.py"
 
 [[run]]
 name = "after-crash"
-steps = ["move_catalog.py", "after_crash.py"]
-
-[[run]]
-name = "crash"
-steps = ["move_catalog.py", "crash.py database"]
-exit = 1
+file = "after_crash.py"
 
 [[run]]
 name = "typed-name"
-steps = ["move_catalog.py", "typed_name.py"]
+file = "typed_name.py"
 
 [[run]]
 name = "typed-name-repaired"
-steps = ["move_catalog.py", "typed_name_repaired.py"]
+file = "typed_name_repaired.py"
 
 [[run]]
 name = "choose-order"
-steps = ["move_catalog.py", "choose_order.py"]
+file = "choose_order.py"
 
 [[run]]
 name = "loose-types"
@@ -93,3 +88,8 @@ exit = 1
 [[run]]
 name = "part-of-title"
 file = "solutions/part_of_title.py"
+
+[[run]]
+name = "crash"
+steps = ["move_catalog.py", "crash.py library.db"]
+exit = 1

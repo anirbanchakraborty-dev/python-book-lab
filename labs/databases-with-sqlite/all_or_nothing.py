@@ -3,7 +3,7 @@
 import sqlite3
 from contextlib import closing
 
-from library_db import open_library
+from move_catalog import fresh_library
 
 
 def lend(db, book, member, due):
@@ -18,7 +18,7 @@ def status(db, book):
     return db.execute("SELECT status FROM books WHERE code = ?", (book,)).fetchone()[0]
 
 
-with closing(open_library()) as db:
+with closing(fresh_library()) as db:
     print("each step saved on its own")
     db.autocommit = True
     try:

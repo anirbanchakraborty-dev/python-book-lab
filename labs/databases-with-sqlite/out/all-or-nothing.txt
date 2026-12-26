@@ -1,6 +1,3 @@
-members: 3
-books: 5
-loans: 3
 each step saved on its own
   step 1, the status: lent
   step 2 fails: FOREIGN KEY constraint failed

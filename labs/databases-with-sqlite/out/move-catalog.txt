@@ -9,13 +9,13 @@ members
 | M3   | Nora O'Brien |
 
 books
-| code | title          | author      | status    |
-| ---- | -------------- | ----------- | --------- |
-| B1   | The Harbor     | Mei Lin     | lent      |
-| B2   | Bread at Home  | Omar Haddad | lent      |
-| B3   | Small Rivers   | Mei Lin     | available |
-| B4   | Night Trains   | Sofia Lind  | lent      |
-| B5   | The Clock Shop | Leo Marsh   | available |
+| code | title          | author     | status    |
+| ---- | -------------- | ---------- | --------- |
+| B1   | The Harbor     | Mei Lin    | lent      |
+| B2   | Winter Bread   | Leo Costa  | lent      |
+| B3   | Island Maps    | Mei Lin    | available |
+| B4   | The Clock Shop | Leo Marsh  | lent      |
+| B5   | Night Trains   | Sofia Lind | available |
 
 loans
 | book | member | due        |

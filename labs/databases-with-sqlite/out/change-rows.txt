@@ -1,6 +1,3 @@
-members: 3
-books: 5
-loans: 3
     B1 lent, B2 lent, B3 available, B4 lent, B5 available
 rows changed: 1
     B1 lent, B2 lent, B3 lost, B4 lent, B5 available

@@ -3,11 +3,11 @@
 import sqlite3
 from contextlib import closing
 
-from library_db import open_library
+from move_catalog import fresh_library
 
 TYPED = ["Anna Berg", "Nora O'Brien", "x' OR 'a' = 'a", "x'; DELETE FROM loans; --"]
 
-with closing(open_library()) as db:
+with closing(fresh_library()) as db:
     for name in TYPED:
         query = f"SELECT code, name FROM members WHERE name = '{name}'"
         print(query)

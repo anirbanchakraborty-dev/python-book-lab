@@ -6,8 +6,8 @@ from contextlib import closing
 with closing(sqlite3.connect(":memory:")) as db:
     db.execute("CREATE TABLE books (code TEXT, title TEXT, pages INTEGER)")
     db.execute("INSERT INTO books VALUES ('B1', 'The Harbor', 310)")
-    db.execute("INSERT INTO books VALUES ('B2', 'Bread at Home', 128)")
-    db.execute("INSERT INTO books VALUES ('B3', 'Small Rivers', 204)")
+    db.execute("INSERT INTO books VALUES ('B2', 'Winter Bread', 128)")
+    db.execute("INSERT INTO books VALUES ('B3', 'Island Maps', 204)")
 
     for row in db.execute("SELECT * FROM books"):
         print(row)

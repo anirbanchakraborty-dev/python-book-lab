@@ -2,21 +2,25 @@
 
 import sqlite3
 from contextlib import closing
+from pathlib import Path
+
+DATABASE = Path("shopping.db")
 
 
 def count():
     """Open the file again and count the rows."""
-    with closing(sqlite3.connect("shopping.db")) as db:
+    with closing(sqlite3.connect(DATABASE)) as db:
         return db.execute("SELECT COUNT(*) FROM items").fetchone()[0]
 
 
-with closing(sqlite3.connect("shopping.db")) as db:
+DATABASE.unlink(missing_ok=True)  # a file left by an earlier run
+with closing(sqlite3.connect(DATABASE)) as db:
     db.execute("CREATE TABLE items (name TEXT)")
     db.execute("INSERT INTO items VALUES ('bread')")
     print("not saved yet:", db.in_transaction)
 print("rows in the file:", count())
 
-with closing(sqlite3.connect("shopping.db")) as db:
+with closing(sqlite3.connect(DATABASE)) as db:
     with db:
         db.execute("INSERT INTO items VALUES ('bread')")
     print("not saved yet:", db.in_transaction)

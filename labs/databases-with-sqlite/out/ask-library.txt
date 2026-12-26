@@ -1,18 +1,15 @@
-members: 3
-books: 5
-loans: 3
 SELECT title FROM books WHERE author = 'Mei Lin'
     ('The Harbor',)
-    ('Small Rivers',)
+    ('Island Maps',)
 SELECT title FROM books ORDER BY title
-    ('Bread at Home',)
+    ('Island Maps',)
     ('Night Trains',)
-    ('Small Rivers',)
     ('The Clock Shop',)
     ('The Harbor',)
+    ('Winter Bread',)
 SELECT title FROM books ORDER BY title DESC LIMIT 2
+    ('Winter Bread',)
     ('The Harbor',)
-    ('The Clock Shop',)
 SELECT COUNT(*) FROM books WHERE status = 'lent'
     (3,)
 SELECT status, COUNT(*) FROM books GROUP BY status ORDER BY status

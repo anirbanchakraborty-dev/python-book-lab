@@ -2,7 +2,7 @@
 
 from contextlib import closing
 
-from library_db import open_library
+from move_catalog import fresh_library
 
 
 def show_status(db):
@@ -10,7 +10,7 @@ def show_status(db):
     print("   ", ", ".join(f"{code} {status}" for code, status in rows))
 
 
-with closing(open_library()) as db:
+with closing(fresh_library()) as db:
     show_status(db)
     with db:
         done = db.execute("UPDATE books SET status = 'lost' WHERE code = 'B3'")

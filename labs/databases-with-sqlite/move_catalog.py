@@ -27,6 +27,13 @@ def move(data, db):
         db.executemany("INSERT INTO loans VALUES (:book, :member, :due)", loans)
 
 
+def fresh_library():
+    """Return a library in memory, filled from catalog.json."""
+    db = open_library(":memory:")
+    move(json.loads(Path("catalog.json").read_text(encoding="utf-8")), db)
+    return db
+
+
 def main(arguments):
     """Move one file and return the exit code."""
     name = arguments[0] if arguments else "catalog.json"

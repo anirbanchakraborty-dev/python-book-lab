@@ -26,8 +26,8 @@
     },
     {
       "code": "B2",
-      "title": "Bread at Home",
-      "author": "Omar Haddad",
+      "title": "Winter Bread",
+      "author": "Leo Costa",
       "status": "lent",
       "loan": {
         "member": "M2",
@@ -36,15 +36,15 @@
     },
     {
       "code": "B3",
-      "title": "Small Rivers",
+      "title": "Island Maps",
       "author": "Mei Lin",
       "status": "available",
       "loan": null
     },
     {
       "code": "B4",
-      "title": "Night Trains",
-      "author": "Sofia Lind",
+      "title": "The Clock Shop",
+      "author": "Leo Marsh",
       "status": "lent",
       "loan": {
         "member": "M1",
@@ -53,8 +53,8 @@
     },
     {
       "code": "B5",
-      "title": "The Clock Shop",
-      "author": "Leo Marsh",
+      "title": "Night Trains",
+      "author": "Sofia Lind",
       "status": "available",
       "loan": null
     }

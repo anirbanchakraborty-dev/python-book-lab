@@ -3,7 +3,8 @@
 import sqlite3
 from contextlib import closing
 
-from library_db import open_library
+from library_db import TABLES
+from move_catalog import fresh_library
 
 ROWS = [
     ("a new book", "INSERT INTO books VALUES ('B6', 'Salt', 'Ida Holm', 'available')"),
@@ -13,7 +14,7 @@ ROWS = [
     ("a loan to nobody", "INSERT INTO loans VALUES ('B3', 'M9', '2027-04-05')"),
 ]
 
-with closing(open_library()) as db:
+with closing(fresh_library()) as db:
     for what, statement in ROWS:
         try:
             with db:
@@ -23,7 +24,9 @@ with closing(open_library()) as db:
             print(f"{what}: {error}")
 
 print("\nwithout PRAGMA foreign_keys = ON")
-with closing(sqlite3.connect("library.db")) as db:
+with closing(sqlite3.connect(":memory:")) as db:
+    for table in TABLES:
+        db.execute(table)
     with db:
         db.execute("INSERT INTO loans VALUES ('B3', 'M9', '2027-04-05')")
     print("a loan to nobody: added")

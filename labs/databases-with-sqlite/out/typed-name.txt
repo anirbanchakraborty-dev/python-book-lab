@@ -1,6 +1,3 @@
-members: 3
-books: 5
-loans: 3
 SELECT code, name FROM members WHERE name = 'Anna Berg'
     [('M1', 'Anna Berg')]
 SELECT code, name FROM members WHERE name = 'Nora O'Brien'

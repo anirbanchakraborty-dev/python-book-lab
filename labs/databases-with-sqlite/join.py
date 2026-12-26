@@ -3,9 +3,9 @@
 import sqlite3
 from contextlib import closing
 
-from library_db import open_library
+from move_catalog import fresh_library
 
-with closing(open_library()) as db:
+with closing(fresh_library()) as db:
     loans = db.execute("SELECT book, member, due FROM loans ORDER BY book").fetchall()
     members = db.execute("SELECT code, name FROM members ORDER BY code").fetchall()
 
