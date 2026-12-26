@@ -1,0 +1,9 @@
+at once, with a loop: 1
+at once, with a pool, more than 1: True
+at once, with a pool, more than 3: False
+the same answers in the same order: True
+Oslo: 2
+Kochi: 31
+Lagos: 33
+Bremen: 11
+São Paulo: 27

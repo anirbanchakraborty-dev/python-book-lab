@@ -1,0 +1,80 @@
+[[run]]
+name = "greeting"
+command = ["visit.py", "greeting.py", "/"]
+
+[[run]]
+name = "greeting-other-page"
+command = ["visit.py", "greeting.py", "/bread"]
+match = "latest"
+
+[[run]]
+name = "pages"
+command = ["visit.py", "pages.py", "/", "/bread", "/cake"]
+
+[[run]]
+name = "form"
+command = ["visit.py", "form.py", "/", "/notes note=Buy+rye+%26+salt", "/"]
+
+[[run]]
+name = "form-empty"
+command = ["visit.py", "form.py", "/notes note=", "/notes other=1"]
+
+[[run]]
+name = "forgets"
+command = ["visit.py", "forgets.py", "/", "/", "/"]
+
+[[run]]
+name = "as-json"
+command = ["visit.py", "as_json.py", "/prices", "/prices.json"]
+
+[[run]]
+name = "typed-text"
+command = ["visit.py", "typed_text.py", "/?name=Anna", "/?name=%3Ch1%3EFree+cake%3C/h1%3E", "/?name=%3Cscript%3Ealert(1)%3C/script%3E", "/?name=%22+onmouseover=%22alert(1)"]
+
+[[run]]
+name = "typed-text-repaired"
+command = ["visit.py", "typed_text_repaired.py", "/?name=Anna", "/?name=%3Ch1%3EFree+cake%3C/h1%3E", "/?name=%3Cscript%3Ealert(1)%3C/script%3E", "/?name=%22+onmouseover=%22alert(1)"]
+
+[[run]]
+name = "what-escape-does"
+file = "what_escape_does.py"
+
+[[run]]
+name = "look-at-template"
+file = "look_at_template.py"
+since = "3.14"
+
+[[run]]
+name = "with-template"
+command = ["visit.py", "with_template.py", "/?name=Anna&name=%3Cscript%3Ealert(1)%3C/script%3E"]
+since = "3.14"
+
+[[run]]
+name = "rendering"
+file = "rendering.py"
+since = "3.14"
+
+[[run]]
+name = "more-pages"
+command = ["visit.py", "solutions/more_pages.py", "/hours", "/map"]
+
+[[run]]
+name = "search-page"
+command = ["visit.py", "solutions/search_page.py", "/", "/?words=bread", "/?words=%3Cb%3E", "/?words=BREAD+salt"]
+
+[[run]]
+name = "error-page"
+command = ["visit.py", "solutions/error_page.py", "/rye", "/%3Cb%3E", "/<b>", "/wheat"]
+
+[[run]]
+name = "votes"
+command = ["visit.py", "solutions/votes.py", "/", "/ bread=rye", "/ bread=rye", "/ bread=cake", "/"]
+
+[[run]]
+name = "orders"
+command = ["visit.py", "solutions/orders.py", "/ {\"bread\": \"rye\", \"count\": 2}", "/ {\"bread\": \"rye\", \"count\": 0}", "/ {\"bread\"", "/ []", "/"]
+
+[[run]]
+name = "template-table"
+file = "solutions/template_table.py"
+since = "3.14"

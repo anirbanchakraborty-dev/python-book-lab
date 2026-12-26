@@ -1,0 +1,23 @@
+members: 3
+books: 5
+loans: 3
+SELECT title FROM books WHERE author = 'Mei Lin'
+    ('The Harbor',)
+    ('Small Rivers',)
+SELECT title FROM books ORDER BY title
+    ('Bread at Home',)
+    ('Night Trains',)
+    ('Small Rivers',)
+    ('The Clock Shop',)
+    ('The Harbor',)
+SELECT title FROM books ORDER BY title DESC LIMIT 2
+    ('The Harbor',)
+    ('The Clock Shop',)
+SELECT COUNT(*) FROM books WHERE status = 'lent'
+    (3,)
+SELECT status, COUNT(*) FROM books GROUP BY status ORDER BY status
+    ('available', 2)
+    ('lent', 3)
+SELECT book, due FROM loans WHERE due < '2027-03-30' ORDER BY due
+    ('B1', '2027-03-22')
+    ('B4', '2027-03-29')

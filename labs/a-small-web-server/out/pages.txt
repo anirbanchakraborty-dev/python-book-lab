@@ -1,0 +1,37 @@
+> GET /
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>The Bakery</title></head>
+<body>
+<h1>The Bakery</h1>
+<p><a href="/bread">Our bread</a></p>
+</body>
+</html>
+> GET /bread
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Our bread</title></head>
+<body>
+<h1>Our bread</h1>
+<ul>
+<li>rye</li>
+<li>wheat</li>
+<li>seeds</li>
+</ul>
+</body>
+</html>
+> GET /cake
+< 404 Not Found
+< Content-Type: text/html; charset=utf-8
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Not found</title></head>
+<body>
+<h1>Not found</h1>
+<p>No such page.</p>
+</body>
+</html>

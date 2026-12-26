@@ -1,0 +1,4 @@
+lines: 2000
+refused: HTTP Error 404: Not Found
+lines still there: 2000
+files: ['story.txt']

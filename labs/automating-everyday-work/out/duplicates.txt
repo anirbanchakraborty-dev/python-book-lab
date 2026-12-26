@@ -1,0 +1,6 @@
+Files made: 8
+files: 8
+22 bytes each: beach copy.jpg, beach.jpg, cake.jpg
+  the same contents: beach copy.jpg, beach.jpg
+8 bytes each: letter.txt, song.mp3
+files that had to be read: 5

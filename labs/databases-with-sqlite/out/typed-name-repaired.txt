@@ -1,0 +1,8 @@
+members: 3
+books: 5
+loans: 3
+SELECT code, name FROM members WHERE name = ?
+    'Anna Berg': [('M1', 'Anna Berg')]
+    "Nora O'Brien": [('M3', "Nora O'Brien")]
+    "x' OR 'a' = 'a": []
+    "x'; DELETE FROM loans; --": []

@@ -1,0 +1,5 @@
+100% without care: [('100% wool',), ('1000 pins',)]
+100%: ['100% wool']
+WOOL: ['100% wool', 'blue wool']
+o'h: ["O'Hara's tea"]
+' OR 1 = 1 --: []

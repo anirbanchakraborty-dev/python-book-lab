@@ -1,0 +1,6 @@
+not saved yet: True
+rows in the file: 0
+not saved yet: False
+still open after the inner with: (1,)
+rows in the file: 1
+after closing: Cannot operate on a closed database.

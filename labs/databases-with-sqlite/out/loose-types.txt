@@ -1,0 +1,3 @@
+loose [(310,), (128,), ('many',)]
+firm refuses 'many': cannot store TEXT value in INTEGER column firm.pages
+firm [(310,), (128,)]

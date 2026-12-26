@@ -1,0 +1,10 @@
+members: 3
+books: 5
+loans: 3
+    B1 lent, B2 lent, B3 available, B4 lent, B5 available
+rows changed: 1
+    B1 lent, B2 lent, B3 lost, B4 lent, B5 available
+rows changed: 5
+    B1 lost, B2 lost, B3 lost, B4 lost, B5 lost
+taken back
+    B1 lent, B2 lent, B3 lost, B4 lent, B5 available

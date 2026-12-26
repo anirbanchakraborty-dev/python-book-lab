@@ -1,0 +1,11 @@
+> GET /prices
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<table>
+<tr><td>rye</td><td>4.20</td></tr>
+<tr><td>wheat</td><td>3.80</td></tr>
+</table>
+> GET /prices.json
+< 200 OK
+< Content-Type: application/json; charset=utf-8
+{"rye": 420, "wheat": 380}

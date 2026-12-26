@@ -1,0 +1,3 @@
+CalledProcessError, exit code 1
+TimeoutExpired, stopped after 2 seconds
+FileNotFoundError, no program called no-such-program

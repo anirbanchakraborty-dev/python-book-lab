@@ -1,0 +1,8 @@
+& becomes &amp;
+< becomes &lt;
+> becomes &gt;
+" becomes &quot;
+' becomes &#x27;
+Tea &amp; &lt;b&gt;cake&lt;/b&gt;
+twice: Tea &amp;amp; &amp;lt;b&amp;gt;cake&amp;lt;/b&amp;gt;
+back again: True

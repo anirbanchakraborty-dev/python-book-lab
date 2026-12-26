@@ -1,0 +1,12 @@
+Files made: 8
+beach.jpg beach .jpg downloads
+True True True
+False
+folder 2027-03
+file   beach copy.jpg
+file   beach.jpg
+file   cake.jpg
+file   notes.txt
+folder old
+file   receipt.pdf
+file   song.mp3

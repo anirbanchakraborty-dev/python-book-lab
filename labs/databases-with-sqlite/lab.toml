@@ -1,0 +1,95 @@
+[[run]]
+name = "first-table"
+file = "first_table.py"
+
+[[run]]
+name = "move-catalog"
+steps = ["move_catalog.py", "show_library.py"]
+
+[[run]]
+name = "move-catalog-twice"
+steps = ["move_catalog.py", "move_catalog.py"]
+exit = 1
+
+[[run]]
+name = "loan-to-nobody"
+steps = ["move_catalog.py loan_to_nobody.json"]
+exit = 1
+
+[[run]]
+name = "ask-library"
+steps = ["move_catalog.py", "ask_library.py"]
+
+[[run]]
+name = "join"
+steps = ["move_catalog.py", "join.py"]
+
+[[run]]
+name = "keys"
+steps = ["move_catalog.py", "keys.py"]
+
+[[run]]
+name = "change-rows"
+steps = ["move_catalog.py", "change_rows.py"]
+
+[[run]]
+name = "not-saved"
+file = "not_saved.py"
+
+[[run]]
+name = "all-or-nothing"
+steps = ["move_catalog.py", "all_or_nothing.py"]
+
+[[run]]
+name = "after-crash"
+steps = ["move_catalog.py", "after_crash.py"]
+
+[[run]]
+name = "crash"
+steps = ["move_catalog.py", "crash.py database"]
+exit = 1
+
+[[run]]
+name = "typed-name"
+steps = ["move_catalog.py", "typed_name.py"]
+
+[[run]]
+name = "typed-name-repaired"
+steps = ["move_catalog.py", "typed_name_repaired.py"]
+
+[[run]]
+name = "choose-order"
+steps = ["move_catalog.py", "choose_order.py"]
+
+[[run]]
+name = "loose-types"
+file = "loose_types.py"
+
+[[run]]
+name = "index"
+file = "index.py"
+
+[[run]]
+name = "shop-questions"
+file = "solutions/shop_questions.py"
+
+[[run]]
+name = "sell"
+file = "solutions/sell.py"
+
+[[run]]
+name = "measure-index"
+file = "solutions/measure_index.py"
+
+[[run]]
+name = "overdue"
+steps = ["move_catalog.py", "solutions/overdue.py 2027-03-30"]
+
+[[run]]
+name = "overdue-bad-date"
+steps = ["move_catalog.py", "solutions/overdue.py 30-3-2027"]
+exit = 1
+
+[[run]]
+name = "part-of-title"
+file = "solutions/part_of_title.py"

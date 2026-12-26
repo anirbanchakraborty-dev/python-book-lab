@@ -1,0 +1,11 @@
+scheme: http
+host:   127.0.0.1
+port:   8000
+path:   /weather
+query:  town=Oslo&day=1 {'town': ['Oslo'], 'day': ['1']}
+
+joined:  town=São Paulo&day=1 {'town': ['São Paulo'], 'day': ['1']}
+encoded: town=S%C3%A3o+Paulo&day=1 {'town': ['São Paulo'], 'day': ['1']}
+
+joined:  town=Oslo&day=2&day=1 {'town': ['Oslo'], 'day': ['2', '1']}
+encoded: town=Oslo%26day%3D2&day=1 {'town': ['Oslo&day=2'], 'day': ['1']}

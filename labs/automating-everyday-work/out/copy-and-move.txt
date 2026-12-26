@@ -1,0 +1,6 @@
+Files made: 8
+the song was changed on 2027-02-27
+copy2 keeps the date: True
+copy keeps the date: False
+moved: True
+deleted: True

@@ -1,0 +1,7 @@
+/weather?town=Oslo 200 OK from /weather?town=Oslo
+/old-weather?town=Oslo 200 OK from /weather?town=Oslo
+/weather 400 Bad Request b'{"error": "the town is missing"}'
+/weather?town=Atlantis 404 Not Found b'{"error": "no town called Atlantis"}'
+/broken 500 Internal Server Error b'The server made a mistake.\n'
+/busy 503 Service Unavailable b'Too busy, try again.\n'
+requests the server saw: 7

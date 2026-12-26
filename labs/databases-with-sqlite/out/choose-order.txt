@@ -1,0 +1,7 @@
+members: 3
+books: 5
+loans: 3
+[('The Harbor',), ('Bread at Home',), ('Small Rivers',), ('Night Trains',), ('The Clock Shop',)]
+title ['Bread at Home', 'Night Trains', 'Small Rivers', 'The Clock Shop', 'The Harbor']
+writer ['The Clock Shop', 'Small Rivers', 'The Harbor', 'Bread at Home', 'Night Trains']
+cannot order by 'title; DROP TABLE books'

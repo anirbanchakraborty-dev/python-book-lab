@@ -1,0 +1,21 @@
+Files made: 8
+moved downloads/2027-03/beach copy.jpg
+moved downloads/2027-02/beach.jpg
+moved downloads/2027-03/cake.jpg
+moved downloads/2027-03/notes-2.txt
+moved downloads/2027-03/receipt.pdf
+moved downloads/2027-02/song.mp3
+back downloads/song.mp3
+back downloads/receipt.pdf
+back downloads/notes.txt
+back downloads/cake.jpg
+back downloads/beach.jpg
+back downloads/beach copy.jpg
+2027-03/notes.txt         9 bytes  2027-03-02
+beach copy.jpg           22 bytes  2027-03-21
+beach.jpg                22 bytes  2027-02-14
+cake.jpg                 22 bytes  2027-03-21
+notes.txt                15 bytes  2027-03-09
+old/letter.txt            8 bytes  2026-12-30
+receipt.pdf              12 bytes  2027-03-03
+song.mp3                  8 bytes  2027-02-27

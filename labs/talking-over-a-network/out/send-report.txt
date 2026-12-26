@@ -1,0 +1,3 @@
+POST b'{"town": "Oslo", "degrees": 3}'
+201 Created {'number': 1}
+the server has: [{'town': 'Oslo', 'degrees': 3}]

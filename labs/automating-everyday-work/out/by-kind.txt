@@ -1,0 +1,5 @@
+Files made: 8
+.jpg  files: 3  bytes: 66
+.txt  files: 3  bytes: 32
+.pdf  files: 1  bytes: 12
+.mp3  files: 1  bytes: 8

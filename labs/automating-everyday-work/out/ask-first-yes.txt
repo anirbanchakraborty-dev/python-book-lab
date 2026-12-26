@@ -1,0 +1,7 @@
+Files made: 8
+beach copy.jpg
+beach.jpg
+cake.jpg
+Type yes to delete these 3 files: yes
+Deleted: 3
+Photographs left: 0

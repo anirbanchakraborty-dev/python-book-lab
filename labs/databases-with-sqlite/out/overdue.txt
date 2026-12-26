@@ -1,0 +1,6 @@
+members: 3
+books: 5
+loans: 3
+The Harbor: Anna Berg, days late: 8
+Night Trains: Anna Berg, days late: 1
+late books: 2

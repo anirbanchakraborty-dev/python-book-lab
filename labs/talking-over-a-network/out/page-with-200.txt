@@ -1,0 +1,2 @@
+/weather?town=Oslo {'town': 'Oslo', 'degrees': 2, 'sky': 'snow'}
+/ refused: expected JSON and got text/plain

@@ -1,0 +1,20 @@
+> GET /rye
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<p>rye: 4.20</p>
+> GET /%3Cb%3E
+< 404 Not Found
+< Content-Type: text/html; charset=utf-8
+<h1>Not found</h1>
+<p>There is no /%3Cb%3E.</p>
+> GET /<b>
+< 404 Not Found
+< Content-Type: text/html; charset=utf-8
+<h1>Not found</h1>
+<p>There is no /&lt;b&gt;.</p>
+> GET /wheat
+ERROR:root:/wheat failed: unsupported operand type(s) for /: 'NoneType' and 'int'
+< 500 Internal Server Error
+< Content-Type: text/html; charset=utf-8
+<h1>Sorry</h1>
+<p>The mistake is ours.</p>

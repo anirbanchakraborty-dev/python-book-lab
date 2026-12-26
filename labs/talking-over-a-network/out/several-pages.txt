@@ -1,0 +1,4 @@
+page 1: {'towns': ['Bremen', 'Kochi'], 'next': 2}
+page 2: {'towns': ['Lagos', 'Oslo'], 'next': 3}
+page 3: {'towns': ['São Paulo'], 'next': None}
+5 towns: Bremen, Kochi, Lagos, Oslo, São Paulo

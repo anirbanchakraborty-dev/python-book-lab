@@ -1,0 +1,2 @@
+<p>&lt;b&gt;Anna&lt;/b&gt;</p>
+TypeError: render() needs a t-string, such as t'<p>{name}</p>'

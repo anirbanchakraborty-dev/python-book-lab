@@ -1,0 +1,9 @@
+Files made: 8
+2027-03/notes.txt         9 bytes  2027-03-02
+beach copy.jpg           22 bytes  2027-03-21
+beach.jpg                22 bytes  2027-02-14
+cake.jpg                 22 bytes  2027-03-21
+notes.txt                15 bytes  2027-03-09
+old/letter.txt            8 bytes  2026-12-30
+receipt.pdf              12 bytes  2027-03-03
+song.mp3                  8 bytes  2027-02-27

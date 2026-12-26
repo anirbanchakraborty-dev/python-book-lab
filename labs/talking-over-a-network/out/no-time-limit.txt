@@ -1,0 +1,2 @@
+still waiting after 2 seconds: True
+without the thread the program would wait until the server gives up

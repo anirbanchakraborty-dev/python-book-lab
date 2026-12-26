@@ -1,0 +1,12 @@
+> GET /
+< 200 OK
+< Content-Type: text/plain; charset=utf-8
+in the object: 1, in the program: 1
+> GET /
+< 200 OK
+< Content-Type: text/plain; charset=utf-8
+in the object: 1, in the program: 2
+> GET /
+< 200 OK
+< Content-Type: text/plain; charset=utf-8
+in the object: 1, in the program: 3

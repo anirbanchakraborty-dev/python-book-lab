@@ -1,0 +1,11 @@
+members: 3
+books: 5
+loans: 3
+SELECT code, name FROM members WHERE name = 'Anna Berg'
+    [('M1', 'Anna Berg')]
+SELECT code, name FROM members WHERE name = 'Nora O'Brien'
+    OperationalError: near "Brien": syntax error
+SELECT code, name FROM members WHERE name = 'x' OR 'a' = 'a'
+    [('M1', 'Anna Berg'), ('M2', 'Omar Haddad'), ('M3', "Nora O'Brien")]
+SELECT code, name FROM members WHERE name = 'x'; DELETE FROM loans; --'
+    ProgrammingError: You can only execute one statement at a time.

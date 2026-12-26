@@ -1,0 +1,14 @@
+line 5: 2027-02-30 is not a day
+line 6: the harbor is already in the list
+line 8: the author is empty
+Books added: 5
+1. The Harbor, Mei Lin (read on 2026-11-14)
+2. Bread & Salt, Leo Marsh (read on 2027-01-05)
+3. Night Trains, Sofia Lind (read on 2027-01-23)
+4. The Clock Shop, Leo Marsh (read on 2027-02-11)
+5. Island Maps, Mei Lin (to read)
+2026-11 1
+2026-12 0
+2027-01 2
+2027-02 1
+saved months.png: True

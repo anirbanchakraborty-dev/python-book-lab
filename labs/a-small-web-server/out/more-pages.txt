@@ -1,0 +1,30 @@
+> GET /hours
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Opening hours</title></head>
+<body>
+<h1>Opening hours</h1>
+<ul>
+<li>Monday: 7 to 12</li>
+<li>Saturday: 8 to 14</li>
+</ul>
+</body>
+</html>
+> GET /map
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>All pages</title></head>
+<body>
+<h1>All pages</h1>
+<ul>
+<li><a href="/">/</a></li>
+<li><a href="/bread">/bread</a></li>
+<li><a href="/hours">/hours</a></li>
+<li><a href="/map">/map</a></li>
+</ul>
+</body>
+</html>

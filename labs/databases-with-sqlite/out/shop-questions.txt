@@ -1,0 +1,12 @@
+What has each customer spent?
+    Anna 2070
+    Omar 1230
+    Sara 0
+Which product was never sold?
+    salt
+What came in each month?
+    2027-02 1680
+    2027-03 1620
+Who bought honey?
+    Anna
+    Omar

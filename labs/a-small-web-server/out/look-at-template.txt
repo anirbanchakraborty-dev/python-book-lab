@@ -1,0 +1,4 @@
+Template
+text:  '<p>Hello, '
+value: '<b>Anna</b>' from name
+text:  '!</p>'

@@ -1,0 +1,16 @@
+> POST /notes note=
+< 400 Bad Request
+< Content-Type: text/html; charset=utf-8
+<p>The note is empty.</p>
+<form method="post" action="/notes">
+<label>A note <input name="note"></label>
+<button>Send</button>
+</form>
+> POST /notes other=1
+< 400 Bad Request
+< Content-Type: text/html; charset=utf-8
+<p>The note is empty.</p>
+<form method="post" action="/notes">
+<label>A note <input name="note"></label>
+<button>Send</button>
+</form>

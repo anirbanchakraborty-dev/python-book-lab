@@ -1,0 +1,11 @@
+members: 3
+books: 5
+loans: 3
+a new book: added
+a used code: UNIQUE constraint failed: books.code
+no title: NOT NULL constraint failed: books.title
+a wrong status: CHECK constraint failed: status IN ('available', 'lent', 'lost')
+a loan to nobody: FOREIGN KEY constraint failed
+
+without PRAGMA foreign_keys = ON
+a loan to nobody: added

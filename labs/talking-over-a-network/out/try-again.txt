@@ -1,0 +1,14 @@
+/busy
+  try 1: 503, waiting 0.1 seconds
+  try 2: 503, waiting 0.2 seconds
+  answer: Now there is time for you.
+/nothing
+  try 1: 404, giving up
+  no answer
+/silent
+  try 1: TimeoutError, waiting 0.1 seconds
+  try 2: TimeoutError, waiting 0.2 seconds
+  try 3: TimeoutError, waiting 0.4 seconds
+  try 4: TimeoutError, giving up
+  no answer
+requests the server saw: 8

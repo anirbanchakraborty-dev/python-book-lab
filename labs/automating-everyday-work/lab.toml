@@ -1,0 +1,110 @@
+[[run]]
+name = "make-mess"
+file = "make_mess.py"
+
+[[run]]
+name = "make-mess-twice"
+steps = ["make_mess.py", "make_mess.py"]
+exit = 1
+
+[[run]]
+name = "one-folder"
+steps = ["make_mess.py", "one_folder.py"]
+
+[[run]]
+name = "look-around"
+steps = ["make_mess.py", "look_around.py"]
+
+[[run]]
+name = "sort-plan"
+steps = ["make_mess.py", "sort_by_date.py", "look_around.py"]
+
+[[run]]
+name = "sort-done"
+steps = ["make_mess.py", "sort_by_date.py --do", "look_around.py"]
+
+[[run]]
+name = "sort-twice"
+steps = ["make_mess.py", "sort_by_date.py --do", "sort_by_date.py --do"]
+
+[[run]]
+name = "no-folder"
+file = "sort_by_date.py"
+exit = 1
+
+[[run]]
+name = "copy-and-move"
+steps = ["make_mess.py", "copy_and_move.py"]
+
+[[run]]
+name = "overwrites"
+steps = ["make_mess.py", "overwrites.py"]
+
+[[run]]
+name = "overwrites-repaired"
+steps = ["make_mess.py", "overwrites_repaired.py"]
+
+[[run]]
+name = "ask-first-yes"
+steps = ["make_mess.py", "ask_first.py"]
+talk = [["files: ", "yes"]]
+
+[[run]]
+name = "ask-first-unclear"
+steps = ["make_mess.py", "ask_first.py"]
+talk = [["files: ", "why not"]]
+
+[[run]]
+name = "count-words"
+file = "count_words.py"
+args = ["letter.txt"]
+
+[[run]]
+name = "start-program"
+file = "start_program.py"
+
+[[run]]
+name = "program-fails"
+file = "program_fails.py"
+
+[[run]]
+name = "which-folder"
+file = "which_folder.py"
+
+[[run]]
+name = "environment"
+file = "environment.py"
+
+[[run]]
+name = "duplicates"
+steps = ["make_mess.py", "solutions/duplicates.py"]
+
+[[run]]
+name = "rename-photos-plan"
+steps = ["make_mess.py", "solutions/rename_photos.py"]
+
+[[run]]
+name = "rename-photos-done"
+steps = ["make_mess.py", "solutions/rename_photos.py --do", "solutions/rename_photos.py --do"]
+
+[[run]]
+name = "pack-folder"
+steps = ["make_mess.py", "solutions/pack_folder.py"]
+
+[[run]]
+name = "pack-folder-twice"
+steps = ["make_mess.py", "solutions/pack_folder.py", "solutions/pack_folder.py"]
+exit = 1
+
+[[run]]
+name = "undo-sort"
+steps = ["make_mess.py", "solutions/undo_sort.py sort", "solutions/undo_sort.py undo", "look_around.py"]
+
+[[run]]
+name = "undo-nothing"
+steps = ["make_mess.py", "solutions/undo_sort.py undo"]
+exit = 1
+
+[[run]]
+name = "by-kind"
+steps = ["make_mess.py", "solutions/by_kind.py"]

@@ -1,0 +1,20 @@
+{
+  "members": [
+    {
+      "code": "M1",
+      "name": "Anna Berg"
+    }
+  ],
+  "books": [
+    {
+      "code": "B1",
+      "title": "The Harbor",
+      "author": "Mei Lin",
+      "status": "lent",
+      "loan": {
+        "member": "M9",
+        "due": "2027-03-22"
+      }
+    }
+  ]
+}

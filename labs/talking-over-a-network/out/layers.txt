@@ -1,0 +1,11 @@
+packet for 127.0.0.1
+    segment for port 8000 from character 24
+        data 'TTP/1.1'
+packet for 127.0.0.1
+    segment for port 8000 from character 12
+        data '?town=Oslo H'
+packet for 127.0.0.1
+    segment for port 8000 from character 0
+        data 'GET /weather'
+joined: GET /weather?town=Oslo HTTP/1.1
+the same message: True

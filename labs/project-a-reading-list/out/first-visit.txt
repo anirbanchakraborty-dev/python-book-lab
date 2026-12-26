@@ -1,0 +1,33 @@
+a form
+    log: INFO added 1 'Bread & Salt'
+    log: INFO POST '/books' 303
+    log: INFO GET '/' 200
+the browser ends at / 200
+JSON
+    log: INFO added 2 'The Harbor'
+    log: INFO POST '/books.json' 201
+201 {'number': 2, 'title': 'The Harbor', 'author': 'Mei Lin', 'read_on': None}
+the same JSON again
+    log: INFO POST '/books.json' 409
+409 {'error': 'The Harbor is already in the list'}
+the first book is read
+    log: INFO read 1 'Bread & Salt'
+    log: INFO POST '/books/1/read' 303
+    log: INFO GET '/' 200
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Books to read</title></head>
+<body>
+<h1>Books to read</h1>
+<ul>
+<li>Bread &amp; Salt, Leo Marsh, read on 2027-03-09</li>
+<li>The Harbor, Mei Lin <form method="post" action="/books/2/read"><button>Read</button></form></li>
+</ul>
+<form method="post" action="/books">
+<label>Title <input name="title"></label>
+<label>Author <input name="author"></label>
+<button>Add</button>
+</form>
+</body>
+</html>
+

@@ -1,0 +1,3 @@
+members: 3
+books: 5
+loans: 3

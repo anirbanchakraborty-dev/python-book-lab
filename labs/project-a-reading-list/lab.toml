@@ -1,0 +1,74 @@
+[[run]]
+name = "one-book"
+file = "one_book.py"
+
+[[run]]
+name = "first-visit"
+file = "first_visit.py"
+
+[[run]]
+name = "commands"
+steps = ["main.py list", "main.py add 'The Harbor' 'Mei Lin'", "main.py add 'Bread & Salt' 'Leo Marsh'", "main.py read 1 2027-03-09", "main.py list"]
+
+[[run]]
+name = "same-book"
+steps = ["main.py add 'The Harbor' 'Mei Lin'", "main.py add 'the harbor' 'mei lin'"]
+exit = 1
+
+[[run]]
+name = "empty-title"
+file = "main.py"
+args = ["add", " ", "Mei Lin"]
+exit = 1
+
+[[run]]
+name = "unknown-number"
+file = "main.py"
+args = ["read", "4", "2027-03-09"]
+exit = 1
+
+[[run]]
+name = "not-a-day"
+file = "main.py"
+args = ["read", "4", "9 March"]
+exit = 1
+
+[[run]]
+name = "port-too-large"
+file = "main.py"
+args = ["serve", "99999"]
+exit = 1
+
+[[run]]
+name = "no-arguments"
+file = "main.py"
+exit = 1
+
+[[run]]
+name = "types-checked"
+command = ["-m", "mypy", "--strict", "main.py", "one_book.py", "first_visit.py", "trying.py", "solutions/search.py", "solutions/import_csv.py", "solutions/chart.py"]
+
+[[run]]
+name = "tests"
+command = ["-m", "pytest", "test_checks.py", "test_storage.py", "test_server.py"]
+match = "pattern"
+pattern = '(?s).*collected 47 items.*47 passed in [\d.]+s =+'
+
+[[run]]
+name = "search"
+file = "solutions/search.py"
+
+[[run]]
+name = "import-and-chart"
+steps = ["solutions/import_csv.py old_list.csv", "main.py list", "solutions/chart.py"]
+
+[[run]]
+name = "import-no-file"
+file = "solutions/import_csv.py"
+exit = 1
+
+[[run]]
+name = "extension-tests"
+command = ["-m", "pytest", "solutions/test_extensions.py"]
+match = "pattern"
+pattern = '(?s).*collected 5 items.*5 passed in [\d.]+s =+'

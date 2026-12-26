@@ -1,0 +1,5 @@
+Usage: python3 main.py COMMAND
+  list
+  add TITLE AUTHOR
+  read NUMBER [DAY]     a day looks like 2027-03-09
+  serve [PORT]

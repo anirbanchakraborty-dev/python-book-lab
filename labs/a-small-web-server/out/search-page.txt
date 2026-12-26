@@ -1,0 +1,22 @@
+> GET /
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<form><input name="words" value=""></form>
+> GET /?words=bread
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<form><input name="words" value="bread"></form>
+<p>Found for bread: 2</p>
+<p>Bread at Home</p>
+<p>Bread &amp; Salt</p>
+> GET /?words=%3Cb%3E
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<form><input name="words" value="&lt;b&gt;"></form>
+<p>Found for &lt;b&gt;: 0</p>
+> GET /?words=BREAD+salt
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<form><input name="words" value="BREAD salt"></form>
+<p>Found for BREAD salt: 1</p>
+<p>Bread &amp; Salt</p>

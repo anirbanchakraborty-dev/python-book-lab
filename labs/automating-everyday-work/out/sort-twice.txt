@@ -1,0 +1,9 @@
+Files made: 8
+beach copy.jpg -> 2027-03/beach copy.jpg
+beach.jpg -> 2027-02/beach.jpg
+cake.jpg -> 2027-03/cake.jpg
+notes.txt -> 2027-03/notes-2.txt
+receipt.pdf -> 2027-03/receipt.pdf
+song.mp3 -> 2027-02/song.mp3
+Moved: 6 of 6
+Moved: 0 of 0

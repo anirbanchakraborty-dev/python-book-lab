@@ -1,0 +1,3 @@
+the silent page: TimeoutError timed out
+the slow page: b'drop drop drop drop drop drop '
+it took more than 1 second: True

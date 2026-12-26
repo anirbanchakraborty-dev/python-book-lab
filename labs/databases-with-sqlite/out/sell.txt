@@ -1,0 +1,8 @@
+    tea 12, honey 3, jam 8, salt 20
+{'P1': 2, 'P2': 1} sold
+    tea 10, honey 2, jam 8, salt 20
+{'P1': 1, 'P2': 5} refused: CHECK constraint failed: stock >= 0
+    tea 10, honey 2, jam 8, salt 20
+{'P1': 1, 'P9': 1} refused: FOREIGN KEY constraint failed
+    tea 10, honey 2, jam 8, salt 20
+sales: 7

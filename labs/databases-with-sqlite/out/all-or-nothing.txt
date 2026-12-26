@@ -1,0 +1,15 @@
+members: 3
+books: 5
+loans: 3
+each step saved on its own
+  step 1, the status: lent
+  step 2 fails: FOREIGN KEY constraint failed
+  B3 is lent and nobody has it
+both steps or neither, member M9
+  step 1, the status: lent
+  step 2 fails: FOREIGN KEY constraint failed
+  B5 is available
+both steps or neither, member M3
+  step 1, the status: lent
+  step 2, the loan is written down
+  B5 is lent

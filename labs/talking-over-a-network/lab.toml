@@ -1,0 +1,71 @@
+[[run]]
+name = "ask-weather"
+file = "ask_weather.py"
+
+[[run]]
+name = "look-at-reply"
+file = "look_at_reply.py"
+
+[[run]]
+name = "by-hand"
+file = "by_hand.py"
+
+[[run]]
+name = "layers"
+file = "layers.py"
+
+[[run]]
+name = "parts-of-address"
+file = "parts_of_address.py"
+
+[[run]]
+name = "status-codes"
+file = "status_codes.py"
+
+[[run]]
+name = "send-report"
+file = "send_report.py"
+
+[[run]]
+name = "nobody-there"
+file = "nobody_there.py"
+
+[[run]]
+name = "no-time-limit"
+file = "no_time_limit.py"
+
+[[run]]
+name = "with-time-limit"
+file = "with_time_limit.py"
+
+[[run]]
+name = "error-as-data"
+file = "error_as_data.py"
+
+[[run]]
+name = "error-as-data-repaired"
+file = "error_as_data_repaired.py"
+
+[[run]]
+name = "page-with-200"
+file = "page_with_200.py"
+
+[[run]]
+name = "several-pages"
+file = "solutions/several_pages.py"
+
+[[run]]
+name = "try-again"
+file = "solutions/try_again.py"
+
+[[run]]
+name = "fetch-many"
+file = "solutions/fetch_many.py"
+
+[[run]]
+name = "reports"
+file = "solutions/reports.py"
+
+[[run]]
+name = "save-story"
+file = "solutions/save_story.py"

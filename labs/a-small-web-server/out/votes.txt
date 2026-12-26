@@ -1,0 +1,28 @@
+> GET /
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<form method="post">
+<p>rye: 0</p>
+<p>wheat: 0</p>
+<button name="bread" value="rye">rye</button>
+<button name="bread" value="wheat">wheat</button>
+</form>
+> POST / bread=rye
+< 303 See Other
+< Location: /
+> POST / bread=rye
+< 303 See Other
+< Location: /
+> POST / bread=cake
+< 400 Bad Request
+< Content-Type: text/html; charset=utf-8
+<p>Choose rye or wheat.</p>
+> GET /
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<form method="post">
+<p>rye: 2</p>
+<p>wheat: 0</p>
+<button name="bread" value="rye">rye</button>
+<button name="bread" value="wheat">wheat</button>
+</form>

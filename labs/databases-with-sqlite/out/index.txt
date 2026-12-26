@@ -1,0 +1,10 @@
+without an index
+    answer: [('book 100',)]
+    plan: SCAN old_loans
+    more steps than rows: True
+    fewer than 100 steps: False
+with an index
+    answer: [('book 100',)]
+    plan: SEARCH old_loans USING INDEX by_reader (reader=?)
+    more steps than rows: False
+    fewer than 100 steps: True

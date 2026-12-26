@@ -1,0 +1,8 @@
+sent:     GET /weather?town=Oslo HTTP/1.1
+received: HTTP/1.0 200 OK
+received: Server: TownServer
+received: Date: Mon, 01 Mar 2027 08:00:00 GMT
+received: Content-Type: application/json; charset=utf-8
+received: Content-Length: 45
+received: an empty line
+received: {"town": "Oslo", "degrees": 2, "sky": "snow"}

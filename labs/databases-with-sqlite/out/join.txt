@@ -1,0 +1,26 @@
+members: 3
+books: 5
+loans: 3
+loan of B1 to M1, member M1: fits
+    B1, Anna Berg, 2027-03-22
+loan of B1 to M1, member M2: -
+loan of B1 to M1, member M3: -
+loan of B2 to M2, member M1: -
+loan of B2 to M2, member M2: fits
+    B2, Omar Haddad, 2027-03-31
+loan of B2 to M2, member M3: -
+loan of B4 to M1, member M1: fits
+    B4, Anna Berg, 2027-03-29
+loan of B4 to M1, member M2: -
+loan of B4 to M1, member M3: -
+pairs compared: 9
+
+the database joins three tables
+The Harbor: Anna Berg, due 2027-03-22
+Night Trains: Anna Berg, due 2027-03-29
+Bread at Home: Omar Haddad, due 2027-03-31
+
+every member, with the number of loans
+Anna Berg: 2
+Omar Haddad: 1
+Nora O'Brien: 0

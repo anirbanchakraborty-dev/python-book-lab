@@ -1,0 +1,9 @@
+letter.txt
+  exit code: 0
+  printed:   '11\n'
+  complaint: ''
+  as a number: 12 is one more
+leter.txt
+  exit code: 1
+  printed:   ''
+  complaint: 'there is no file leter.txt\n'

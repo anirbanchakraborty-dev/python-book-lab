@@ -1,0 +1,16 @@
+> GET /?name=Anna
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<p title="Anna">Hello, Anna!</p>
+> GET /?name=%3Ch1%3EFree+cake%3C/h1%3E
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<p title="&lt;h1&gt;Free cake&lt;/h1&gt;">Hello, &lt;h1&gt;Free cake&lt;/h1&gt;!</p>
+> GET /?name=%3Cscript%3Ealert(1)%3C/script%3E
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<p title="&lt;script&gt;alert(1)&lt;/script&gt;">Hello, &lt;script&gt;alert(1)&lt;/script&gt;!</p>
+> GET /?name=%22+onmouseover=%22alert(1)
+< 200 OK
+< Content-Type: text/html; charset=utf-8
+<p title="&quot; onmouseover=&quot;alert(1)">Hello, &quot; onmouseover=&quot;alert(1)!</p>

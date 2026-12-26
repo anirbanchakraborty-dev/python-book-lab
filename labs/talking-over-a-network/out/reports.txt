@@ -1,0 +1,4 @@
+b'{"town": "Kochi", "degrees": 30}' 201 {'number': 1}
+b'{"town": "Atlantis", "degrees": 9}' 400 {'error': 'the town is not known'}
+b'it is warm in Kochi' 400 {'error': 'the report is not JSON'}
+reports kept: 1

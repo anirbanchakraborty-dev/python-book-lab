@@ -1,0 +1,26 @@
+members: 3
+books: 5
+loans: 3
+members
+| code | name         |
+| ---- | ------------ |
+| M1   | Anna Berg    |
+| M2   | Omar Haddad  |
+| M3   | Nora O'Brien |
+
+books
+| code | title          | author      | status    |
+| ---- | -------------- | ----------- | --------- |
+| B1   | The Harbor     | Mei Lin     | lent      |
+| B2   | Bread at Home  | Omar Haddad | lent      |
+| B3   | Small Rivers   | Mei Lin     | available |
+| B4   | Night Trains   | Sofia Lind  | lent      |
+| B5   | The Clock Shop | Leo Marsh   | available |
+
+loans
+| book | member | due        |
+| ---- | ------ | ---------- |
+| B1   | M1     | 2027-03-22 |
+| B2   | M2     | 2027-03-31 |
+| B4   | M1     | 2027-03-29 |
+

@@ -1,0 +1,9 @@
+members: 3
+books: 5
+loans: 3
+saving to json stopped with exit code 1
+saving to database stopped with exit code 1
+the JSON file ends with 'oan": {\n    '
+the JSON file cannot be read
+books marked as lost in the database: 0
+the database checks itself: ('ok',)

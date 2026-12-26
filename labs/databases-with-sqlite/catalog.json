@@ -1,0 +1,62 @@
+{
+  "members": [
+    {
+      "code": "M1",
+      "name": "Anna Berg"
+    },
+    {
+      "code": "M2",
+      "name": "Omar Haddad"
+    },
+    {
+      "code": "M3",
+      "name": "Nora O'Brien"
+    }
+  ],
+  "books": [
+    {
+      "code": "B1",
+      "title": "The Harbor",
+      "author": "Mei Lin",
+      "status": "lent",
+      "loan": {
+        "member": "M1",
+        "due": "2027-03-22"
+      }
+    },
+    {
+      "code": "B2",
+      "title": "Bread at Home",
+      "author": "Omar Haddad",
+      "status": "lent",
+      "loan": {
+        "member": "M2",
+        "due": "2027-03-31"
+      }
+    },
+    {
+      "code": "B3",
+      "title": "Small Rivers",
+      "author": "Mei Lin",
+      "status": "available",
+      "loan": null
+    },
+    {
+      "code": "B4",
+      "title": "Night Trains",
+      "author": "Sofia Lind",
+      "status": "lent",
+      "loan": {
+        "member": "M1",
+        "due": "2027-03-29"
+      }
+    },
+    {
+      "code": "B5",
+      "title": "The Clock Shop",
+      "author": "Leo Marsh",
+      "status": "available",
+      "loan": null
+    }
+  ]
+}

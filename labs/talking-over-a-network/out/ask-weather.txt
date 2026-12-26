@@ -1,0 +1,2 @@
+{'town': 'Kochi', 'degrees': 31, 'sky': 'sun'}
+Kochi: 31 degrees, sun
