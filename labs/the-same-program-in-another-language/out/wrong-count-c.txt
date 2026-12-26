@@ -1,12 +1,12 @@
 =================================================================
-==5348==ERROR: AddressSanitizer: stack-buffer-overflow on address 0x00016fcc6154 at pc 0x000100138a74 bp 0x00016fcc6020 sp 0x00016fcc6018
-READ of size 4 at 0x00016fcc6154 thread T0
-    #0 0x000100138a70 in largest_card wrong_count.c:10
-    #1 0x000100138d80 in main wrong_count.c:20
+==25588==ERROR: AddressSanitizer: stack-buffer-overflow on address 0x00016fdaa194 at pc 0x000100054a74 bp 0x00016fdaa060 sp 0x00016fdaa058
+READ of size 4 at 0x00016fdaa194 thread T0
+    #0 0x000100054a70 in largest_card wrong_count.c:10
+    #1 0x000100054d80 in main wrong_count.c:20
     #2 0x00018179cf8c in start+0x19f8 (dyld:arm64e+0x31f8c)
 
-Address 0x00016fcc6154 is located in stack of thread T0 at offset 52 in frame
-    #0 0x000100138c44 in main wrong_count.c:18
+Address 0x00016fdaa194 is located in stack of thread T0 at offset 52 in frame
+    #0 0x000100054c44 in main wrong_count.c:18
 
   This frame has 1 object(s):
     [32, 52) 'cards' (line 19) <== Memory access at offset 52 overflows this variable
@@ -14,17 +14,17 @@ HINT: this may be a false positive if your program uses some custom stack unwind
       (longjmp and C++ exceptions *are* supported)
 SUMMARY: AddressSanitizer: stack-buffer-overflow wrong_count.c:10 in largest_card
 Shadow bytes around the buggy address:
-  0x00016fcc5e80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-  0x00016fcc5f00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-  0x00016fcc5f80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-  0x00016fcc6000: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-  0x00016fcc6080: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-=>0x00016fcc6100: 00 00 00 00 f1 f1 f1 f1 00 00[04]f3 f3 f3 f3 f3
-  0x00016fcc6180: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-  0x00016fcc6200: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-  0x00016fcc6280: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-  0x00016fcc6300: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-  0x00016fcc6380: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x00016fda9f00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x00016fda9f80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x00016fdaa000: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x00016fdaa080: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x00016fdaa100: 00 00 00 00 00 00 00 00 00 00 00 00 f1 f1 f1 f1
+=>0x00016fdaa180: 00 00[04]f3 f3 f3 f3 f3 00 00 00 00 00 00 00 00
+  0x00016fdaa200: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x00016fdaa280: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x00016fdaa300: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x00016fdaa380: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x00016fdaa400: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 Shadow byte legend (one shadow byte represents 8 application bytes):
   Addressable:           00
   Partially addressable: 01 02 03 04 05 06 07 
@@ -44,4 +44,4 @@ Shadow byte legend (one shadow byte represents 8 application bytes):
   ASan internal:           fe
   Left alloca redzone:     ca
   Right alloca redzone:    cb
-==5348==ABORTING
+==25588==ABORTING
