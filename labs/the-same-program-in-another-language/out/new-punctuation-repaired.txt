@@ -1,0 +1,6 @@
+card: 5 of type number
+card: 8 of type number
+card: 2 of type number
+card: 9 of type number
+card: 4 of type number
+largest: 9

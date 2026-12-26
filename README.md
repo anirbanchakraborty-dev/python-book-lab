@@ -15,7 +15,7 @@ Each folder under `labs/` belongs to one chapter and has the same name as the ch
 ```text
 labs/<chapter>/
   lab.toml       what to run, and what to type when a program asks
-  *.py, *.paper  the listings
+  *.py, *.paper  the listings, and *.c and *.js in the chapter on other languages
   solutions/     answers to the exercises
   data/          input files, where there are any
   out/           the saved output, one file for each run
@@ -35,6 +35,8 @@ uv run tools/run.py how-the-processor-runs-instructions
 ```
 
 The first command tests the runner, the second runs every lab, and the third runs one lab.
+
+One chapter sets Python beside C and JavaScript. Its C programs are compiled with `cc` and its JavaScript programs run with `node`, and the runner skips them, with a message, on a computer that has neither.
 
 ## The paper computer
 

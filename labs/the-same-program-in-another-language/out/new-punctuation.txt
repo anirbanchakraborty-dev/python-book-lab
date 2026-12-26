@@ -1,0 +1,6 @@
+card: 0 of type string
+card: 1 of type string
+card: 2 of type string
+card: 3 of type string
+card: 4 of type string
+largest: 5

@@ -1,0 +1,11 @@
+7 / 2 is 3.5
+Math.floor(7 / 2) is 3
+Math.floor(-7 / 2) is -4
+2 ** 53 + 1 is 9007199254740992
+length of café: 4
+an empty array counts as true
+after a change through the second name: 99
+the item at position -1: undefined
+1 == "1" is true
+1 === "1" is false
+3 > 2 > 1 is false

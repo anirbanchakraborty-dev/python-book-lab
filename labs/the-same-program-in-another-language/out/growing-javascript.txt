@@ -1,0 +1,6 @@
+cards kept: 1
+cards kept: 2
+cards kept: 3
+cards kept: 4
+cards kept: 5
+the last card: 4

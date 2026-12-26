@@ -1,0 +1,6 @@
+asking for position 5
+Traceback (most recent call last):
+  File "/Users/reader/programming/past_the_end.py", line 6, in <module>
+    print("card:", cards[position])
+                   ~~~~~^^^^^^^^^^
+IndexError: list index out of range

@@ -1,6 +1,7 @@
 """Tests for the runner. Each one builds a small lab and runs real programs in it."""
 
 import json
+import shutil
 import sys
 import textwrap
 import time
@@ -191,6 +192,81 @@ def test_a_paper_program_is_followed_step_by_step(lab):
     output = run_one(folder, load_lab(folder)[0]).output
     assert output.startswith("| Step")
     assert len(output.splitlines()) == 5
+
+
+needs_cc = pytest.mark.skipif(not shutil.which("cc"), reason="no C compiler")
+needs_node = pytest.mark.skipif(not shutil.which("node"), reason="no node")
+C_PROGRAM = """#include <stdio.h>
+
+int main(int count, char *words[])
+{
+    int cards[3] = {5, 8, 2};
+    printf("%s %d\\n", words[1], cards[count]);
+    return 0;
+}
+"""
+
+
+@needs_cc
+def test_a_c_program_is_compiled_and_run(lab):
+    folder = lab('[[run]]\nname = "c"\nfile = "c.c"\nargs = ["two"]\n')
+    (folder / "c.c").write_text(C_PROGRAM, encoding="utf-8")
+    result = run_one(folder, load_lab(folder)[0])
+    assert (result.output, result.exit) == ("two 2\n", 0)
+    assert sorted(path.name for path in folder.iterdir()) == ["c.c", "lab.toml"]
+
+
+@needs_cc
+def test_a_c_program_that_does_not_compile_is_not_run(lab):
+    folder = lab('[[run]]\nname = "c"\nfile = "c.c"\nexit = 1\n')
+    (folder / "c.c").write_text("int main(void) { return x; }\n", encoding="utf-8")
+    result = run_one(folder, load_lab(folder)[0])
+    assert result.exit == 1
+    assert "error" in result.output
+
+
+@needs_cc
+@pytest.mark.skipif(sys.platform == "win32", reason="the checkers are not there")
+def test_a_checked_c_program_stops_past_the_end(lab):
+    toml = '[[run]]\nname = "c"\nfile = "c.c"\nargs = ["a", "b"]\nchecked = true\n'
+    folder = lab(toml)
+    (folder / "c.c").write_text(C_PROGRAM, encoding="utf-8")
+    result = run_one(folder, load_lab(folder)[0])
+    assert result.exit == 1
+    assert "index 3 out of bounds" in result.output
+
+
+def test_only_a_c_file_can_be_checked(lab):
+    toml = '[[run]]\nname = "a"\nfile = "a.py"\nchecked = true\n'
+    with pytest.raises(LabError, match="only for a file in C"):
+        load_lab(lab(toml, a="print(1)\n"))
+
+
+@needs_node
+def test_a_javascript_program_is_given_to_node(lab):
+    folder = lab('[[run]]\nname = "js"\nfile = "js.js"\nargs = ["Zoë"]\n')
+    text = "console.log(process.argv[2], 1 + 1);\n"
+    (folder / "js.js").write_text(text, encoding="utf-8")
+    assert run_one(folder, load_lab(folder)[0]).output == "Zoë 2\n"
+
+
+@pytest.mark.parametrize("name, tool", [("one.c", "cc"), ("one.js", "node")])
+def test_a_language_that_is_not_there_is_skipped(lab, monkeypatch, capsys, name, tool):
+    folder = lab(f'[[run]]\nname = "one"\nfile = "{name}"\n')
+    (folder / name).write_text("", encoding="utf-8")
+    (folder / "out").mkdir()
+    (folder / "out" / "one.txt").write_text("1\n")
+    monkeypatch.setattr(run.shutil, "which", lambda tool: None)
+    assert main([str(folder), "--save"]) == 0
+    assert main([str(folder)]) == 0
+    assert f"skipped, needs {tool}" in capsys.readouterr().out
+
+
+def test_a_c_file_that_no_run_uses_is_refused_beside_a_python_one(lab):
+    folder = lab(ONE, one="print(1)\n")
+    (folder / "one.c").write_text("", encoding="utf-8")
+    with pytest.raises(LabError, match="one.c"):
+        load_lab(folder)
 
 
 def test_input_with_no_answer_fails_and_does_not_wait(lab):

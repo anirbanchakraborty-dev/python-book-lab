@@ -1,0 +1,3 @@
+asking for position 5
+past_the_end.c:11:35: runtime error: index 5 out of bounds for type 'int[5]'
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior past_the_end.c:11:35 

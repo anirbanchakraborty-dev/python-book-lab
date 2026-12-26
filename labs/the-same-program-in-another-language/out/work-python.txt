@@ -1,0 +1,7 @@
+5 cards: 4 comparisons
+1000 cards: 999 comparisons
+looking for 3: 9 looks
+looking for 1500: 1 looks
+looking for 2190: 8 looks
+looking for 3000: 10 looks
+looking for 2000: 10 looks

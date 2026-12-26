@@ -39,6 +39,9 @@ SERVER_START = 10  # seconds a server may take to print its first line
 READER_FOLDER = "/Users/reader/programming"
 CACHES = ("__pycache__", ".pytest_cache", ".DS_Store")
 NOT_COPIED = ("out", "passed.json", "lab.toml", *CACHES)
+NEEDS = {".c": "cc", ".js": "node"}  # what runs a listing in another language
+COMPILE = ("cc", "-std=c17", "-Wall", "-Wextra")
+CHECKS = ("-g", "-fsanitize=address,undefined", "-fno-sanitize-recover=all")
 
 
 class LabError(Exception):
@@ -62,6 +65,7 @@ class Run:
     systems: tuple[str, ...] = ()
     steps: tuple[str, ...] = ()
     shadows: bool = False
+    checked: bool = False
 
 
 @dataclass(frozen=True)
@@ -117,6 +121,8 @@ def read_run(folder: Path, table: dict) -> Run:
     for system in run.systems:
         if system not in SYSTEMS.values():
             raise LabError(f"{name}: there is no system called {system}")
+    if run.checked and not run.file.endswith(".c"):
+        raise LabError(f"{name}: checked is only for a file in C")
     for program_name in named_programs(run):
         if not (folder / program_name).is_file():
             raise LabError(f"{name}: there is no file {program_name}")
@@ -164,7 +170,8 @@ def imports(path: Path) -> set[str]:
 
 def check_programs(folder: Path, runs: list[Run]) -> None:
     """Refuse a program that hides a standard module, or that nothing runs."""
-    programs = [p for p in lab_files(folder) if p.suffix in (".py", ".paper")]
+    suffixes = (".py", ".paper", *NEEDS)
+    programs = [p for p in lab_files(folder) if p.suffix in suffixes]
     python = [p for p in programs if p.suffix == ".py"]
     if not any(run.shadows for run in runs):
         for path in python:
@@ -177,9 +184,12 @@ def check_programs(folder: Path, runs: list[Run]) -> None:
         inside = path.relative_to(folder).as_posix()
         tested = "pytest" in words and re.fullmatch(r"test_.*|conftest", path.stem)
         used = inside in named | words or module_name(path) in parts or tested
-        if not used and not any(
-            module_name(path) in imports(other) for other in python if other != path
-        ):
+        if path.suffix in NEEDS:  # a C file may share its name with a Python one
+            used = inside in named
+        elif not used:
+            others = [other for other in python if other != path]
+            used = any(module_name(path) in imports(other) for other in others)
+        if not used:
             raise LabError(f"no run uses {inside}")
 
 
@@ -239,7 +249,7 @@ def run_one(folder: Path, run: Run) -> Result:
         shutil.copytree(folder, place, ignore=shutil.ignore_patterns(*NOT_COPIED))
         output, code, left = "", 0, list(run.talk)
         with server(place, run):
-            for command in commands(run):
+            for command in commands(run, place):
                 raw, code = start(command, place, left, run.name)
                 text, left = follow(raw, left)
                 output += text
@@ -252,17 +262,27 @@ def run_one(folder: Path, run: Run) -> Result:
         return Result(hide_interpreter(hide_folder(output, place)), code)
 
 
-def commands(run: Run) -> list[list[str]]:
+def commands(run: Run, place: Path) -> list[list[str]]:
     """List the commands of a run, in order."""
     if run.command:
         return [[sys.executable, *run.command, *run.args]]
-    if run.file:
-        return [program([run.file, *run.args])]
-    return [program(shlex.split(step)) for step in run.steps]
+    steps = [[run.file, *run.args]] if run.file else map(shlex.split, run.steps)
+    found = []
+    for words in steps:
+        if words[0].endswith(".c"):
+            built = str((place / words[0]).with_suffix(".exe"))
+            checks = CHECKS if run.checked else ()
+            found.append([*COMPILE, *checks, words[0], "-o", built])
+            found.append([built, *words[1:]])
+        else:
+            found.append(program(words))
+    return found
 
 
 def program(words: list[str]) -> list[str]:
-    """Give a program to Python, or to the paper computer."""
+    """Give a program to Python, to the paper computer or to Node."""
+    if words[0].endswith(".js"):
+        return ["node", *words]
     paper = [str(PAPER)] if words[0].endswith(".paper") else []
     return [sys.executable, *paper, *words]
 
@@ -277,6 +297,9 @@ def environment() -> dict[str, str]:
         "NO_COLOR": "1",
         "PYTHONUTF8": "1",
         "COLUMNS": "80",
+        # The checkers of a C program end it in the same way on every system.
+        "ASAN_OPTIONS": "abort_on_error=0",
+        "UBSAN_OPTIONS": "abort_on_error=0",
     }
 
 
@@ -346,6 +369,10 @@ def skipped(run: Run) -> str:
         return f"only for {', '.join(run.systems)}"
     if run.since and VERSION < tuple(map(int, run.since.split("."))):
         return f"needs Python {run.since}"
+    for name in named_programs(run):
+        tool = NEEDS.get(Path(name).suffix)
+        if tool and not shutil.which(tool):
+            return f"needs {tool}, which is not on this computer"
     return ""
 
 

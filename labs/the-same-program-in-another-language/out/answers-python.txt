@@ -1,0 +1,10 @@
+7 / 2 is 3.5
+7 // 2 is 3
+-7 // 2 is -4
+2 ** 53 + 1 is 9007199254740993
+length of café: 4
+an empty list counts as false
+after a change through the second name: 99
+the item at position -1: 8
+1 == '1' is False
+3 > 2 > 1 is True

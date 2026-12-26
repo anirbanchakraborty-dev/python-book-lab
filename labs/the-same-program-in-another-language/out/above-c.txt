@@ -1,0 +1,2 @@
+above 4: 3
+above 9: 0

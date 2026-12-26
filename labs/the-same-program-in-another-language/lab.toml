@@ -1,0 +1,170 @@
+[[run]]
+name = "largest-python"
+file = "largest.py"
+
+[[run]]
+name = "largest-c"
+file = "largest.c"
+
+[[run]]
+name = "largest-javascript"
+file = "largest.js"
+
+[[run]]
+name = "halving-python"
+file = "halving.py"
+
+[[run]]
+name = "halving-c"
+file = "halving.c"
+
+[[run]]
+name = "halving-javascript"
+file = "halving.js"
+
+[[run]]
+name = "steps-python"
+file = "steps.py"
+
+[[run]]
+name = "steps-c"
+file = "steps.c"
+
+[[run]]
+name = "steps-javascript"
+file = "steps.js"
+
+[[run]]
+name = "work-python"
+file = "work.py"
+
+[[run]]
+name = "work-c"
+file = "work.c"
+
+[[run]]
+name = "work-javascript"
+file = "work.js"
+
+[[run]]
+name = "past-the-end-python"
+file = "past_the_end.py"
+exit = 1
+match = "latest"
+
+[[run]]
+name = "past-the-end-javascript"
+file = "past_the_end.js"
+
+[[run]]
+name = "past-the-end-c"
+file = "past_the_end.c"
+checked = true
+systems = ["macos", "linux"]
+exit = 1
+match = "pattern"
+pattern = "(?s)asking for position 5\n.*past_the_end\\.c:11:\\d+: runtime error: index 5 out of bounds for type 'int ?\\[5\\]'.*"
+
+[[run]]
+name = "wrong-count-c"
+file = "wrong_count.c"
+checked = true
+systems = ["macos", "linux"]
+exit = 1
+match = "pattern"
+pattern = "(?s).*ERROR: AddressSanitizer: stack-buffer-overflow.*READ of size 4.*in largest_card .*wrong_count\\.c:10.*in main .*wrong_count\\.c:20.*"
+
+[[run]]
+name = "word-for-number-python"
+file = "word_for_number.py"
+
+[[run]]
+name = "word-for-number-checked"
+command = ["-m", "mypy", "word_for_number.py"]
+exit = 1
+
+[[run]]
+name = "word-for-number-javascript"
+file = "word_for_number.js"
+
+[[run]]
+name = "word-for-number-c"
+file = "word_for_number.c"
+systems = ["macos"]
+exit = 1
+match = "pattern"
+pattern = "(?s)word_for_number\\.c:8:13: error: incompatible pointer to integer conversion assigning to 'int' from .*1 error generated\\."
+
+[[run]]
+name = "growing-python"
+file = "growing.py"
+
+[[run]]
+name = "growing-javascript"
+file = "growing.js"
+
+[[run]]
+name = "growing-c"
+file = "growing.c"
+
+[[run]]
+name = "growing-c-checked"
+file = "growing.c"
+checked = true
+systems = ["macos", "linux"]
+
+[[run]]
+name = "answers-python"
+file = "answers.py"
+
+[[run]]
+name = "answers-javascript"
+file = "answers.js"
+
+[[run]]
+name = "answers-c"
+file = "answers.c"
+
+[[run]]
+name = "new-punctuation"
+file = "new_punctuation.js"
+
+[[run]]
+name = "lost-half"
+file = "lost_half.js"
+
+[[run]]
+name = "with-an-accent"
+file = "with_an_accent.py"
+
+[[run]]
+name = "above-c"
+file = "solutions/above.c"
+
+[[run]]
+name = "above-python"
+file = "solutions/above.py"
+
+[[run]]
+name = "in-order-c"
+file = "solutions/in_order.c"
+
+[[run]]
+name = "in-order-python"
+file = "solutions/in_order.py"
+
+[[run]]
+name = "smallest-c"
+file = "solutions/smallest.c"
+
+[[run]]
+name = "smallest-javascript"
+file = "solutions/smallest.js"
+
+[[run]]
+name = "new-punctuation-repaired"
+file = "solutions/new_punctuation_repaired.js"
+
+[[run]]
+name = "between"
+file = "solutions/between.js"

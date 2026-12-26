@@ -1,0 +1,5 @@
+3: found at 0 after 1000 looks
+1500: found at 499 after 501 looks
+2190: found at 729 after 271 looks
+3000: found at 999 after 1 looks
+2000: not found after 335 looks

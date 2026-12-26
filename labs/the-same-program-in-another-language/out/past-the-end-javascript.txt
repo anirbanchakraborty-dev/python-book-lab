@@ -1,0 +1,4 @@
+asking for position 5
+card: undefined
+one more: NaN
+still running
