@@ -1,0 +1,19 @@
+calculate: 2 + 3 * 4
+= 14
+calculate: (2 + 3) * -4 / 8
+= -2.5
+calculate: 2 +
+refused: not written as a sum
+calculate: 1 / 0
+refused: a division by zero
+calculate: 9 ** 9 ** 9
+refused: Pow is not allowed
+calculate: open("diary.txt").read()
+refused: Call is not allowed
+calculate: __import__("os").system("echo hello")
+refused: Call is not allowed
+calculate: ().__class__.__base__
+refused: Attribute is not allowed
+calculate: prices
+refused: Name is not allowed
+calculate: stop

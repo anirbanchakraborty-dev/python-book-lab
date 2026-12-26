@@ -1,0 +1,7 @@
+tabulate 0.10.0
+needs: ['wcwidth; extra == "widechars"']
+commands it adds:
+   tabulate runs tabulate:_main
+Python files:
+   tabulate/__init__.py
+files that Python reads whenever it starts: none

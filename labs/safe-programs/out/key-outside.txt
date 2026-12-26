@@ -1,0 +1,3 @@
+with a made-up environment: a key of 37 characters
+with the real environment:
+set READING_LIST_KEY before starting this program

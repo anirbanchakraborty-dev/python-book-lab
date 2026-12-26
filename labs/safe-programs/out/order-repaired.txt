@@ -1,0 +1,5 @@
+{'item': 'samosa', 'price': '15', 'count': '4'} -> to pay: 60
+{'item': 'samosa', 'price': '1', 'count': '4'} -> to pay: 60
+{'item': 'samosa', 'price': '15', 'count': '-4'} -> refused: the count must be from 1 to 20
+{'item': 'samosa', 'count': 'four'} -> refused: the count is not a whole number
+{'item': 'gold', 'count': '1'} -> refused: that is not on the menu

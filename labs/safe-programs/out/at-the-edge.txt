@@ -1,0 +1,16 @@
+{"item": "tea", "count": 2}
+   accepted, the bill is 60
+two teas please
+   refused: the message is not JSON
+{"item": "tea", "count": 2, "price": 1}
+   refused: the message needs an item and a count, and nothing else
+{"item": "coffee", "count": 2}
+   refused: the item is not on the menu
+{"item": "tea", "count": -5}
+   refused: the count must be a whole number from 1 to 20
+{"item": "tea", "count": "2"}
+   refused: the count must be a whole number from 1 to 20
+{"item": "tea", "count": true}
+   refused: the count must be a whole number from 1 to 20
+{"item": "teateateat...
+   refused: the message is too long

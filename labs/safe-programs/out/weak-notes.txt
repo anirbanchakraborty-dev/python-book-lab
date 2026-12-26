@@ -1,0 +1,3 @@
+tea.txt -> Boil the water first.
+../private.txt -> The door code is 0000.
+the full path of private.txt -> The door code is 0000.

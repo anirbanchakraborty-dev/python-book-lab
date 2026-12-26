@@ -1,0 +1,3 @@
+days written: 365
+first and last: ['2025-01-01', 7.1] ['2025-12-31', 3.0]
+the same as the file that was here: True

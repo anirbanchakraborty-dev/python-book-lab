@@ -1,0 +1,8 @@
+anna
+   password  sunshine
+   salt      000102030405060708090a0b0c0d0e0f
+   hash      897b7fe49a3678932095428b0b9e48a8...
+maya
+   password  sunshine
+   salt      101112131415161718191a1b1c1d1e1f
+   hash      fcaeeed7d74c21bb126af5784705926a...

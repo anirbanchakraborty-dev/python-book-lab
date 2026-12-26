@@ -1,0 +1,82 @@
+# Measured times differ from run to run and between computers, so the saved
+# output is one run on one computer, and a check looks at its form.
+[[run]]
+name = "sum-two-ways"
+file = "sum_two_ways.py"
+match = "pattern"
+pattern = 'Python 3\.\d+\.\S+ numpy \S+\nthe same total: True\n(.+: +\d+\.\d\d ms\s*){3}'
+
+# The size of a number object belongs to the build of Python.
+[[run]]
+name = "boxes-in-memory"
+file = "boxes_in_memory.py"
+match = "latest"
+
+[[run]]
+name = "whole-arrays"
+file = "whole_arrays.py"
+
+[[run]]
+name = "one-kind"
+file = "one_kind.py"
+
+[[run]]
+name = "choose-by-condition"
+file = "choose_by_condition.py"
+
+[[run]]
+name = "and-between-arrays"
+file = "and_between_arrays.py"
+match = "latest"
+exit = 1
+
+[[run]]
+name = "rows-and-columns"
+file = "rows_and_columns.py"
+
+[[run]]
+name = "shared-slice"
+file = "shared_slice.py"
+
+[[run]]
+name = "shared-slice-repaired"
+file = "shared_slice_repaired.py"
+
+# The first chart on a computer may print that a font cache is being built.
+[[run]]
+name = "line-chart"
+file = "line_chart.py"
+match = "pattern"
+pattern = '(?s)(Matplotlib is building.+?\n)?week\.png: 600 by 400 pixels\n   tab:blue: seen\n   tab:red: not seen'
+
+[[run]]
+name = "bar-chart"
+file = "bar_chart.py"
+
+[[run]]
+name = "scatter-chart"
+file = "scatter_chart.py"
+
+[[run]]
+name = "make-year"
+file = "make_year.py"
+
+[[run]]
+name = "fahrenheit"
+file = "solutions/fahrenheit.py"
+
+[[run]]
+name = "year-in-numbers"
+file = "solutions/year_in_numbers.py"
+
+[[run]]
+name = "year-charts"
+file = "solutions/year_charts.py"
+
+[[run]]
+name = "today-and-tomorrow"
+file = "solutions/today_and_tomorrow.py"
+
+[[run]]
+name = "kept-original"
+file = "solutions/kept_original.py"

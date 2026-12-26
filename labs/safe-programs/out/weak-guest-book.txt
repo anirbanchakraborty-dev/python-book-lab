@@ -1,0 +1,5 @@
+<ul>
+<li title="Anna">Lovely tea.</li>
+<li title="Omar"><h1>CLOSED TODAY</h1></li>
+<li title="Maya" hidden="">Nobody can see this line.</li>
+</ul>

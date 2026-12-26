@@ -1,0 +1,14 @@
+calculate: 2 + 3 * 4
+= 14
+calculate: 2 +
+that did not work: SyntaxError
+calculate: open("diary.txt").read()
+= Anna's surprise party is on Friday.
+
+calculate: __import__("os").system("echo hello")
+hello
+= 0
+calculate: prices.clear()
+= None
+calculate: stop
+the prices at the end: {}

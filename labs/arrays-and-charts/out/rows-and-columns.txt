@@ -1,0 +1,12 @@
+[[12  9 15 20]
+ [ 7 11  8 14]
+ [ 3  2  4  6]]
+rows and columns: (3, 4)
+coffee on day 2: 8
+the row for coffee: [ 7 11  8 14]
+the column for day 2: [15  8  4]
+for each day: [22 22 27 40]
+tea     56
+coffee  40
+milk    15
+in one line of memory: [12  9 15 20  7 11  8 14  3  2  4  6]

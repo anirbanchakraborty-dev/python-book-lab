@@ -1,0 +1,3 @@
+week.png: 600 by 400 pixels
+   tab:blue: seen
+   tab:red: not seen

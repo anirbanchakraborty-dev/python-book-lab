@@ -1,0 +1,3 @@
+sent Anna with the password an-invented-password
+/join?guest=Anna&ticket=6305
+tickets to try before one must be right: 9000

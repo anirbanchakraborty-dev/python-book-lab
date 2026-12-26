@@ -1,0 +1,3 @@
+Anna, k7mp2: welcome, Anna
+Anna, wrong: refused
+Anna, ' OR 'a' = 'a: welcome, Anna

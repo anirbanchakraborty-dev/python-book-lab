@@ -1,0 +1,6 @@
+i is the letter for whole numbers
+[1.  2.5 3. ] has one kind, so 1 became 1.
+5.9 put among whole numbers: [5 6 8]
+one byte for a number: 1
+200 + 100 and 250 + 100 in one byte: [44 94]
+the same with 256 taken off by hand: 44 94

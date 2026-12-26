@@ -1,0 +1,4 @@
+dots: 30
+mean of July: 26.6
+days followed by one on the same side of the mean: 19
+days followed by one on the other side: 11

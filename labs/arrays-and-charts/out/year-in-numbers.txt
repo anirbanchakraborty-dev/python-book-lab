@@ -1,0 +1,9 @@
+days: 365
+mean of the year: 14.7
+warmest: 30.9 on 2025-07-03
+coldest: -1.1 on 2025-01-29
+days above 25: 49
+days below 0: 3
+mean from June to August: 25.4
+largest rise in one day: 8.7, to 2025-04-01
+days warmer than the day before: 168

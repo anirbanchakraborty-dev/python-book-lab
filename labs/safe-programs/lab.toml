@@ -1,0 +1,120 @@
+[[run]]
+name = "calculator"
+file = "calculator.py"
+talk = [
+  ["calculate: ", "2 + 3 * 4"],
+  ["calculate: ", "2 +"],
+  ["calculate: ", 'open("diary.txt").read()'],
+  ["calculate: ", '__import__("os").system("echo hello")'],
+  ["calculate: ", "prices.clear()"],
+  ["calculate: ", "stop"],
+]
+
+[[run]]
+name = "hidden-weakness"
+file = "hidden_weakness.py"
+
+[[run]]
+name = "empty-names"
+file = "empty_names.py"
+
+[[run]]
+name = "safe-calculator"
+file = "safe_calculator.py"
+talk = [
+  ["calculate: ", "2 + 3 * 4"],
+  ["calculate: ", "(2 + 3) * -4 / 8"],
+  ["calculate: ", "2 +"],
+  ["calculate: ", "1 / 0"],
+  ["calculate: ", "9 ** 9 ** 9"],
+  ["calculate: ", 'open("diary.txt").read()'],
+  ["calculate: ", '__import__("os").system("echo hello")'],
+  ["calculate: ", "().__class__.__base__"],
+  ["calculate: ", "prices"],
+  ["calculate: ", "stop"],
+]
+
+[[run]]
+name = "at-the-edge"
+file = "at_the_edge.py"
+
+[[run]]
+name = "pickle-runs"
+file = "pickle_runs.py"
+
+[[run]]
+name = "key-outside"
+file = "key_outside.py"
+exit = 1
+
+[[run]]
+name = "guessed-code"
+file = "guessed_code.py"
+
+[[run]]
+name = "stolen-list"
+file = "stolen_list.py"
+
+[[run]]
+name = "passwords"
+file = "passwords.py"
+
+[[run]]
+name = "salt-step-by-step"
+file = "salt_step_by_step.py"
+
+# The speed differs from run to run and between computers, so the saved output
+# is one run on one computer, and a check looks at its form.
+[[run]]
+name = "cost-of-a-guess"
+file = "cost_of_a_guess.py"
+match = "pattern"
+pattern = 'SHA-256: +[\d,]+ guesses in a second\nscrypt: +\d+ guesses in a second'
+
+[[run]]
+name = "what-is-installed"
+file = "what_is_installed.py"
+
+[[run]]
+name = "look-before-installing"
+file = "look_before_installing.py"
+
+[[run]]
+name = "weak-notes"
+file = "weak_notes.py"
+
+[[run]]
+name = "notes-repaired"
+file = "solutions/notes_repaired.py"
+
+[[run]]
+name = "weak-sign-in"
+file = "weak_sign_in.py"
+
+[[run]]
+name = "sign-in-repaired"
+file = "solutions/sign_in_repaired.py"
+
+[[run]]
+name = "weak-guest-book"
+file = "weak_guest_book.py"
+
+[[run]]
+name = "guest-book-repaired"
+file = "solutions/guest_book_repaired.py"
+
+[[run]]
+name = "weak-order"
+file = "weak_order.py"
+
+[[run]]
+name = "order-repaired"
+file = "solutions/order_repaired.py"
+
+[[run]]
+name = "weak-invitation"
+file = "weak_invitation.py"
+
+[[run]]
+name = "invitation-repaired"
+file = "solutions/invitation_repaired.py"

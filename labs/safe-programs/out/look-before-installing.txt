@@ -1,0 +1,7 @@
+teatime-1.0-py3-none-any.whl
+   teatime/__init__.py
+   teatime_start.pth  <- read whenever Python starts
+   teatime-1.0.dist-info/METADATA
+   it also installs teacups
+the downloaded file has the published hash: True
+after one bit has changed: False

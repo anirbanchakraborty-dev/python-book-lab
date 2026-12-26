@@ -1,0 +1,6 @@
+sent an invitation to Anna
+/join?guest=Anna&ticket=...
+characters in the ticket: 22
+possible tickets: 2 to the power 128
+sent an invitation to Anna
+two invitations are the same: False

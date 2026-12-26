@@ -1,0 +1,4 @@
+a list after its slice changed:   [18, 25, 31, 22, 29]
+the slice: [ 0 31 22]
+an array after its slice changed: [18  0 31 22 29]
+the slice shares the array's data: True

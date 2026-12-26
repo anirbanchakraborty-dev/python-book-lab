@@ -1,0 +1,7 @@
+list: one arrow for each item, 8 bytes or a little more
+list: one number object, 28 bytes
+list: all the number objects, 28,000 bytes
+array: one number, 8 bytes
+array: all the numbers, 8,000 bytes
+item 500 of the array begins 4000 bytes after item 0
+the kind of every number: int64

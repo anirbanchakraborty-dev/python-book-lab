@@ -1,0 +1,4 @@
+tea.txt -> Boil the water first.
+../private.txt -> refused: that is outside the notes folder
+the full path of private.txt -> refused: that is outside the notes folder
+milk.txt -> refused: there is no such note

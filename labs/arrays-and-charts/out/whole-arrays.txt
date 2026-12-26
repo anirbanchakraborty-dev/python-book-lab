@@ -1,0 +1,9 @@
+prices:        [30 15 40 25]
+prices + 5:    [35 20 45 30]
+prices * 2:    [60 30 80 50]
+prices * sold: [360 300 200 200]
+in total:      1060
+smallest, largest, mean: 15 40 27.5
+where the largest is: 2
+a list * 2:    [30, 15, 40, 25, 30, 15, 40, 25]
+ValueError: operands could not be broadcast together with shapes (4,) (3,) 

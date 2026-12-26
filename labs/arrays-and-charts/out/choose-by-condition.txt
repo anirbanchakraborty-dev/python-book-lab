@@ -1,0 +1,8 @@
+temperatures: [18 25 31 22 29 16 27]
+above 24:     [False  True  True False  True False  True]
+chosen:       [25 31 29 27]
+how many:     4
+which places: [1 2 4 6]
+above 20 and below 28: [25 22 27]
+the chosen items are a copy, so the original stays: [18 25 31 22 29 16 27]
+raised to at least 20: [20 25 31 22 29 20 27]

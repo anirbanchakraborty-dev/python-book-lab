@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/reader/programming/and_between_arrays.py", line 6, in <module>
+    pleasant = temperatures > 20 and temperatures < 28
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()

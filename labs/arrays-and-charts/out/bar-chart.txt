@@ -1,0 +1,4 @@
+heights of the bars: [56, 40, 15]
+the axis begins at 0
+drinks.png: 600 by 400 pixels
+   tab:green: seen

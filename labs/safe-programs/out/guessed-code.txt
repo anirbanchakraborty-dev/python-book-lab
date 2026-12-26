@@ -1,0 +1,6 @@
+the code sent by the program: f3j47b44db
+the number of possible codes: 1,125,899,906,842,624
+found after 2,097 tries, made 45,296 seconds after midnight
+a code from secrets found by trying every second of the day: False
+characters in token_hex(16): 32
+characters in token_urlsafe(32): 43

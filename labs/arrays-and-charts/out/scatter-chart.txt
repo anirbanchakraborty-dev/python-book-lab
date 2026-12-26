@@ -1,0 +1,5 @@
+dots: 10
+mean cups on days above 24: 36.8
+mean cups on the other days: 56.8
+tea.png: 600 by 400 pixels
+   tab:orange: seen

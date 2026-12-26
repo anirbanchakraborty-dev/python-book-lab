@@ -1,0 +1,8 @@
+typed: 2 + 3 * 4
+   = 14
+typed: open("diary.txt").read()
+   NameError: name 'open' is not defined
+typed: ().__class__.__base__
+   = <class 'object'>
+typed: ().__class__.__base__.__subclasses__().__len__() > 100
+   = True

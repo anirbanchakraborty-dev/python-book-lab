@@ -1,0 +1,7 @@
+saved as bytes and loaded as {'Anna': 12, 'Omar': 9}
+loading the stranger's bytes
+   this line was printed by the loading itself
+the loaded value: None
+the same scores as JSON: {"Anna": 12, "Omar": 9}
+loading the stranger's bytes as JSON
+   refused with UnicodeDecodeError

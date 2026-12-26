@@ -1,0 +1,9 @@
+typed: 2 + 3 * 4
+   = 14
+typed: open("diary.txt").read()
+   = refused, because it has the word open
+typed: getattr(__builtins__, "op" + "en")("diary.txt").read()
+   = Anna's surprise party is on Friday.
+typed: globals()["pri" + "ces"].clear()
+   = None
+the prices at the end: {}

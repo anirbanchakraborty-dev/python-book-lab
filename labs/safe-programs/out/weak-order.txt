@@ -1,0 +1,3 @@
+{'item': 'samosa', 'price': '15', 'count': '4'} -> to pay: 60
+{'item': 'samosa', 'price': '1', 'count': '4'} -> to pay: 4
+{'item': 'samosa', 'price': '15', 'count': '-4'} -> to pay: -60

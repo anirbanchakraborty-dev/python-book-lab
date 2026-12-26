@@ -1,0 +1,2 @@
+SHA-256:    4,037,210 guesses in a second
+scrypt:             6 guesses in a second
